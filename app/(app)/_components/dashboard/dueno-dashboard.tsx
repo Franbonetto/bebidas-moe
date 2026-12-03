@@ -295,7 +295,7 @@ export async function DuenoDashboard({ nombre }: { nombre: string }) {
           <QuickAction
             href="/reportes/stock"
             label="Productos y stock"
-            sub="Más vendidos, vencimientos, inmovilizado, mermas, costos y precios"
+            sub="Más vendidos, vencimientos, inmovilizado, costos y precios"
           />
           <QuickAction href="/reportes/alertas" label="Alertas" sub="Lo que necesita una decisión" />
           <QuickAction href="/reportes/iva" label="Balance de IVA" sub="Ventas y compras del mes" />

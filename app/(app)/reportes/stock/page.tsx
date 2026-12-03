@@ -7,7 +7,6 @@ import {
   MOTIVO_INVENTARIO_LABEL,
   type MotivoInventario,
 } from "@/app/(app)/inventarios/_components/estado-inventario-badge";
-import type { MotivoMerma } from "@/app/(app)/mermas/_lib/motivos";
 import { inicioDelMes } from "@/lib/fecha";
 import {
   calcularCostosQueSubieron,
@@ -28,7 +27,6 @@ import { ReporteHeader } from "../_components/reporte-header";
 import { Tabla, Td, Th, Tr } from "../_components/tabla";
 import { desdePeriodo, leerPeriodo } from "../_lib/periodo";
 import { exigirDueno } from "../_lib/permiso";
-import { MermasPorMotivo, type MermaReporteRow } from "./_components/mermas-por-motivo";
 import { ProductosRotacion, type RotacionRow } from "./_components/productos-rotacion";
 
 // Reporte de productos y stock: la contracara del de caja
@@ -38,7 +36,7 @@ import { ProductosRotacion, type RotacionRow } from "./_components/productos-rot
 // se ajustó y quién tocó los precios.
 //
 // Las tres primeras tarjetas siguen el período de arriba. Las de auditoría
-// (mermas, diferencias de inventario, costos, precios) tienen su propia
+// (diferencias de inventario, costos, precios) tienen su propia
 // ventana fija de 30 o 7 días, que es la que tiene sentido para revisar, y
 // lo dice el título de cada una.
 
@@ -110,7 +108,6 @@ export default async function ReporteStockPage({
     { data: movimientos },
     { data: historial },
     { data: ventasPeriodoRaw },
-    { data: mermas },
     { data: inventariosCerrados },
     { data: preciosRecientes },
     { data: preciosSucursalRecientes },
@@ -162,9 +159,6 @@ export default async function ReporteStockPage({
         .eq("estado", "confirmada")
         .gte("fecha", desde.toISOString()),
     ),
-    // Todas las mermas, sin ventana: el mes y la sucursal se eligen en la
-    // tarjeta (MermasPorMotivo).
-    traerTodo(supabase.from("mermas").select("cantidad, motivo, sku_id, sucursal_id, fecha")),
     traerTodo(
       supabase.from("inventarios").select("id").eq("estado", "cerrado").gte("fecha_fin", cutoffAuditoria),
     ),
@@ -370,26 +364,6 @@ export default async function ReporteStockPage({
     (historial ?? []) as { sku_id: string; costo_unitario: number | null; fecha: string }[],
   );
 
-  // Mermas por motivo: se carga a mano y es justo donde se puede esconder
-  // un faltante, así que el dueño tiene que verla sin ir a buscarla.
-  // Valuada al costo actual: aproximación suficiente para dimensionar la
-  // pérdida (el costo pudo cambiar desde que se rompió).
-  const mermasRows: MermaReporteRow[] = (
-    (mermas ?? []) as {
-      cantidad: number;
-      motivo: MotivoMerma;
-      sku_id: string;
-      sucursal_id: string;
-      fecha: string;
-    }[]
-  ).map((m) => ({
-    sucursalId: m.sucursal_id,
-    motivo: m.motivo,
-    unidades: m.cantidad,
-    valor: m.cantidad * (skuPorId.get(m.sku_id)?.costo_actual ?? 0),
-    fecha: m.fecha,
-  }));
-
   // Diferencias de inventario por motivo.
   const idsInventarios = (inventariosCerrados ?? []).map((i) => i.id);
   const { data: itemsConDiferencia } = idsInventarios.length
@@ -491,7 +465,7 @@ export default async function ReporteStockPage({
     <div className="flex flex-col gap-6">
       <ReporteHeader
         titulo="Productos y stock"
-        bajada="Qué se vende y qué no se mueve, qué está por vencer, cuánta plata hay parada en mercadería, y toda la auditoría de costos, mermas y precios."
+        bajada="Qué se vende y qué no se mueve, qué está por vencer, cuánta plata hay parada en mercadería, y toda la auditoría de costos, inventario y precios."
         base="/reportes/stock"
         periodo={periodo}
       />
@@ -744,12 +718,6 @@ export default async function ReporteStockPage({
               </div>
             )}
           </Card>
-        </div>
-
-        {/* Solo el dueño llega a esta pantalla (exigirDueno): el valor a costo
-            de las mermas no se muestra en ningún otro lado. */}
-        <div className="mt-[14px]">
-          <MermasPorMotivo rows={mermasRows} sucursales={sucursalesOpciones} />
         </div>
 
         <div className="mt-[14px]">
