@@ -722,7 +722,7 @@ export default async function ReporteStockPage({
           </Card>
         </div>
 
-        <div className="mt-[14px] grid grid-cols-1 gap-[14px] lg:grid-cols-2">
+        <div className="mt-[14px]">
           <Card title={`Diferencias de inventario por motivo · ${VENTANA_AUDITORIA_DIAS} días`}>
             {barsMotivos.length === 0 ? (
               <EmptyState
@@ -744,7 +744,11 @@ export default async function ReporteStockPage({
               </div>
             )}
           </Card>
+        </div>
 
+        {/* Solo el dueño llega a esta pantalla (exigirDueno): el valor a costo
+            de las mermas no se muestra en ningún otro lado. */}
+        <div className="mt-[14px]">
           <MermasPorMotivo rows={mermasRows} sucursales={sucursalesOpciones} />
         </div>
 
