@@ -194,6 +194,7 @@ export default async function ReporteStockPage({
   const skusList = (skus ?? []) as unknown as SkuInfo[];
   const skuPorId = new Map(skusList.map((s) => [s.id, s]));
   const sucursalNombrePorId = new Map(sucursalesList.map((s) => [s.id, s.nombre]));
+  const sucursalesOpciones = sucursalesList.map((s) => ({ id: s.id, nombre: s.nombre }));
   const sucursalCentral = sucursalesList.find((s) => s.es_central);
   const movimientosList = (movimientos ?? []) as unknown as MovimientoReciente[];
 
@@ -205,26 +206,44 @@ export default async function ReporteStockPage({
   const ventasPeriodo = (ventasPeriodoRaw ?? []) as { id: string; sucursal_id: string }[];
   const idsVentas = ventasPeriodo.map((v) => v.id);
   const { data: itemsRaw } = idsVentas.length
-    ? await traerTodoPorLotes<{ sku_id: string | null; cantidad: number; precio_unitario: number }>(
-        idsVentas,
-        (lote) =>
-          supabase.from("venta_items").select("sku_id, cantidad, precio_unitario").in("venta_id", lote),
+    ? await traerTodoPorLotes<{
+        venta_id: string;
+        sku_id: string | null;
+        cantidad: number;
+        precio_unitario: number;
+      }>(idsVentas, (lote) =>
+        supabase
+          .from("venta_items")
+          .select("venta_id, sku_id, cantidad, precio_unitario")
+          .in("venta_id", lote),
       )
     : { data: [] };
 
-  const vendidoPorSku = new Map<string, { unidades: number; importe: number }>();
+  // Además del total, lo vendido se abre por sucursal (pedido del usuario
+  // 2026-12-02) para que ProductosRotacion pueda filtrar por local.
+  type Vendido = {
+    unidades: number;
+    importe: number;
+    porSucursal: Record<string, { unidades: number; importe: number }>;
+  };
+  const sucursalDeVenta = new Map(ventasPeriodo.map((v) => [v.id, v.sucursal_id]));
+  const vendidoPorSku = new Map<string, Vendido>();
   for (const it of itemsRaw ?? []) {
     if (it.sku_id == null) continue;
-    const acum = vendidoPorSku.get(it.sku_id) ?? { unidades: 0, importe: 0 };
+    const importe = it.cantidad * Number(it.precio_unitario);
+    const acum = vendidoPorSku.get(it.sku_id) ?? { unidades: 0, importe: 0, porSucursal: {} };
     acum.unidades += it.cantidad;
-    acum.importe += it.cantidad * Number(it.precio_unitario);
+    acum.importe += importe;
+    const sucursalId = sucursalDeVenta.get(it.venta_id);
+    if (sucursalId) {
+      const s = acum.porSucursal[sucursalId] ?? { unidades: 0, importe: 0 };
+      s.unidades += it.cantidad;
+      s.importe += importe;
+      acum.porSucursal[sucursalId] = s;
+    }
     vendidoPorSku.set(it.sku_id, acum);
   }
-  function filaRotacion(
-    skuId: string,
-    sku: SkuInfo | undefined,
-    datos: { unidades: number; importe: number },
-  ): RotacionRow {
+  function filaRotacion(skuId: string, sku: SkuInfo | undefined, datos: Vendido): RotacionRow {
     return {
       skuId,
       nombre: nombreSku(sku),
@@ -240,6 +259,7 @@ export default async function ReporteStockPage({
       categoriaNombre: sku?.producto?.categoria?.nombre ?? null,
       unidades: datos.unidades,
       importe: datos.importe,
+      porSucursal: datos.porSucursal,
     };
   }
 
@@ -254,7 +274,9 @@ export default async function ReporteStockPage({
     .map(([skuId, datos]) => filaRotacion(skuId, skuPorId.get(skuId), datos));
 
   const menosVendidosRows = skusList
-    .map((sku) => filaRotacion(sku.id, sku, vendidoPorSku.get(sku.id) ?? { unidades: 0, importe: 0 }))
+    .map((sku) =>
+      filaRotacion(sku.id, sku, vendidoPorSku.get(sku.id) ?? { unidades: 0, importe: 0, porSucursal: {} }),
+    )
     .sort((a, b) => a.unidades - b.unidades || a.nombre.localeCompare(b.nombre, "es"));
 
   // Stock por SKU y por sucursal.
@@ -496,13 +518,13 @@ export default async function ReporteStockPage({
       </KpiGrid>
 
       <div>
-        <SectionHeader title="Más vendidos" meta="Del período elegido, las dos sucursales juntas" />
-        <ProductosRotacion rows={masVendidosRows} orden="mas" />
+        <SectionHeader title="Más vendidos" meta="Del período elegido, por sucursal o las dos juntas" />
+        <ProductosRotacion rows={masVendidosRows} orden="mas" sucursales={sucursalesOpciones} />
       </div>
 
       <div>
-        <SectionHeader title="Menos vendidos" meta="Del período elegido, las dos sucursales juntas" />
-        <ProductosRotacion rows={menosVendidosRows} orden="menos" />
+        <SectionHeader title="Menos vendidos" meta="Del período elegido, por sucursal o las dos juntas" />
+        <ProductosRotacion rows={menosVendidosRows} orden="menos" sucursales={sucursalesOpciones} />
       </div>
 
       <div>

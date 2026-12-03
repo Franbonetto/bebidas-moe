@@ -16,7 +16,12 @@ export type RotacionRow = {
   categoriaNombre: string | null;
   unidades: number;
   importe: number;
+  // Lo mismo, abierto por sucursal (clave = sucursal_id). Sirve para filtrar
+  // por sucursal en el cliente sin volver al servidor.
+  porSucursal: Record<string, { unidades: number; importe: number }>;
 };
+
+export type SucursalOpcion = { id: string; nombre: string };
 
 // Pedido del usuario 2026-11-06: filtro de categoría (con "todas las
 // categorías") y topes de 30 en vez de 15, tanto para más como para menos
@@ -28,11 +33,15 @@ const LIMITE = 30;
 export function ProductosRotacion({
   rows,
   orden,
+  sucursales,
 }: {
   rows: RotacionRow[];
   orden: "mas" | "menos";
+  sucursales: SucursalOpcion[];
 }) {
   const [categoria, setCategoria] = useState("");
+  // "" = todas las sucursales juntas.
+  const [sucursalId, setSucursalId] = useState("");
 
   const categorias = useMemo(() => {
     const nombres = new Set<string>();
@@ -42,27 +51,61 @@ export function ProductosRotacion({
     return [...nombres].sort((a, b) => a.localeCompare(b, "es"));
   }, [rows]);
 
-  const filtradas = useMemo(
-    () => (categoria ? rows.filter((r) => r.categoriaNombre === categoria) : rows),
-    [rows, categoria],
-  );
+  // Con una sucursal elegida, se toman las unidades/importe de esa sucursal
+  // y se reordena. Para "mas" se descartan los que no vendieron nada ahí
+  // (la lista es "lo que se vendió"); para "menos" se conservan con 0.
+  const filtradas = useMemo(() => {
+    const porCategoria = categoria ? rows.filter((r) => r.categoriaNombre === categoria) : rows;
+    if (!sucursalId) return porCategoria;
+    const recalculadas = porCategoria.map((r) => {
+      const d = r.porSucursal[sucursalId] ?? { unidades: 0, importe: 0 };
+      return { ...r, unidades: d.unidades, importe: d.importe };
+    });
+    const base = orden === "mas" ? recalculadas.filter((r) => r.unidades > 0) : recalculadas;
+    return base.sort((a, b) =>
+      orden === "mas"
+        ? b.unidades - a.unidades || a.nombre.localeCompare(b.nombre, "es")
+        : a.unidades - b.unidades || a.nombre.localeCompare(b.nombre, "es"),
+    );
+  }, [rows, categoria, sucursalId, orden]);
 
   const mostrar = filtradas.slice(0, LIMITE);
 
+  const claseSelect =
+    "min-w-0 rounded-[6px] border border-border bg-bg-2 px-[8px] py-[4px] text-[12.5px] text-text outline-none focus:border-moe";
+
   const selector = (
-    <select
-      value={categoria}
-      onChange={(e) => setCategoria(e.target.value)}
-      className="min-w-0 rounded-[6px] border border-border bg-bg-2 px-[8px] py-[4px] text-[12.5px] text-text outline-none focus:border-moe"
-    >
-      <option value="">Todas las categorías</option>
-      {categorias.map((c) => (
-        <option key={c} value={c}>
-          {c}
-        </option>
-      ))}
-    </select>
+    <div className="flex flex-wrap items-center gap-[6px]">
+      <select
+        value={sucursalId}
+        onChange={(e) => setSucursalId(e.target.value)}
+        aria-label="Sucursal"
+        className={claseSelect}
+      >
+        <option value="">Todas las sucursales</option>
+        {sucursales.map((s) => (
+          <option key={s.id} value={s.id}>
+            {s.nombre}
+          </option>
+        ))}
+      </select>
+      <select
+        value={categoria}
+        onChange={(e) => setCategoria(e.target.value)}
+        aria-label="Categoría"
+        className={claseSelect}
+      >
+        <option value="">Todas las categorías</option>
+        {categorias.map((c) => (
+          <option key={c} value={c}>
+            {c}
+          </option>
+        ))}
+      </select>
+    </div>
   );
+
+  const sucursalNombre = sucursales.find((s) => s.id === sucursalId)?.nombre;
 
   return (
     <Card
@@ -74,7 +117,9 @@ export function ProductosRotacion({
           title={orden === "mas" ? "Sin ventas en el período" : "No hay productos para mostrar"}
           sub={
             orden === "mas"
-              ? "Todavía no hay ventas confirmadas en este rango."
+              ? sucursalNombre
+                ? `Todavía no hay ventas confirmadas en ${sucursalNombre} en este rango.`
+                : "Todavía no hay ventas confirmadas en este rango."
               : "No hay productos activos en esta categoría."
           }
         />
