@@ -1,17 +1,18 @@
-// Desde el módulo neutro, no desde productos-table.tsx: ese archivo es
-// "use client" y lo reexporta, así que lo que llega acá no es la función
-// sino una referencia al cliente -- este componente se renderiza en el
-// SERVIDOR y al llamarla reventaba la pantalla entera ("Attempted to call
-// presentacionLabel() from the server"). Ver el comentario de
-// productos/_lib/presentacion.ts.
+"use client";
+
+import { useMemo, useState } from "react";
+// Desde el módulo neutro, no desde productos-table.tsx (ver el comentario de
+// productos/_lib/presentacion.ts).
 import { presentacionLabel, type SkuPresentacion } from "@/app/(app)/productos/_lib/presentacion";
 import { formatoFechaHora } from "@/app/(app)/compras/_lib/formato";
 import { fechaVencimientoDesdeIso } from "@/app/(app)/compras/_lib/vencimiento";
 import { EmptyState } from "@/app/(app)/_components/dashboard/ui";
+import { fechaOperativa } from "@/lib/fecha";
 import { MOTIVO_MERMA_LABEL, type MotivoMerma } from "../_lib/motivos";
 
 export type MermaFila = {
   id: string;
+  sucursal_id: string;
   cantidad: number;
   motivo: MotivoMerma;
   detalle: string | null;
@@ -43,29 +44,108 @@ const MOTIVO_CLASS: Record<MotivoMerma, string> = {
   otro: "bg-bg-2 text-text-2",
 };
 
+// "AAAA-MM" del mes de la merma, en hora de Argentina (no la del servidor).
+const mesDe = (fechaIso: string) => fechaOperativa(new Date(fechaIso)).slice(0, 7);
+
+// "diciembre 2026" a partir de "2026-12". Se arma al mediodía UTC para que
+// ninguna zona horaria lo corra de mes.
+function nombreDeMes(mes: string) {
+  const texto = new Intl.DateTimeFormat("es-AR", {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${mes}-15T12:00:00Z`));
+  return texto.charAt(0).toUpperCase() + texto.slice(1);
+}
+
 export function MermasRecientes({
   mermas,
-  variasSucursales,
+  sucursales,
 }: {
   mermas: MermaFila[];
-  variasSucursales: boolean;
+  sucursales: { id: string; nombre: string }[];
 }) {
+  const variasSucursales = sucursales.length > 1;
+  // "" = todos los meses / todas las sucursales.
+  const [mes, setMes] = useState("");
+  const [sucursalId, setSucursalId] = useState("");
+
+  // Solo los meses en que hubo mermas, del más nuevo al más viejo.
+  const meses = useMemo(
+    () => [...new Set(mermas.map((m) => mesDe(m.fecha)))].sort().reverse(),
+    [mermas],
+  );
+
+  const filtradas = useMemo(
+    () =>
+      mermas.filter(
+        (m) => (!mes || mesDe(m.fecha) === mes) && (!sucursalId || m.sucursal_id === sucursalId),
+      ),
+    [mermas, mes, sucursalId],
+  );
+
+  const claseSelect =
+    "min-w-0 rounded-[6px] border border-border bg-bg-2 px-[8px] py-[4px] text-[12.5px] text-text outline-none focus:border-moe";
+  const hayFiltro = mes !== "" || sucursalId !== "";
+
   return (
     <div className="overflow-hidden rounded-card border border-border bg-bg">
-      <div className="flex items-center justify-between border-b border-border px-[14px] py-[11px]">
-        <h2 className="text-[13px] font-semibold text-text">Últimas mermas</h2>
+      <div className="flex flex-wrap items-center justify-between gap-[8px] border-b border-border px-[14px] py-[11px]">
+        <div className="flex items-baseline gap-[8px]">
+          <h2 className="text-[13px] font-semibold text-text">Mermas</h2>
+          {filtradas.length > 0 && (
+            <span className="text-[12px] text-text-3">
+              {filtradas.length} registro{filtradas.length === 1 ? "" : "s"} ·{" "}
+              {filtradas.reduce((acc, m) => acc + m.cantidad, 0)} unidades
+            </span>
+          )}
+        </div>
         {mermas.length > 0 && (
-          <span className="text-[12px] text-text-3">
-            {mermas.reduce((acc, m) => acc + m.cantidad, 0)} unidades
-          </span>
+          <div className="flex flex-wrap items-center gap-[6px]">
+            <select
+              value={mes}
+              onChange={(e) => setMes(e.target.value)}
+              aria-label="Mes"
+              className={claseSelect}
+            >
+              <option value="">Todos los meses</option>
+              {meses.map((m) => (
+                <option key={m} value={m}>
+                  {nombreDeMes(m)}
+                </option>
+              ))}
+            </select>
+            {variasSucursales && (
+              <select
+                value={sucursalId}
+                onChange={(e) => setSucursalId(e.target.value)}
+                aria-label="Sucursal"
+                className={claseSelect}
+              >
+                <option value="">Todas las sucursales</option>
+                {sucursales.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {s.nombre}
+                  </option>
+                ))}
+              </select>
+            )}
+          </div>
         )}
       </div>
 
-      {mermas.length === 0 ? (
-        <EmptyState
-          title="Todavía no registraste ninguna merma"
-          sub="Cuando se rompa o se venza algo, anotalo acá y el stock se descuenta solo."
-        />
+      {filtradas.length === 0 ? (
+        mermas.length === 0 ? (
+          <EmptyState
+            title="Todavía no registraste ninguna merma"
+            sub="Cuando se rompa o se venza algo, anotalo acá y el stock se descuenta solo."
+          />
+        ) : (
+          <EmptyState
+            title="No hay mermas con ese filtro"
+            sub={hayFiltro ? "Probá con otro mes u otra sucursal." : ""}
+          />
+        )
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-[13px]">
@@ -94,7 +174,7 @@ export function MermasRecientes({
               </tr>
             </thead>
             <tbody>
-              {mermas.map((m) => (
+              {filtradas.map((m) => (
                 <tr key={m.id} className="border-b border-[#F1F1F3] last:border-b-0">
                   <td className="px-[14px] py-[9px] align-middle">
                     <p className="font-medium text-text">

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { traerTodo, traerTodoPorLotes } from "@/lib/supabase/traer-todo";
 import { TIPO_MOVIMIENTO_LABEL, motivoLegible } from "@/lib/movimientos";
@@ -8,7 +7,7 @@ import {
   MOTIVO_INVENTARIO_LABEL,
   type MotivoInventario,
 } from "@/app/(app)/inventarios/_components/estado-inventario-badge";
-import { MOTIVO_MERMA_LABEL, type MotivoMerma } from "@/app/(app)/mermas/_lib/motivos";
+import type { MotivoMerma } from "@/app/(app)/mermas/_lib/motivos";
 import { inicioDelMes } from "@/lib/fecha";
 import {
   calcularCostosQueSubieron,
@@ -29,6 +28,7 @@ import { ReporteHeader } from "../_components/reporte-header";
 import { Tabla, Td, Th, Tr } from "../_components/tabla";
 import { desdePeriodo, leerPeriodo } from "../_lib/periodo";
 import { exigirDueno } from "../_lib/permiso";
+import { MermasPorMotivo, type MermaReporteRow } from "./_components/mermas-por-motivo";
 import { ProductosRotacion, type RotacionRow } from "./_components/productos-rotacion";
 
 // Reporte de productos y stock: la contracara del de caja
@@ -110,7 +110,7 @@ export default async function ReporteStockPage({
     { data: movimientos },
     { data: historial },
     { data: ventasPeriodoRaw },
-    { data: mermas30 },
+    { data: mermas },
     { data: inventariosCerrados },
     { data: preciosRecientes },
     { data: preciosSucursalRecientes },
@@ -162,7 +162,9 @@ export default async function ReporteStockPage({
         .eq("estado", "confirmada")
         .gte("fecha", desde.toISOString()),
     ),
-    traerTodo(supabase.from("mermas").select("cantidad, motivo, sku_id").gte("fecha", cutoffAuditoria)),
+    // Todas las mermas, sin ventana: el mes y la sucursal se eligen en la
+    // tarjeta (MermasPorMotivo).
+    traerTodo(supabase.from("mermas").select("cantidad, motivo, sku_id, sucursal_id, fecha")),
     traerTodo(
       supabase.from("inventarios").select("id").eq("estado", "cerrado").gte("fecha_fin", cutoffAuditoria),
     ),
@@ -370,23 +372,23 @@ export default async function ReporteStockPage({
 
   // Mermas por motivo: se carga a mano y es justo donde se puede esconder
   // un faltante, así que el dueño tiene que verla sin ir a buscarla.
-  const porMotivoMerma = new Map<string, { unidades: number; valor: number }>();
-  for (const merma of (mermas30 ?? []) as {
-    cantidad: number;
-    motivo: MotivoMerma;
-    sku_id: string;
-  }[]) {
-    const acum = porMotivoMerma.get(merma.motivo) ?? { unidades: 0, valor: 0 };
-    acum.unidades += merma.cantidad;
-    // Valuada al costo actual: aproximación suficiente para dimensionar la
-    // pérdida (el costo pudo cambiar desde que se rompió).
-    acum.valor += merma.cantidad * (skuPorId.get(merma.sku_id)?.costo_actual ?? 0);
-    porMotivoMerma.set(merma.motivo, acum);
-  }
-  const barsMermas = [...porMotivoMerma.entries()].sort((a, b) => b[1].unidades - a[1].unidades);
-  const maxMerma = barsMermas[0]?.[1].unidades ?? 0;
-  const mermaUnidades = barsMermas.reduce((acc, [, d]) => acc + d.unidades, 0);
-  const mermaValor = barsMermas.reduce((acc, [, d]) => acc + d.valor, 0);
+  // Valuada al costo actual: aproximación suficiente para dimensionar la
+  // pérdida (el costo pudo cambiar desde que se rompió).
+  const mermasRows: MermaReporteRow[] = (
+    (mermas ?? []) as {
+      cantidad: number;
+      motivo: MotivoMerma;
+      sku_id: string;
+      sucursal_id: string;
+      fecha: string;
+    }[]
+  ).map((m) => ({
+    sucursalId: m.sucursal_id,
+    motivo: m.motivo,
+    unidades: m.cantidad,
+    valor: m.cantidad * (skuPorId.get(m.sku_id)?.costo_actual ?? 0),
+    fecha: m.fecha,
+  }));
 
   // Diferencias de inventario por motivo.
   const idsInventarios = (inventariosCerrados ?? []).map((i) => i.id);
@@ -743,34 +745,7 @@ export default async function ReporteStockPage({
             )}
           </Card>
 
-          <Card title={`Mermas por motivo · ${VENTANA_AUDITORIA_DIAS} días`}>
-            {barsMermas.length === 0 ? (
-              <EmptyState
-                title="Sin mermas registradas"
-                sub="Acá aparece lo que se rompió, se venció o se consumió adentro del local."
-              />
-            ) : (
-              <div className="flex flex-col gap-[9px] p-[14px]">
-                {barsMermas.map(([motivo, datos]) => (
-                  <BarRow
-                    key={motivo}
-                    tone="loss"
-                    label={MOTIVO_MERMA_LABEL[motivo as MotivoMerma] ?? motivo}
-                    value={datos.unidades}
-                    max={maxMerma}
-                    display={`${datos.unidades} u. · ${formatoMoneda.format(datos.valor)}`}
-                  />
-                ))}
-                <p className="mt-[3px] border-t border-border pt-[8px] text-[12.5px] text-text-2">
-                  Total: <b className="font-medium tabular-nums text-text">{mermaUnidades} unidades</b>{" "}
-                  · {formatoMoneda.format(mermaValor)} a costo.{" "}
-                  <Link href="/mermas" className="font-medium text-moe hover:underline">
-                    Ver el detalle
-                  </Link>
-                </p>
-              </div>
-            )}
-          </Card>
+          <MermasPorMotivo rows={mermasRows} sucursales={sucursalesOpciones} />
         </div>
 
         <div className="mt-[14px]">

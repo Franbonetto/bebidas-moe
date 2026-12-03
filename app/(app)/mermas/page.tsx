@@ -40,18 +40,22 @@ export default async function MermasPage() {
         .eq("activo", true)
         .order("nombre"),
     ),
-    supabase
-      .from("mermas")
-      .select(
-        `id, cantidad, motivo, detalle, fecha, fecha_vencimiento,
-         sucursal:sucursales ( nombre ),
-         usuario:usuarios ( nombre ),
-         empleado:empleados ( nombre ),
-         sku:skus ( nombre, codigo_interno, tipo_presentacion, volumen, unidad_volumen, unidades_contenidas,
-                    producto:productos ( nombre, marca:marcas ( nombre ) ) )`,
-      )
-      .order("fecha", { ascending: false })
-      .limit(40),
+    // Todas las mermas, sin tope (pedido del usuario 2026-12-02): el mes y la
+    // sucursal se filtran en pantalla. traerTodo() pagina para esquivar el
+    // corte de 1000 filas de Supabase.
+    traerTodo(
+      supabase
+        .from("mermas")
+        .select(
+          `id, sucursal_id, cantidad, motivo, detalle, fecha, fecha_vencimiento,
+           sucursal:sucursales ( nombre ),
+           usuario:usuarios ( nombre ),
+           empleado:empleados ( nombre ),
+           sku:skus ( nombre, codigo_interno, tipo_presentacion, volumen, unidad_volumen, unidades_contenidas,
+                      producto:productos ( nombre, marca:marcas ( nombre ) ) )`,
+        )
+        .order("fecha", { ascending: false }),
+    ),
   ]);
 
   return (
@@ -63,7 +67,7 @@ export default async function MermasPage() {
       />
       <MermasRecientes
         mermas={(mermas ?? []) as unknown as MermaFila[]}
-        variasSucursales={sucursalesOperables.length > 1}
+        sucursales={sucursalesOperables}
       />
     </div>
   );
