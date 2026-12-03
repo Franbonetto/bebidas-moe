@@ -6,6 +6,20 @@ import { createServerClient } from "@supabase/ssr";
 // `usuarios` (más allá de tener sesión de Auth) se hace en
 // app/(app)/layout.tsx, que sí puede consultar la tabla con RLS.
 export async function proxy(request: NextRequest) {
+  // La tienda online (app/(tienda)) es pública: la ve cualquiera, sin
+  // sesión. No pasa por el control de login ni por el refresco de la
+  // sesión de Supabase, que solo tienen sentido para el sistema interno.
+  const { pathname } = request.nextUrl;
+  // robots.txt y sitemap.xml también: los buscadores los piden sin sesión.
+  if (
+    pathname === "/tienda" ||
+    pathname.startsWith("/tienda/") ||
+    pathname === "/robots.txt" ||
+    pathname === "/sitemap.xml"
+  ) {
+    return NextResponse.next();
+  }
+
   let response = NextResponse.next({ request });
 
   const supabase = createServerClient(
@@ -35,7 +49,10 @@ export async function proxy(request: NextRequest) {
 
   if (!user && !isLoginPage) {
     const url = request.nextUrl.clone();
-    url.pathname = "/login";
+    // La raíz del dominio es la puerta de entrada del público: sin sesión va a
+    // la tienda. El personal entra al sistema por /login (o ya con sesión
+    // abierta, que sigue viendo su panel en "/").
+    url.pathname = pathname === "/" ? "/tienda" : "/login";
     return NextResponse.redirect(url);
   }
 

@@ -106,6 +106,15 @@ const NAV: NavItem[] = [
     icon: "M5.5 19.5a3 3 0 110-6 3 3 0 010 6zM18.5 19.5a3 3 0 110-6 3 3 0 010 6zM5.5 16.5h5.5l3.5-5.5h2M14.5 11l4 5.5M9 11h4M16 8h3",
   },
   {
+    label: "Pedidos web",
+    href: "/pedidos-web",
+    seccion: "operacion",
+    // Lo que piden los clientes desde la tienda online. Igual que Envíos, el
+    // dueño entra a mirar y los encargados a atenderlos. Badge rojo con los
+    // pedidos nuevos que nadie aceptó todavía.
+    icon: "M12 21a9 9 0 100-18 9 9 0 000 18zM3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18",
+  },
+  {
     label: "Merma",
     href: "/mermas",
     seccion: "operacion",
@@ -255,7 +264,9 @@ function guardarSecciones(secciones: Seccion[]) {
 }
 
 function esItemActivo(href: string, pathname: string) {
-  return href === "/" ? pathname === "/" : pathname.startsWith(href);
+  // Con "/" exacto, y el resto por segmento completo: "/pedidos" no debe
+  // quedar marcado estando en "/pedidos-web".
+  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
 }
 
 function renderNavItem(item: NavItem, pathname: string, onCerrar?: () => void, badge?: number) {
@@ -306,6 +317,7 @@ export function Sidebar({
   puedeVerCostos,
   puedeCargaInicialLaprida = false,
   pedidosCompraSinVer = 0,
+  pedidosWebNuevos = 0,
   abierto = false,
   onCerrar,
 }: {
@@ -319,6 +331,9 @@ export function Sidebar({
   // (pedidos_compra.visto_en null) -- se muestra como badge rojo en
   // "Pedidos" (pedido del usuario 2026-09-22). Siempre 0 para encargados.
   pedidosCompraSinVer?: number;
+  // Pedidos de la tienda online que nadie aceptó todavía: badge rojo en
+  // "Pedidos web" (tienda online, fase 2).
+  pedidosWebNuevos?: number;
   // En celular la sidebar es un drawer que arranca oculto (fixed +
   // -translate-x-full) y se muestra con este flag; en desktop (lg:)
   // siempre está visible y fija en el flujo normal, sin importar
@@ -441,8 +456,10 @@ export function Sidebar({
             // El badge de pedidos sin ver no puede quedar escondido dentro
             // de una sección plegada: si está cerrada, se muestra en el
             // título. En desktop nunca se pliega, así que ahí sobra.
-            const badgeSeccion =
-              items.some((item) => item.href === "/pedidos") && !desplegada ? pedidosCompraSinVer : 0;
+            const badgeSeccion = desplegada
+              ? 0
+              : (items.some((item) => item.href === "/pedidos") ? pedidosCompraSinVer : 0) +
+                (items.some((item) => item.href === "/pedidos-web") ? pedidosWebNuevos : 0);
 
             return (
               <div key={seccion} className="mt-3 flex flex-col gap-px first:mt-0">
@@ -478,7 +495,11 @@ export function Sidebar({
                       item,
                       pathname,
                       onCerrar,
-                      item.href === "/pedidos" ? pedidosCompraSinVer : undefined,
+                      item.href === "/pedidos"
+                        ? pedidosCompraSinVer
+                        : item.href === "/pedidos-web"
+                          ? pedidosWebNuevos
+                          : undefined,
                     ),
                   )}
                 </div>

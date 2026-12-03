@@ -1,0 +1,148 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef } from "react";
+import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
+import { normalizarNombre } from "@/lib/tienda/texto";
+import { IconoCerrar } from "./iconos";
+import { Stepper } from "./stepper";
+import { useTienda } from "./tienda-provider";
+
+// El pedido en curso. En el celular sube desde abajo como una hoja (se llega
+// con el pulgar); en pantallas grandes entra por la derecha. Es un <dialog>
+// modal: el navegador atrapa el foco, cierra con Escape, deja la página de
+// atrás inerte y devuelve el foco al botón que lo abrió.
+export function CarritoSheet() {
+  const { sucursal, lineas, skuPorId, cotizacion, cambiar, fijar, carritoAbierto, setCarritoAbierto } = useTienda();
+  const ref = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const d = ref.current;
+    if (!d) return;
+    if (carritoAbierto && !d.open) d.showModal();
+    if (!carritoAbierto && d.open) d.close();
+  }, [carritoAbierto]);
+
+  const filas = lineas
+    .map((l) => ({ ...l, sku: skuPorId.get(l.skuId) }))
+    .filter((l): l is typeof l & { sku: NonNullable<typeof l.sku> } => !!l.sku);
+
+  // Subtotal en efectivo de cada producto, ya con la promo que le tocó.
+  function subtotalEfectivo(skuId: string) {
+    return cotizacion.items
+      .filter((i) => i.skuId === skuId)
+      .reduce((acc, i) => acc + i.cantidad * i.precioUnitario, 0);
+  }
+
+  const hayDiferencia = cotizacion.totalLista > cotizacion.totalEfectivo;
+
+  return (
+    <dialog
+      ref={ref}
+      onClose={() => setCarritoAbierto(false)}
+      onClick={(e) => {
+        // Un toque en el fondo oscuro (que cuenta como el propio <dialog>) lo cierra.
+        if (e.target === ref.current) setCarritoAbierto(false);
+      }}
+      aria-labelledby="carrito-titulo"
+      className="hoja hoja-lateral fixed inset-x-0 bottom-0 top-auto m-0 max-h-[88dvh] w-full max-w-none flex-col rounded-t-2xl open:flex md:inset-y-0 md:left-auto md:right-0 md:h-dvh md:max-h-none md:w-[440px] md:rounded-none"
+    >
+      <div className="flex h-16 shrink-0 items-center justify-between border-b border-border px-4">
+        <h2 id="carrito-titulo" className="font-display text-[22px] font-bold tracking-tight">
+          Tu pedido
+        </h2>
+        <button
+          type="button"
+          onClick={() => setCarritoAbierto(false)}
+          aria-label="Cerrar pedido"
+          className="press grid h-11 w-11 place-items-center rounded-full text-text hover:bg-bg-2"
+        >
+          <IconoCerrar className="h-6 w-6" />
+        </button>
+      </div>
+
+      {filas.length === 0 ? (
+        <div className="flex flex-1 flex-col items-center justify-center px-8 py-14 text-center">
+          <p className="font-display text-[22px] font-bold tracking-tight">Todavía no agregaste nada</p>
+          <p className="mt-2 text-[15px] text-text-2">Buscá tu bebida o mirá los combos y sumalos con un toque.</p>
+          <button
+            type="button"
+            onClick={() => setCarritoAbierto(false)}
+            className="press mt-6 h-12 rounded-xl bg-moe px-6 text-[15px] font-semibold text-white hover:bg-moe-deep"
+          >
+            Ver productos
+          </button>
+        </div>
+      ) : (
+        <>
+          <ul className="min-h-0 flex-1 divide-y divide-border overflow-y-auto overscroll-contain px-4">
+            {filas.map(({ skuId, cantidad, sku }) => {
+              const nombre = normalizarNombre(sku.nombre);
+              return (
+                <li key={skuId} className="py-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="text-[15px] font-medium leading-snug text-text">{nombre}</p>
+                      <p className="mt-0.5 text-[13px] text-text-2">{sku.presentacion}</p>
+                    </div>
+                    <p className="shrink-0 text-[15px] font-semibold tabular-nums text-text">
+                      {formatoMoneda.format(subtotalEfectivo(skuId))}
+                    </p>
+                  </div>
+                  <div className="mt-3 flex items-center justify-between">
+                    <Stepper
+                      cantidad={cantidad}
+                      nombre={nombre}
+                      onMenos={() => cambiar(skuId, -1)}
+                      onMas={() => cambiar(skuId, 1)}
+                    />
+                    <button
+                      type="button"
+                      onClick={() => fijar(skuId, 0)}
+                      className="press inline-flex h-11 items-center rounded-lg px-3 text-[14px] font-medium text-text-2 underline underline-offset-4 hover:text-moe"
+                      aria-label={`Quitar ${nombre} del pedido`}
+                    >
+                      Quitar
+                    </button>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="shrink-0 border-t border-border bg-bg p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+            {cotizacion.promociones.length > 0 && (
+              <p className="mb-3 rounded-lg bg-ok-bg px-3 py-2 text-[13px] text-ok">
+                Promo aplicada: {cotizacion.promociones.map(normalizarNombre).join(", ")}
+              </p>
+            )}
+            <div className="flex items-baseline justify-between">
+              <span className="text-[15px] text-text-2">Total en efectivo</span>
+              <span className="text-[26px] font-semibold leading-none tabular-nums">
+                {formatoMoneda.format(cotizacion.totalEfectivo)}
+              </span>
+            </div>
+            {hayDiferencia && (
+              <p className="mt-2 text-[13px] leading-snug text-text-2">
+                Con otro medio de pago sería {formatoMoneda.format(cotizacion.totalLista)}: las promos y el precio en
+                efectivo valen pagando con billete.
+              </p>
+            )}
+            <p className="mt-1.5 text-[13px] leading-snug text-text-2">
+              {sucursal.costoEnvio == null
+                ? "El envío se confirma con vos antes de despachar."
+                : `El envío se suma al final: ${formatoMoneda.format(sucursal.costoEnvio)}.`}
+            </p>
+            <Link
+              href={`/tienda/${sucursal.slug}/checkout`}
+              onClick={() => setCarritoAbierto(false)}
+              className="press mt-4 flex h-14 items-center justify-center rounded-xl bg-moe text-[16px] font-semibold text-white hover:bg-moe-deep"
+            >
+              Continuar con el pedido
+            </Link>
+          </div>
+        </>
+      )}
+    </dialog>
+  );
+}

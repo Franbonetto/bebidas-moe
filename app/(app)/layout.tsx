@@ -45,6 +45,15 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
     pedidosCompraSinVer = count ?? 0;
   }
 
+  // Pedidos de la tienda online que esperan que alguien los acepte. RLS hace
+  // que cada encargado cuente solo los de su sucursal y el dueño los de las
+  // dos. Alimenta el badge del menú; después lo mantiene al día el aviso del
+  // navegador (aviso-pedidos-web.tsx).
+  const { count: pedidosWebNuevos } = await supabase
+    .from("pedidos_web")
+    .select("id", { count: "exact", head: true })
+    .eq("estado", "nuevo");
+
   // "Carga inicial" está restringida a puedeVerCostos, salvo para quien
   // opera la sucursal satélite (Laprida): esa tiene su propia versión sin
   // costo (20261102090000_carga_inicial_laprida.sql). Solo se consulta
@@ -70,6 +79,7 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
       puedeVerCostos={puedeVerCostos}
       puedeCargaInicialLaprida={puedeCargaInicialLaprida}
       pedidosCompraSinVer={pedidosCompraSinVer}
+      pedidosWebNuevos={pedidosWebNuevos ?? 0}
     >
       {children}
     </AppShell>

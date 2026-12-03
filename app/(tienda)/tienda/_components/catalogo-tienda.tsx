@@ -1,0 +1,303 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { coincideFragmentos } from "@/lib/promociones";
+import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
+import type { SkuTienda } from "@/lib/tienda/tipos";
+import { CombosRiel } from "./combos-riel";
+import { HeroTienda } from "./hero-tienda";
+import { IconoFlechaDer, IconoPin } from "./iconos";
+import { TarjetaProducto, tinteDe } from "./tarjeta-producto";
+import { useTienda } from "./tienda-provider";
+
+const POR_PAGINA = 48;
+// Cuántos productos se muestran por categoría en la vista "Todo".
+// Se arman 10 por sección: en celular entran todos en el carrusel; de sm a lg se
+// ven 8 (filas completas de 3 y 4 columnas) y con 5 columnas se ven los 10.
+const POR_SECCION = 10;
+const VISIBLES_SIN_XL = 8;
+
+// Lista de resultados (categoría elegida o búsqueda): grilla común.
+const GRILLA =
+  "grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
+
+// Secciones de la vista "Todo": carrusel en celular (se recorre con el pulgar y
+// la página no se hace interminable), grilla desde sm.
+const RIEL_SECCION =
+  "riel riel-visible -mx-3 flex gap-3 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
+
+export function CatalogoTienda() {
+  const { sucursal, catalogo, busqueda, setBusqueda, cantidadDe, cambiar } = useTienda();
+
+  const [categoria, setCategoria] = useState<string | null>(null);
+  const [subcategoria, setSubcategoria] = useState<string | null>(null);
+  const [limite, setLimite] = useState(POR_PAGINA);
+
+  const texto = busqueda.trim();
+  const buscando = texto !== "";
+
+  // Cada categoría resuelve a su raíz: de ahí salen las secciones y el tinte.
+  const porId = useMemo(() => new Map(catalogo.categorias.map((c) => [c.id, c])), [catalogo.categorias]);
+  const raizDe = useMemo(() => {
+    const memo = new Map<string, string>();
+    for (const c of catalogo.categorias) {
+      let actual = c;
+      while (actual.padreId && porId.has(actual.padreId)) actual = porId.get(actual.padreId)!;
+      memo.set(c.id, actual.id);
+    }
+    return memo;
+  }, [catalogo.categorias, porId]);
+
+  const raices = useMemo(() => catalogo.categorias.filter((c) => c.padreId == null), [catalogo.categorias]);
+  const hijas = useMemo(
+    () => (categoria ? catalogo.categorias.filter((c) => c.padreId === categoria) : []),
+    [catalogo.categorias, categoria],
+  );
+
+  const tintePorRaiz = useMemo(
+    () => new Map(raices.map((r) => [r.id, tinteDe(hashTexto(r.nombre))])),
+    [raices],
+  );
+  const tinteDeSku = (s: SkuTienda) => tintePorRaiz.get(raizDe.get(s.categoriaId) ?? "") ?? tinteDe(0);
+
+  const promoCantidadPorSku = useMemo(
+    () => new Map(catalogo.promosCantidad.map((p) => [p.skuId, p])),
+    [catalogo.promosCantidad],
+  );
+
+  const filtrados = useMemo(() => {
+    const ids = new Set<string>();
+    if (subcategoria) ids.add(subcategoria);
+    else if (categoria) {
+      ids.add(categoria);
+      for (const c of catalogo.categorias) if (c.padreId === categoria) ids.add(c.id);
+    }
+    return catalogo.skus
+      .filter(
+        (s) =>
+          (ids.size === 0 || ids.has(s.categoriaId)) &&
+          coincideFragmentos(`${s.marca ?? ""} ${s.nombre} ${s.presentacion}`, texto),
+      )
+      .sort(conStockPrimero);
+  }, [catalogo.skus, catalogo.categorias, categoria, subcategoria, texto]);
+
+  // Vista "Todo": una sección por categoría raíz, con los primeros productos.
+  const secciones = useMemo(() => {
+    if (buscando || categoria) return [];
+    const grupos = new Map<string, SkuTienda[]>();
+    for (const s of catalogo.skus) {
+      const raiz = raizDe.get(s.categoriaId);
+      if (!raiz) continue;
+      grupos.set(raiz, [...(grupos.get(raiz) ?? []), s]);
+    }
+    return raices
+      .filter((r) => grupos.has(r.id))
+      .map((r) => ({ categoria: r, skus: grupos.get(r.id)!.sort(conStockPrimero) }))
+      // Una categoría sin nada para pedir no abre la lista: va al final.
+      .sort((a, b) => Number(b.skus.some((s) => s.disponible)) - Number(a.skus.some((s) => s.disponible)));
+  }, [buscando, categoria, catalogo.skus, raices, raizDe]);
+
+  function elegirCategoria(id: string | null) {
+    setCategoria(id);
+    setSubcategoria(null);
+    setLimite(POR_PAGINA);
+    // Al cambiar de categoría la lista vuelve a arrancar desde arriba del catálogo.
+    document.getElementById("catalogo")?.scrollIntoView({ block: "start" });
+  }
+
+  function tarjeta(s: SkuTienda, className = "") {
+    return (
+      <TarjetaProducto
+        key={s.id}
+        className={className}
+        sku={s}
+        tinte={tinteDeSku(s)}
+        cantidad={cantidadDe(s.id)}
+        promo={promoCantidadPorSku.get(s.id)}
+        onCambiar={(d) => cambiar(s.id, d)}
+      />
+    );
+  }
+
+  return (
+    <div>
+      {!buscando && <HeroTienda />}
+
+      <div className="mx-auto max-w-[1240px] px-3 sm:px-4">
+        {/* Una sola vez, en vez de repetirlo en cada tarjeta: el precio grande es el de efectivo. */}
+        <p className="pt-4 text-[13.5px] text-text-2 md:pt-6">
+          Los precios son pagando en efectivo. Con otro medio de pago rige el precio de lista.
+        </p>
+
+        {!buscando && !categoria && <CombosRiel />}
+
+        <section id="catalogo" aria-label="Catálogo" className="scroll-mt-14 pt-6 md:scroll-mt-16 md:pt-9">
+          {/* Categorías: fijas bajo el encabezado, para cambiar de rubro sin volver arriba. */}
+          <div className="sticky top-14 z-20 -mx-3 flex items-start gap-2 border-b border-border bg-bg px-3 py-2.5 sm:-mx-4 sm:px-4 md:top-16">
+            {/* En el celular el encabezado no tiene lugar para la sucursal, y de ella dependen precios y stock: queda siempre a la vista acá. */}
+            <Link
+              href="/tienda"
+              aria-label={`Sucursal ${sucursal.nombre}. Cambiar de sucursal`}
+              className="press inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full border border-borde-campo px-3.5 text-[14.5px] font-medium text-text md:hidden"
+            >
+              <IconoPin className="h-[18px] w-[18px]" />
+              {sucursal.nombre}
+            </Link>
+            <nav aria-label="Categorías" className="min-w-0 flex-1">
+              <ul className="riel flex gap-2 overflow-x-auto">
+                <li>
+                  <Chip activo={categoria == null} onClick={() => elegirCategoria(null)}>
+                    Todo
+                  </Chip>
+                </li>
+                {raices.map((c) => (
+                  <li key={c.id}>
+                    <Chip activo={categoria === c.id} onClick={() => elegirCategoria(c.id)}>
+                      {normalizarNombre(c.nombre)}
+                    </Chip>
+                  </li>
+                ))}
+              </ul>
+              {hijas.length > 0 && (
+                <ul className="riel mt-2 flex gap-2 overflow-x-auto">
+                  <li>
+                    <Chip chico activo={subcategoria == null} onClick={() => setSubcategoria(null)}>
+                      Todas
+                    </Chip>
+                  </li>
+                  {hijas.map((c) => (
+                    <li key={c.id}>
+                      <Chip chico activo={subcategoria === c.id} onClick={() => setSubcategoria(c.id)}>
+                        {normalizarNombre(c.nombre)}
+                      </Chip>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </nav>
+          </div>
+
+          {buscando && (
+            <h2 className="pt-5 font-display text-[22px] font-bold tracking-tight" aria-live="polite">
+              {filtrados.length === 0
+                ? "Sin resultados"
+                : `${filtrados.length} ${filtrados.length === 1 ? "resultado" : "resultados"} para «${texto}»`}
+            </h2>
+          )}
+
+          {filtrados.length === 0 ? (
+            <div className="mx-auto max-w-[420px] py-14 text-center">
+              <p className="font-display text-[22px] font-bold tracking-tight">No encontramos eso</p>
+              <p className="mt-2 text-[15px] text-text-2">
+                Probá con otra palabra, con la marca, o mirá todo el catálogo.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setBusqueda("");
+                  elegirCategoria(null);
+                }}
+                className="press mt-5 inline-flex h-12 items-center rounded-xl bg-moe px-6 text-[15px] font-semibold text-white hover:bg-moe-deep"
+              >
+                Ver todo el catálogo
+              </button>
+            </div>
+          ) : secciones.length > 0 ? (
+            <div className="space-y-10 pt-6 md:space-y-12">
+              {secciones.map(({ categoria: c, skus }) => (
+                <section key={c.id} aria-labelledby={`cat-${c.id}`}>
+                  <div className="mb-3 flex items-center justify-between gap-3 md:mb-4">
+                    <h2
+                      id={`cat-${c.id}`}
+                      className="min-w-0 font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]"
+                    >
+                      {normalizarNombre(c.nombre)}
+                    </h2>
+                    {skus.length > POR_SECCION && (
+                      <button
+                        type="button"
+                        onClick={() => elegirCategoria(c.id)}
+                        className="press inline-flex h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2 text-[14px] font-semibold text-moe hover:bg-moe-soft"
+                        aria-label={`Ver los ${skus.length} productos de ${normalizarNombre(c.nombre)}`}
+                      >
+                        Ver todo ({skus.length})
+                        <IconoFlechaDer className="h-4 w-4" />
+                      </button>
+                    )}
+                  </div>
+                  <ul className={RIEL_SECCION}>
+                    {skus.slice(0, POR_SECCION).map((s, i) =>
+                      tarjeta(
+                        s,
+                        // Ancho fijo en el carrusel; los dos últimos solo se ven en celular y con 5 columnas.
+                        `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= VISIBLES_SIN_XL ? "sm:hidden xl:flex" : ""}`,
+                      ),
+                    )}
+                    {skus.length > POR_SECCION && (
+                      <li className="grid w-[132px] shrink-0 place-items-center sm:hidden">
+                        <button
+                          type="button"
+                          onClick={() => elegirCategoria(c.id)}
+                          className="press flex h-24 w-full flex-col items-center justify-center gap-1 rounded-xl bg-bg-2 px-2 text-center text-[14px] font-semibold text-moe"
+                        >
+                          Ver todo
+                          <span className="text-[13px] font-medium text-text-2">{skus.length} productos</span>
+                        </button>
+                      </li>
+                    )}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          ) : (
+            <>
+              <ul className={`${GRILLA} pt-6`}>{filtrados.slice(0, limite).map((s) => tarjeta(s))}</ul>
+              {limite < filtrados.length && (
+                <div className="pt-8 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setLimite((l) => l + POR_PAGINA)}
+                    className="press h-12 rounded-xl border border-border-strong px-6 text-[15px] font-medium text-text hover:bg-bg-2"
+                  >
+                    Ver más productos ({filtrados.length - limite})
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}
+
+// Dentro de una lista, lo que hay para pedir va primero y lo agotado al final.
+function conStockPrimero(a: SkuTienda, b: SkuTienda) {
+  return Number(b.disponible) - Number(a.disponible);
+}
+
+function Chip({
+  activo,
+  onClick,
+  children,
+  chico = false,
+}: {
+  activo: boolean;
+  onClick: () => void;
+  children: React.ReactNode;
+  chico?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={activo}
+      className={`press inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-4 font-medium ${
+        chico ? "h-9 text-[13.5px]" : "h-11 text-[14.5px]"
+      } ${activo ? "bg-text text-white" : "bg-bg-2 text-text hover:bg-border"}`}
+    >
+      {children}
+    </button>
+  );
+}

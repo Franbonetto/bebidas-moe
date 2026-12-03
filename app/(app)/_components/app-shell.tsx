@@ -4,6 +4,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { Sidebar } from "./sidebar";
 import { Header } from "./header";
+import { AvisoPedidosWeb } from "./aviso-pedidos-web";
 
 export function AppShell({
   nombre,
@@ -11,6 +12,7 @@ export function AppShell({
   puedeVerCostos,
   puedeCargaInicialLaprida,
   pedidosCompraSinVer,
+  pedidosWebNuevos: pedidosWebNuevosInicial = 0,
   children,
 }: {
   nombre: string;
@@ -18,10 +20,13 @@ export function AppShell({
   puedeVerCostos: boolean;
   puedeCargaInicialLaprida?: boolean;
   pedidosCompraSinVer?: number;
+  pedidosWebNuevos?: number;
   children: ReactNode;
 }) {
   const [menuAbierto, setMenuAbierto] = useState(false);
   const pathname = usePathname();
+  // Arranca con lo que contó el servidor y lo va corrigiendo el aviso cada 20s.
+  const [pedidosWebNuevos, setPedidosWebNuevos] = useState(pedidosWebNuevosInicial);
 
   // Al pasar a desktop (lg:) la sidebar deja de ser drawer y el fondo
   // oscuro desaparece, así que un menú que quedó "abierto" no se ve pero
@@ -42,12 +47,14 @@ export function AppShell({
 
   return (
     <div className="flex min-h-screen bg-bg">
+      <AvisoPedidosWeb inicial={pedidosWebNuevosInicial} sonar={rol !== "dueno"} onCambio={setPedidosWebNuevos} />
       <Sidebar
         nombre={nombre}
         rol={rol}
         puedeVerCostos={puedeVerCostos}
         puedeCargaInicialLaprida={puedeCargaInicialLaprida}
         pedidosCompraSinVer={pedidosCompraSinVer}
+        pedidosWebNuevos={pedidosWebNuevos}
         abierto={menuAbierto}
         onCerrar={() => setMenuAbierto(false)}
       />

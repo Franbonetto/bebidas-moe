@@ -47,6 +47,25 @@
   --color-info-bg: var(--info-bg);
   --font-sans: var(--font-inter);
   --radius-card: var(--radius-card);
+
+  /* Tienda online (app/(tienda)): rojo Moe apretado para el estado pulsado,
+     tintes suaves por categoría para los mosaicos sin foto, y sus dos
+     tipografías (se cargan en app/(tienda)/tienda/layout.tsx). Los tintes
+     van en hex a propósito: oklch() no existe en los Chrome viejos que
+     todavía andan por el mostrador. */
+  --color-moe-deep: #a81812;
+  /* Texto secundario sobre los tintes de categoría (6.5:1); text-2 ahí no llega a 4.5. */
+  --color-ink-2: #52525b;
+  /* Borde de campos y selectores: 3.5:1 sobre blanco (WCAG 1.4.11). border-strong no llega a 2:1. */
+  --color-borde-campo: #85858f;
+  --color-tint-1: #fbedea;
+  --color-tint-2: #f7f0e3;
+  --color-tint-3: #eaf3ea;
+  --color-tint-4: #e8f1f8;
+  --color-tint-5: #f1ecf8;
+  --color-tint-6: #ededf0;
+  --font-display: var(--font-bricolage);
+  --font-ui: var(--font-geist);
 }
 
 body {

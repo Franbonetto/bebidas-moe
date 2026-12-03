@@ -1,0 +1,154 @@
+"use client";
+
+import { useMemo, useRef, useState } from "react";
+import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
+import { normalizarNombre } from "@/lib/tienda/texto";
+import { IconoTilde } from "./iconos";
+import { useTienda } from "./tienda-provider";
+
+// Cuántos combos se ven en el riel antes de "Ver todas": con decenas cargados,
+// un riel interminable es un muro. Los demás se abren en una grilla.
+const VISIBLES_EN_RIEL = 6;
+
+// Combos y promociones armados por Moe, en un riel horizontal: hay muchos y,
+// apilados, empujaban el catálogo diez pantallas más abajo. Cada combo suma
+// sus productos al pedido; el motor de precios reconoce el combo solo (igual
+// que el POS) y aplica el total cargado.
+export function CombosRiel() {
+  const { catalogo, skuPorId, cambiar } = useTienda();
+
+  // Solo los combos con todos sus productos disponibles en esta sucursal.
+  const combos = useMemo(
+    () =>
+      catalogo.combos
+        .filter((c) => c.items.length > 0 && c.items.every((i) => skuPorId.get(i.skuId)?.disponible))
+        .map((c) => {
+          const total = c.items.reduce((acc, i) => acc + i.precioPromocional, 0);
+          const lista = c.items.reduce(
+            (acc, i) => acc + (skuPorId.get(i.skuId)?.precioLista ?? 0) * i.cantidadRequerida,
+            0,
+          );
+          const ahorro = Math.max(0, lista - total);
+          // Un ahorro de unos pesos no es un argumento: solo se muestra si pesa (2% o más).
+          return { ...c, total, ahorro: lista > 0 && ahorro / lista >= 0.02 ? ahorro : 0 };
+        }),
+    [catalogo.combos, skuPorId],
+  );
+
+  const [verTodas, setVerTodas] = useState(false);
+
+  if (combos.length === 0) return null;
+
+  const hayMas = combos.length > VISIBLES_EN_RIEL;
+  const lista = verTodas ? combos : combos.slice(0, VISIBLES_EN_RIEL);
+
+  return (
+    <section aria-labelledby="titulo-combos" className="pt-6 md:pt-8">
+      <div className="flex items-center justify-between gap-3">
+        <h2 id="titulo-combos" className="min-w-0 font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]">
+          Combos y promos
+        </h2>
+        {hayMas && (
+          <button
+            type="button"
+            onClick={() => setVerTodas((v) => !v)}
+            aria-expanded={verTodas}
+            className="press inline-flex h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2 text-[14px] font-semibold text-moe hover:bg-moe-soft"
+          >
+            {verTodas ? "Ver menos" : `Ver todas (${combos.length})`}
+          </button>
+        )}
+      </div>
+
+      <ul
+        tabIndex={verTodas ? undefined : 0}
+        aria-label={verTodas ? "Combos y promos" : "Combos y promos, lista que se desplaza horizontalmente"}
+        className={
+          verTodas
+            ? "mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+            : "riel riel-visible -mx-3 mt-3 flex gap-3 overflow-x-auto px-3 pb-3 sm:-mx-4 sm:px-4 md:mx-0 md:px-0"
+        }
+      >
+        {lista.map((c) => (
+          <ComboTarjeta
+            key={c.id}
+            nombre={normalizarNombre(c.nombre)}
+            total={c.total}
+            ahorro={c.ahorro}
+            contenido={c.items
+              .map((i) => {
+                const s = skuPorId.get(i.skuId);
+                const nombreSku = s ? `${normalizarNombre(s.nombre)} ${s.presentacion}` : "Producto";
+                return i.cantidadRequerida > 1 ? `${i.cantidadRequerida} × ${nombreSku}` : nombreSku;
+              })
+              .join(" + ")}
+            ancho={verTodas ? "" : "w-[244px] shrink-0 md:w-[280px]"}
+            onAgregar={() => c.items.forEach((i) => cambiar(i.skuId, i.cantidadRequerida))}
+          />
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function ComboTarjeta({
+  nombre,
+  total,
+  ahorro,
+  contenido,
+  ancho,
+  onAgregar,
+}: {
+  nombre: string;
+  total: number;
+  ahorro: number;
+  contenido: string;
+  ancho: string;
+  onAgregar: () => void;
+}) {
+  const [agregado, setAgregado] = useState(false);
+  const temporizador = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function agregar() {
+    onAgregar();
+    setAgregado(true);
+    if (temporizador.current) clearTimeout(temporizador.current);
+    temporizador.current = setTimeout(() => setAgregado(false), 1600);
+  }
+
+  return (
+    <li className={`flex flex-col rounded-2xl border border-border bg-bg-2 p-4 ${ancho}`}>
+      <h3 className="line-clamp-2 font-display text-[18px] font-bold leading-tight tracking-tight text-balance">
+        {nombre}
+      </h3>
+      {/* El detalle del combo en una sola línea corrida: el que quiere ver qué trae lo lee, el resto no tropieza con una lista. */}
+      <p className="mt-1.5 line-clamp-2 text-[13px] leading-snug text-text-2">{contenido}</p>
+
+      <div className="mt-auto flex items-end justify-between gap-3 pt-4">
+        <div>
+          <p className="text-[22px] font-semibold leading-none tabular-nums">{formatoMoneda.format(total)}</p>
+          {ahorro > 0 && (
+            <p className="mt-1.5 text-[12.5px] font-medium text-ok">Ahorrás {formatoMoneda.format(ahorro)}</p>
+          )}
+        </div>
+        <button
+          type="button"
+          onClick={agregar}
+          className={`press inline-flex h-11 min-w-[104px] items-center justify-center gap-1.5 rounded-xl px-4 text-[14px] font-semibold ${
+            agregado ? "bg-text text-white" : "bg-moe text-white hover:bg-moe-deep"
+          }`}
+          aria-label={agregado ? `${nombre} agregado al pedido` : `Agregar combo ${nombre}`}
+        >
+          {agregado ? (
+            <>
+              <IconoTilde className="h-[18px] w-[18px]" />
+              Listo
+            </>
+          ) : (
+            "Agregar"
+          )}
+        </button>
+      </div>
+    </li>
+  );
+}

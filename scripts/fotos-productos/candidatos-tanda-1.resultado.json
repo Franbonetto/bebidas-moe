@@ -1,0 +1,560 @@
+[
+ {
+  "skuId": "a9ffa383-63b5-4a95-9cdc-002a746877ab",
+  "nombre": "Brahma | Brahma 473 | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/BrahmaLagerBeer_473ml.jpg?v=1732905546"
+ },
+ {
+  "skuId": "59f823e4-45ad-45e0-a2c3-9b3e4fbebc19",
+  "nombre": "Heineken | Heineken | 473ml",
+  "estado": "ok",
+  "fuente": "https://vinosylicores.com/cdn/shop/files/8280-1_1800x1800_4fbc5b36-6968-41f1-9ef5-3a3a77354b7e.webp?v=1752457833&width=1214"
+ },
+ {
+  "skuId": "97c4bd7b-79db-4939-a9b2-727b9536424e",
+  "nombre": "Heineken | Heineken porron | 330ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/005/903/013/products/diseno-sin-titulo-2025-05-22t183525-169-33626039ec0813bd4817479321316471-640-0.webp"
+ },
+ {
+  "skuId": "233f0993-df31-463a-94b3-62ccaf86ddd6",
+  "nombre": "Quilmes | Quilmes 1890 | 473ml",
+  "estado": "ok",
+  "fuente": "https://toledodigitalar.vtexassets.com/arquivos/ids/178345/98013.jpg?v=638796911769000000"
+ },
+ {
+  "skuId": "5be0944f-0892-4fad-b747-45b1acbc625c",
+  "nombre": "Schneider | Schneider | 473ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/SchneiderLagerBeer_473ml.webp?v=1733230198&width=840"
+ },
+ {
+  "skuId": "058594ea-3112-4ee0-bdfa-422c045b70af",
+  "nombre": "Coca-Cola | Coca Cola 2.25L | 2250ml",
+  "estado": "ok",
+  "fuente": "https://wongfood.vtexassets.com/arquivos/ids/473742/frontal1-40085.jpg?v=637680478556670000"
+ },
+ {
+  "skuId": "7210b596-2fe7-4d05-81d3-c257d6265089",
+  "nombre": "Imperial | Imperial Ipa | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/ImperialIPABeer_473ml.webp?v=1733161496"
+ },
+ {
+  "skuId": "c8a129e7-36a8-4cc2-97a2-acc5dfbebbbb",
+  "nombre": "Imperial | Imperial Lager | 473ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/144/141/products/whatsapp-image-2021-06-30-at-19-46-111-305d3e1f09abcdb02a16250949248790-640-0.webp"
+ },
+ {
+  "skuId": "2e360c67-d6ed-4ee2-9ce9-25c316dea81e",
+  "nombre": "Schneider | Schneider | 710ml",
+  "estado": "ok",
+  "fuente": "https://gdu-multimedia.azurewebsites.net/api/gdu/multimedia/20d6849c-f284-4c4a-be3b-d9b379fbf417/content"
+ },
+ {
+  "skuId": "7600cb5f-f37b-4928-a0eb-b10ce9c1198c",
+  "nombre": "Branca | Fernet Branca | 750ml",
+  "estado": "ok",
+  "fuente": "http://flaskfinewines.com/cdn/shop/files/210000000754.jpg?v=1750267030"
+ },
+ {
+  "skuId": "f622bf2b-e8c1-40ed-9711-84c98b5a3ae9",
+  "nombre": "Speed | Speed | 473ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/002/483/999/products/imagen-web-117-f7114e50baf90d6e2817633880477619-640-0.webp"
+ },
+ {
+  "skuId": "00735524-f492-4ac3-9803-ebd3efd9f1c1",
+  "nombre": "Corona | Corona | 330ml",
+  "estado": "ok",
+  "fuente": "https://tb-static.uber.com/prod/image-proc/processed_images/c62e066da9b3f9972e850d0ab4047f55/e0b5f48f76ed66702f2c6f7df0cab2dd.jpeg"
+ },
+ {
+  "skuId": "cba8aaf7-e03c-412e-a37f-894c75d338f3",
+  "nombre": "Heineken | Heineken laton 710cc | 710ml",
+  "estado": "ok",
+  "fuente": "https://ardiaprod.vtexassets.com/arquivos/ids/320018/Cerveza-Heineken-lata-710-Ml-_1.jpg?v=638599512060670000"
+ },
+ {
+  "skuId": "b51d1016-5308-428a-8186-5484c88389fb",
+  "nombre": "Amstel | Amstel | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/AmstelLagerBeer_473ml.webp?v=1733222993"
+ },
+ {
+  "skuId": "c0298c1a-a4de-449e-9319-c0f76dff764b",
+  "nombre": "Corona | Corona 710ml | 710ml",
+  "estado": "ok",
+  "fuente": "https://ardiaprod.vtexassets.com/arquivos/ids/363991/Cerveza-Corona-Botella-No-Retornable-710-Ml-_1.png?v=639053762985230000"
+ },
+ {
+  "skuId": "1f9489dd-5999-4925-87d3-7926e2402323",
+  "nombre": "Quilmes | Quilmes 1890 710cc | 710ml",
+  "estado": "ok",
+  "fuente": "https://ashebebidas.com.ar/static/images/catalogo/cerveza-quilmes-1890-laton-710ml.webp"
+ },
+ {
+  "skuId": "17a675f6-7c0e-4323-8d29-ab89a1d2c690",
+  "nombre": "Coca-Cola | Coca Cola 3L | 3000ml",
+  "estado": "ok",
+  "fuente": "https://www.kroger.com/product/images/xlarge/front/0004900001259"
+ },
+ {
+  "skuId": "bb5b562a-669e-4520-93dc-aab64e524562",
+  "nombre": "Andes | Andes Ipa LATA | 473ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/182111/Cerveza-Rubia-Origen-Ipa-Lata-Andes-473cc-2-429793.jpg?v=639009768468830000"
+ },
+ {
+  "skuId": "5f44daa5-b69e-460c-ac3a-7a3d2b00abb6",
+  "nombre": "Stella Artois | Stella Artois | 473ml",
+  "estado": "ok",
+  "fuente": "https://www.distribuidorabebidas.com.uy/wp-content/uploads/sites/31/2019/10/Stella-artois-473.jpg"
+ },
+ {
+  "skuId": "8bb241cb-5b03-4f33-8923-d99a444c44af",
+  "nombre": "Cordero | Cordero MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://storage.googleapis.com/cf-max/items/igm/1500x1500/7798159947989-1.jpg"
+ },
+ {
+  "skuId": "418c1278-1a3d-4ccd-9579-6489f2220c4c",
+  "nombre": "Imperial | Imperial cream stout | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/ImperialCreamStoutBeer_473ml.jpg?v=1733163361"
+ },
+ {
+  "skuId": "d52c8b67-620d-44d8-80ab-ae82f0b86b2e",
+  "nombre": "Andes | Andes Roja | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/AndesRedLagerBeer_473ml.jpg?v=1755522575"
+ },
+ {
+  "skuId": "dcde0707-955e-4ff5-9780-5160fcd3ce31",
+  "nombre": "Trumpeter | Trumpeter Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/83034750/83034750-1-fr.png"
+ },
+ {
+  "skuId": "0e7227a9-eae7-4e86-b3fb-286c5ebf1d4c",
+  "nombre": "Alma Mora | Alma Mora MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://winenliquor.com/wp-content/uploads/Alma-Mora-Malbec-750ml-Wine-N-Liquor.jpg"
+ },
+ {
+  "skuId": "e0fc046e-2efc-412e-94e2-1f8d17e0c2f8",
+  "nombre": "Heineken | Heineken Sin Alcohol | 330ml",
+  "estado": "ok",
+  "fuente": "https://www.heineken.com/media/vvlbqeou/heineken-00-can-33ml-sleek.png"
+ },
+ {
+  "skuId": "ffa2611f-3d75-4fb2-8faf-7433ada8f8dc",
+  "nombre": "Branca | Fernet Branca | 1000ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/FernetBrancaFratelliAperitivoBitter_1L.jpg?v=1731953364"
+ },
+ {
+  "skuId": "bac1c1f0-63cf-4b8c-99f3-904dfad194bd",
+  "nombre": "Miller | Miller | 600ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/579376/Cerveza-Miller-600-Ml-1-4329.jpg?v=637215672400230000"
+ },
+ {
+  "skuId": "20a67166-db81-4e10-9ccc-9c3166323b43",
+  "nombre": "Imperial | Imperial Golden | 473ml",
+  "estado": "ok",
+  "fuente": "https://labarraccu.com.ar/cdn/shop/files/hero_original_1d7d15c0-ca16-4290-ade7-b27fb13387d1_800x.png?v=1787216593"
+ },
+ {
+  "skuId": "fb123db9-f9bc-441f-b556-66bdd112a308",
+  "nombre": "Grolsch | Grolsch | 473ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/GrolschLagerBeer_473ml.jpg?v=1733225603&width=840"
+ },
+ {
+  "skuId": "e2149840-e2af-4022-8a63-2a5ad6c80cd3",
+  "nombre": "Nicasia | Nicasia RED BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Screenshot2025-01-15at15-47-05156121-800-auto_ImagenPNG800x800pixels.png?v=1736966833"
+ },
+ {
+  "skuId": "dc9fbb34-eb4b-416b-a7e0-0bebb7b4708e",
+  "nombre": "Gancia | Gancia | 1000ml",
+  "estado": "ok",
+  "fuente": "http://argewine.com/cdn/shop/files/Aperitivo_Gancia_Americano.png?v=1728128817"
+ },
+ {
+  "skuId": "6ac03988-8e41-428a-ae7f-5b962f822d3b",
+  "nombre": "Imperial | Imperial APA lata | 473ml",
+  "estado": "ok",
+  "fuente": "https://labarraccu.com.ar/cdn/shop/files/hero_original_aae7ca43-fa11-4528-8aa2-35e89298b7e4_800x.png?v=1787216529"
+ },
+ {
+  "skuId": "827d24cc-9a80-49b9-9ba4-115d836cdffb",
+  "nombre": "Cepita | Cepita | 1000ml",
+  "estado": "ok",
+  "fuente": "https://www.casa-segal.com/wp-content/uploads/2020/03/cepita-botella-naranja.png"
+ },
+ {
+  "skuId": "6a9e5a92-ba26-4c5f-a213-13678caa446f",
+  "nombre": "Schweppes | Schweppes Tonica | 1500ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/930478/12111302006.jpg?v=639256195188300000"
+ },
+ {
+  "skuId": "6f939367-fb84-46b7-a880-f772ebd735f4",
+  "nombre": "Branca | Fernet Branca | 450ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/006/757/969/products/35-5b6900b32d6a0fafee17750534201734-1024-1024.webp"
+ },
+ {
+  "skuId": "c3c663fc-76b6-4719-a284-107df5fc2fa3",
+  "nombre": "Portillo | Portillo MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.marketviewliquor.com/mm5/graphics/00000001/PORTILLOMALBEC.jpg"
+ },
+ {
+  "skuId": "2268f9b6-59ea-42d5-bbc9-a5ed7940c253",
+  "nombre": "Schneider | Schneider Limón | 473ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/798/865/products/315713582-d7633453c2c03ba96117677640922933-1024-1024.webp"
+ },
+ {
+  "skuId": "1093ef7b-97ef-4b93-a813-ac896802e0d1",
+  "nombre": "Sprite | Sprite | 2250ml",
+  "estado": "ok",
+  "fuente": "https://d2eebw31vcx88p.cloudfront.net/ecomodico/uploads/d43b16f33146c35395d7fb86a763655caf061f4f.jpg"
+ },
+ {
+  "skuId": "d7ebdf69-906a-41e4-9f55-1999c16deb02",
+  "nombre": "DV Catena | DV Catena Malbec Cabernet | 750ml",
+  "estado": "ok",
+  "fuente": "https://theargentino.com/cdn/shop/files/dv-catena-cabernet-malbec-750-ml.jpg?v=1754495058&width=416"
+ },
+ {
+  "skuId": "82ce9cb3-742d-49d2-961d-c9e43f7937b4",
+  "nombre": "Coca-Cola | Coca Cola 1.5L | 1500ml",
+  "estado": "ok",
+  "fuente": "https://resources.coca-colaentuhogar.com/media/catalog/product/i/m/imagem_colada.png?quality=100&fit=bounds&height=550&width=550&format=webp"
+ },
+ {
+  "skuId": "6ec6e0cc-4949-4c5e-befc-7956aab82657",
+  "nombre": "The Mula | The Mula Ipa | 1000ml",
+  "estado": "ok",
+  "fuente": "https://www.duxbeer.com.ar/web/public/uploads/5e1101f8c1f52187096161.jpg"
+ },
+ {
+  "skuId": "f2d755ba-16f6-46ea-b837-960647815676",
+  "nombre": "The Mula | The Mula Doble Ipa | 1000ml",
+  "estado": "ok",
+  "fuente": "https://www.duxbeer.com.ar/web/public/uploads/5e0e01b6bd567278548573.jpg"
+ },
+ {
+  "skuId": "46cc5cda-c544-4b42-a839-0e4715e7f7d0",
+  "nombre": "Gancia | Gancia LATA | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/GanciaAmericanoLimaLimonAperitif_473ml.jpg?v=1736180398"
+ },
+ {
+  "skuId": "21401eca-2a15-496c-b4bb-4e7bf5c4017f",
+  "nombre": "Patagonia | Patagonia Amber Lager Lata | 473ml",
+  "estado": "ok",
+  "fuente": "https://tadadelivery.com.uy/cdn/shop/files/Patagonia_Amber_Lager_Lata_473_portada.png?v=1794317788&width=1000"
+ },
+ {
+  "skuId": "582cf40a-6fb0-4b65-a767-23f91493214a",
+  "nombre": "The Mula | The Mula Apa | 1000ml",
+  "estado": "omitido",
+  "motivo": "La única foto disponible es una góndola con una mano: se deja el mosaico."
+ },
+ {
+  "skuId": "cafd138a-b8ec-4c56-9e90-6e79690389b7",
+  "nombre": "Sprite | Sprite | 3000ml",
+  "estado": "ok",
+  "fuente": "https://storage.googleapis.com/cord-bo-management-us-prod/public/images/7c/7cd7a5a41c985c9e9106edcb2be0715b9bdfb236aba291fad01e7a404322be99.jpg"
+ },
+ {
+  "skuId": "50b82be5-210d-4b98-b6cf-83f58d83e405",
+  "nombre": "Miller | Miller porron | 330ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_936728-MLU73304984668_122023-O.webp"
+ },
+ {
+  "skuId": "2268460b-92e5-4691-8da0-12df5f28a418",
+  "nombre": "Smirnoff | Smirnoff CLASICO | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Smirnoff_Vodka_Original_N_21_Classic_700_ml.webp?v=1731506200"
+ },
+ {
+  "skuId": "34207c3b-2665-43fa-b4ac-965267e40a5b",
+  "nombre": "Andes | Andes Negra | 473ml",
+  "estado": "ok",
+  "fuente": "https://carrefourar.vtexassets.com/arquivos/ids/793999/7792798002320_01.jpg?v=639046374330030000"
+ },
+ {
+  "skuId": "6013fb83-3aa4-4ace-b2e2-6d01385b47b0",
+  "nombre": "Imperial | Imperial Golden porron | 330ml",
+  "estado": "ok",
+  "fuente": "http://labarraccu.com.ar/cdn/shop/files/hero_original_cf31d042-7fdd-4607-8863-4d05e5ee4260.png?v=1787216571"
+ },
+ {
+  "skuId": "0342be7d-d164-4455-9ef1-92a708bfe120",
+  "nombre": "Schweppes | Schweppes Zero lata 354cc | 354ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/926768/12111302027-1.jpg?v=639240605608970000"
+ },
+ {
+  "skuId": "9fdd80db-c5db-4e87-ad0b-58162ad8490c",
+  "nombre": "Schneider | Schneider pomelo | 473ml",
+  "estado": "ok",
+  "fuente": "http://labarraccu.com.ar/cdn/shop/files/1600X1600_0ad6e8a1-2de8-4bd4-848b-11983bd63ef1.jpg?v=1790185966"
+ },
+ {
+  "skuId": "1604b534-832c-4c96-8109-9e6e0996793a",
+  "nombre": "Perro Callejero | Perro callejero BLEND DE MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn.powered-by-nitrosell.com/product_images/31/7510/large-perro-malbec-750ml-12-cs.jpg"
+ },
+ {
+  "skuId": "2093e8ec-1c48-49bd-a656-4eefc66a2f3f",
+  "nombre": "Killka | Killka MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.marketviewliquor.com/mm5/graphics/00000001/KILLKAMALBEC.jpg"
+ },
+ {
+  "skuId": "706277a6-0bea-46ff-8e75-026b98cda232",
+  "nombre": "Cinzano | Cinzano | 1000ml",
+  "estado": "ok",
+  "fuente": "http://bottleofitaly.com/cdn/shop/products/Cinzano-Vermouth-Rosso-100-cl-bottle-of-italy_grande.jpg?v=1673370659"
+ },
+ {
+  "skuId": "bc9e5aef-3f8f-4a1b-9262-292e9f7dbfbe",
+  "nombre": "Schweppes | Schweppes Pomelo | 2250ml",
+  "estado": "ok",
+  "fuente": "https://prod-resize.tiendainglesa.com.uy/images/medium/P419072-1.jpg?20240718180325,SCHWEPPES-Pomelo-Original-2.25-L-en-Tienda-Inglesa"
+ },
+ {
+  "skuId": "fde33536-f3c2-449b-b118-56d5a990ef55",
+  "nombre": "Esperado | Esperado SYRAH MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/65/thumb_64149_default_big.jpeg"
+ },
+ {
+  "skuId": "68739519-91d2-4213-ada6-cb5367f0f147",
+  "nombre": "Las Perdices | Las Perdices MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.liquorexpress.us/cdn/shop/products/s961518574427714645_p7196_i2_w800.jpg?v=1695113710"
+ },
+ {
+  "skuId": "0065a1ea-9224-41cb-8674-692062fa34d9",
+  "nombre": "Luigi Bosca | Luigi Bosca Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/2156750/2156750-1-fr.png"
+ },
+ {
+  "skuId": "6d46e372-0152-4e08-af02-1b17c899bce3",
+  "nombre": "Imperial | Imperial Roja | 473ml",
+  "estado": "ok",
+  "fuente": "http://labarraccu.com.ar/cdn/shop/files/hero_original_48bf1325-74c9-4553-b3ed-77fdad2f1bb0.png?v=1787216679"
+ },
+ {
+  "skuId": "a2fd35b7-f21a-4f66-bf38-d65540075dd9",
+  "nombre": "Coca-Cola | Coca Cola Zero 2.25L | 2250ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/799869-800-600?v=638349573657430000&width=800&height=600&aspect=true"
+ },
+ {
+  "skuId": "ae94251e-1159-4d73-aab7-c8c20badf54e",
+  "nombre": "Speed | Speed 269ml | 269ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_958605-MLA69389220359_052023-O.webp"
+ },
+ {
+  "skuId": "c2514057-62ea-46f8-a001-3fb1e81e64ff",
+  "nombre": "Andes | Andes Rubia 473 | 473ml",
+  "estado": "ok",
+  "fuente": "https://toledodigitalar.vtexassets.com/arquivos/ids/155602/2748.jpg?v=638671803608670000"
+ },
+ {
+  "skuId": "6ed0aaad-591f-462f-a3e6-ef0b928322c8",
+  "nombre": "Sprite | Sprite | 1500ml",
+  "estado": "ok",
+  "fuente": "https://resources.coca-colaentuhogar.com/media/catalog/product/s/p/sprite-limon-pnr-1.5l_1.png?quality=100&fit=bounds&height=550&width=550&format=webp"
+ },
+ {
+  "skuId": "7246098f-732d-4647-af3e-51de358107f7",
+  "nombre": "Hormiga negra | Hormiga negra MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://thewineengine.com/cdn/shop/files/hermiganegra.png?v=1757593683"
+ },
+ {
+  "skuId": "9c0524d9-35de-4d76-a0a0-155e50c40776",
+  "nombre": "The Mula | The Mula Clásica Amber | 1000ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_859190-MLA74683232519_022024-O.webp"
+ },
+ {
+  "skuId": "e6ca576a-218f-46b3-85cd-44aa88fe86fd",
+  "nombre": "The Mula | The Mula Clásica Golden | 1000ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_967077-MLA74683233105_022024-O.webp"
+ },
+ {
+  "skuId": "ff5ddcc3-15b7-456c-a4b4-0cf0f5c41940",
+  "nombre": "Santa Julia | Santa Julia Chenin Dulce | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.finewineandgoodspirits.com/ccstore/v1/images/?source=/file/v3490124042977282308/products/100046403_F1.jpg&height=475&width=475"
+ },
+ {
+  "skuId": "0925b7f4-886d-4512-bf63-ecc4cb6b25d1",
+  "nombre": "Salentein | Salentein Reserva Pinot | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.frappe.com.ar/4968-thickbox_default/salentein-reserve-pinot-noir-750-ml.jpg"
+ },
+ {
+  "skuId": "84ef56e8-7112-4db2-b6ed-ae1e3eced3ea",
+  "nombre": "Latitud 33 | Latitud 33 Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/BodegaChandonLatitud33MalbecWine_750ml.webp?v=1737387885&width=840"
+ },
+ {
+  "skuId": "fad4ce7a-84e7-4f01-8b2e-fa6e7ce852a2",
+  "nombre": "Trumpeter | Trumpeter RESERVA MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.mrdwine.com/cdn/shop/products/trumpeterreservemalbec2019.png?v=1635089232&width=1080"
+ },
+ {
+  "skuId": "778f2624-729d-4ef6-a998-f6177d9a1afe",
+  "nombre": "Schweppes | Schweppes Pomelo | 1500ml",
+  "estado": "omitido",
+  "motivo": "Solo se encontró la versión Zero; el producto cargado es el común. Mosaico hasta tener la foto correcta."
+ },
+ {
+  "skuId": "89957717-acbe-4b02-8079-67b93e437b11",
+  "nombre": "Coca-Cola | Coca Cola Zero | 1500ml",
+  "estado": "ok",
+  "fuente": "https://resources.coca-colaentuhogar.com/media/catalog/product/c/o/coca-cola-sin-azucar-pnr-1.5l_1.png?quality=100&fit=bounds&height=550&width=550&format=webp"
+ },
+ {
+  "skuId": "b9aa562d-e9ce-435b-9598-1e2a4e697aaa",
+  "nombre": "Dr. Lemon | Dr Lemon VODKA LIMON | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Screenshot2024-12-04at11-50-1812320703005.jpg_ImagenJPEG1000x1000pixels_-Escala_96.png?v=1733323827"
+ },
+ {
+  "skuId": "2bdd0ce4-5531-4627-b34f-68f049cc2173",
+  "nombre": "Rutini | Rutini Cabernet Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "http://costplusliquors.com/cdn/shop/products/RutiniCabernetSauvignonMalbec-750ML.jpg?v=1626450666"
+ },
+ {
+  "skuId": "d6967f05-2c7b-4e06-a245-836fb957de6b",
+  "nombre": "The Mula | The Mula Clásica Honey | 1000ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_719554-MLA74696365965_022024-O.webp"
+ },
+ {
+  "skuId": "46d2f88b-afe5-402c-97b2-a9dd8dc394be",
+  "nombre": "Jose figueroa | Hijos MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_823816-MLA54985024874_052023-O.webp"
+ },
+ {
+  "skuId": "753539c0-ddfe-4ebf-815a-fd3ba522c552",
+  "nombre": "Perro Callejero | Perro callejero PINOT NOIR | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/perro-pinot-ok1-e23218e9996fd6370316311306030604-640-0.webp"
+ },
+ {
+  "skuId": "a65cb21b-69fb-434a-9ef3-1ac450fb5fa4",
+  "nombre": "Schweppes | Schweppes Tonica lata | 310ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SchweppesTonicwater_310ml.jpg?v=1733327949"
+ },
+ {
+  "skuId": "ce9fcad6-52e8-42a1-a89e-1d9de36f9b1b",
+  "nombre": "Alambrado | Alambrado MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.thewinecellargroup.com/cdn/shop/files/0217123_png.jpg?v=1739808131"
+ },
+ {
+  "skuId": "f006dfed-c395-4231-a633-b7d6e8c73303",
+  "nombre": "Amalaya | Amalaya Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "http://wineonsale.com/cdn/shop/files/AmalayaMalbecBlend2022_1.jpg?v=1721409447"
+ },
+ {
+  "skuId": "f8dc2d06-a8d9-41df-a422-b68485908d0a",
+  "nombre": "Colón | Colon frutos rojos | 750ml",
+  "estado": "ok",
+  "fuente": "http://labarraccu.com.ar/cdn/shop/files/sec_image_original_ceec2811-fe7b-4d6f-b57c-5c6812fc7f5c.jpg?v=1787217072"
+ },
+ {
+  "skuId": "cce66e5b-2989-4264-bd30-d62479b66858",
+  "nombre": "Schneider | Schneider x6 473 | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "5be0944f-0892-4fad-b747-45b1acbc625c"
+ },
+ {
+  "skuId": "7a01ae04-3356-46e2-9ca6-ab876471fae4",
+  "nombre": "Quilmes | Quilmes 1890 pack x6 | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "233f0993-df31-463a-94b3-62ccaf86ddd6"
+ },
+ {
+  "skuId": "bbe4b7cc-64f4-453d-979d-165f1d5f63a2",
+  "nombre": "Brahma | Brahma x6 473 | unidad 473ml x1",
+  "estado": "copia",
+  "igualA": "a9ffa383-63b5-4a95-9cdc-002a746877ab"
+ },
+ {
+  "skuId": "ba23d0c1-f36c-471c-abfa-a74fe7e63b52",
+  "nombre": "Heineken | Heineken pack x6 | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "59f823e4-45ad-45e0-a2c3-9b3e4fbebc19"
+ },
+ {
+  "skuId": "29d00a96-11a3-4134-a186-38f005443e17",
+  "nombre": "Schneider | Schneider pack x6 710 | pack 710ml x6",
+  "estado": "copia",
+  "igualA": "2e360c67-d6ed-4ee2-9ce9-25c316dea81e"
+ },
+ {
+  "skuId": "31e106f5-be28-4a14-adc0-962637e650d7",
+  "nombre": "Imperial | Imperial Lager | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "c8a129e7-36a8-4cc2-97a2-acc5dfbebbbb"
+ },
+ {
+  "skuId": "285e8d58-5a0e-4d95-a3f0-22c39a7eb7f6",
+  "nombre": "Imperial | Imperial Golden | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "20a67166-db81-4e10-9ccc-9c3166323b43"
+ },
+ {
+  "skuId": "bea12cc2-eed9-435a-8c55-f2311137b44d",
+  "nombre": "Amstel | Amstel | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "b51d1016-5308-428a-8186-5484c88389fb"
+ },
+ {
+  "skuId": "8af87439-b216-4b40-a0ea-5d6316573f77",
+  "nombre": "Corona | Corona | pack 330ml x6",
+  "estado": "copia",
+  "igualA": "00735524-f492-4ac3-9803-ebd3efd9f1c1"
+ },
+ {
+  "skuId": "aa9cadba-79d3-4ee1-9512-75060784407f",
+  "nombre": "Heineken | Heineken porron | pack 330ml x6",
+  "estado": "copia",
+  "igualA": "97c4bd7b-79db-4939-a9b2-727b9536424e"
+ },
+ {
+  "skuId": "e1b29d5c-81d5-46c0-819c-587f2713ceff",
+  "nombre": "Imperial | Imperial Ipa | pack 473ml x6",
+  "estado": "copia",
+  "igualA": "7210b596-2fe7-4d05-81d3-c257d6265089"
+ }
+]

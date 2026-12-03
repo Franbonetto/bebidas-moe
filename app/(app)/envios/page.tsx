@@ -5,6 +5,7 @@ import { operaSucursal, esDueno, veCostos } from "@/lib/permisos";
 import { cargarDatosVenta } from "../vender/_lib/cargar-datos-venta";
 import { devolucionesPorVenta } from "../vender/_lib/devoluciones-por-venta";
 import { PosClient } from "../vender/_components/pos-client";
+import { cargarPedidoWebParaPos } from "../pedidos-web/_lib/cargar-para-pos";
 import { EnviosHistorialTable, type EnvioRow } from "./_components/envios-historial-table";
 
 // Mismo motivo que en /vender (ver el comentario de maxDuration allá):
@@ -15,9 +16,9 @@ export const maxDuration = 60;
 export default async function EnviosPage({
   searchParams,
 }: {
-  searchParams: Promise<{ sucursal?: string }>;
+  searchParams: Promise<{ sucursal?: string; pedidoWeb?: string }>;
 }) {
-  const { sucursal: sucursalParam } = await searchParams;
+  const { sucursal: sucursalParam, pedidoWeb: pedidoWebParam } = await searchParams;
   const supabase = await createClient();
 
   const { data: sucursales } = await traerTodo(
@@ -131,8 +132,25 @@ export default async function EnviosPage({
       .order("nombre"),
   );
 
+  // Pedido de la tienda online que mandó la bandeja para despachar con
+  // envío. Si no se puede cargar, se explica por qué en vez de ignorarlo.
+  const { pedido: pedidoWeb, aviso: avisoPedidoWeb } = await cargarPedidoWebParaPos(
+    supabase,
+    pedidoWebParam,
+    sucursal.id,
+    "envio",
+  );
+
   return (
     <div>
+      {avisoPedidoWeb && (
+        <div className="mb-3 rounded-card border border-warn/40 bg-warn-bg px-3 py-2 text-[13px] text-warn">
+          {avisoPedidoWeb}{" "}
+          <Link href="/pedidos-web" className="underline">
+            Volver a Pedidos web
+          </Link>
+        </div>
+      )}
       {sucursalesOperables.length > 1 && (
         <div className="mb-3 flex gap-2">
           {sucursalesOperables.map((s) => (
@@ -165,6 +183,7 @@ export default async function EnviosPage({
         empleados={empleados ?? []}
         modoEnvio
         esCentral={sucursal.es_central}
+        pedidoWebInicial={pedidoWeb}
       />
     </div>
   );
