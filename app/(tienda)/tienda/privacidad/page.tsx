@@ -10,7 +10,7 @@ export default function PrivacidadPage() {
   ];
 
   return (
-    <PaginaLegal titulo="Política de privacidad" actualizado="3 de diciembre de 2026">
+    <PaginaLegal titulo="Política de privacidad" actualizado="4 de diciembre de 2026">
       <Seccion titulo="Qué datos te pedimos">
         <p>Para armar tu pedido guardamos:</p>
         <ul className="list-disc space-y-1 pl-5">
@@ -40,8 +40,16 @@ export default function PrivacidadPage() {
       <Seccion titulo="Qué guardamos en tu celular">
         <p>
           La tienda guarda en tu navegador (no en nuestros servidores) el carrito que armaste, para que no lo pierdas
-          si cerrás la página, y que confirmaste ser mayor de edad, para no preguntártelo cada vez. No usamos cookies de
-          publicidad ni de seguimiento.
+          si cerrás la página, y que confirmaste ser mayor de edad, para no preguntártelo cada vez. No usamos cookies
+          de publicidad.
+        </p>
+      </Seccion>
+
+      <Seccion titulo="Estadísticas de uso">
+        <p>
+          Usamos Google Analytics para saber cuánta gente visita la tienda y qué páginas mira, de forma agregada (no
+          para identificarte a vos en particular). Para eso Google guarda una cookie en tu navegador. No cruzamos esta
+          información con tus datos de pedidos.
         </p>
       </Seccion>
 

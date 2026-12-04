@@ -1,8 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Geist } from "next/font/google";
+import Script from "next/script";
 import type { ReactNode } from "react";
 import { urlSitio } from "@/lib/sitio";
 import "./tienda.css";
+
+// Google Analytics (GA4) solo mide la tienda pública, nunca el sistema
+// interno: el script vive acá, en el layout de /tienda, y en ningún otro.
+// Sin NEXT_PUBLIC_GA_MEASUREMENT_ID no se carga nada (ej. en desarrollo local
+// si no está seteada).
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
 // Dos familias con carácter propio, distintas del sistema interno (que usa
 // Inter): Bricolage Grotesque para títulos y marcas (display con eje óptico,
@@ -46,5 +53,22 @@ export const viewport: Viewport = {
 };
 
 export default function TiendaLayout({ children }: { children: ReactNode }) {
-  return <div className={`tienda ${display.variable} ${ui.variable} min-h-dvh font-ui`}>{children}</div>;
+  return (
+    <div className={`tienda ${display.variable} ${ui.variable} min-h-dvh font-ui`}>
+      {GA_ID && (
+        <>
+          <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+          <Script id="ga4-init" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${GA_ID}');
+            `}
+          </Script>
+        </>
+      )}
+      {children}
+    </div>
+  );
 }
