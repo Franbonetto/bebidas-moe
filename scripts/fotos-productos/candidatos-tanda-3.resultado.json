@@ -1,0 +1,2098 @@
+[
+ {
+  "skuId": "662303fa-7295-41be-a0a1-9eba61c2f4a4",
+  "nombre": "The Mula | The Mula BLUEBERRY Botellin 500 | 500ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_772552-MLA49677135542_042022-O.webp"
+ },
+ {
+  "skuId": "7840bc9a-fd10-44c0-8462-0043a9f9f435",
+  "nombre": "Las Perdices | Partridge CHARDONNAY DULCE N | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/157163-800-800?v=639136897490630000&width=800&height=800&aspect=true"
+ },
+ {
+  "skuId": "7f5e2e61-78cc-4ab4-98d4-fca356a52e3c",
+  "nombre": "Aperol | Aperol 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/1fe80bc5-5bac-44fa-8d12-68919bd59b25-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "9d41c4fa-2cd2-4c67-9841-fe7d669f7566",
+  "nombre": "Salentein | Salentein  Blanc de Noirs | 750ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/396291/Espumante-Salentein-Blanc-De-Noirs-750ml-0779807486602-1.jpg?v=639288916077370000"
+ },
+ {
+  "skuId": "ab18f8a5-5366-46ed-9395-22ef7e87c528",
+  "nombre": "Lay's | Lays queso crema y cebolla | 77g",
+  "estado": "ok",
+  "fuente": "https://elahorroonline.com.ar/wp-content/uploads/2025/01/LAYS-Q-01.jpg"
+ },
+ {
+  "skuId": "d6e921a4-3b7d-4a7a-976e-e946b9a5e0c5",
+  "nombre": "Merle | Merle Pink 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/72/thumb_71544_default_big.jpeg"
+ },
+ {
+  "skuId": "e054b502-eadc-4979-a5fa-97e3aa26fbdb",
+  "nombre": "Portillo | Portillo Naranjo Dulce 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://dcdn-us.mitiendanube.com/stores/005/091/765/products/image2026072009524198941-a8e7286eefe9fe71e617872303702694-640-0.webp"
+ },
+ {
+  "skuId": "07a021f1-9596-406f-b537-ec4b7727bc8f",
+  "nombre": "Estrella Galicia | Estrella Galicia Porron | 355ml",
+  "estado": "ok",
+  "fuente": "https://dcdn-us.mitiendanube.com/stores/005/172/076/products/101752-estrella-galicia-lager-porron-355ml-003ded77a756f04dba17903589262905-1024-1024.webp"
+ },
+ {
+  "skuId": "0fa46f1e-b1a7-458b-9c6e-3f3912e47729",
+  "nombre": "Aquarius | Aquarius Limonada | 1.5l",
+  "estado": "ok",
+  "fuente": "https://www.casa-segal.com/wp-content/uploads/2020/03/aquarius-1.5-limonada.png"
+ },
+ {
+  "skuId": "14a86b1b-6bfc-419f-a265-92daf05b05dd",
+  "nombre": "Killka | Killka Chardonnay 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SalenteinKillkaChardonnayWine_750ml.jpg?v=1734013448"
+ },
+ {
+  "skuId": "1582f7e1-b52b-43f2-b9af-0a1ee8eaf048",
+  "nombre": "Monster | Monster Ultra Sunrise | 473ml",
+  "estado": "ok",
+  "fuente": "https://cdn.shopify.com/s/files/1/0570/2231/6753/files/monster-ultra-sunrise-473ml-3261031.webp?v=1784616367"
+ },
+ {
+  "skuId": "2109b320-4f3e-4a8a-8fa5-d6e68475028a",
+  "nombre": "Aristides | Aristides CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/766972/Vino-Tinto-Aristides-Cabernet-Sauvignon-750-Cc-1-21702.jpg?v=638108949743000000"
+ },
+ {
+  "skuId": "380a88d8-8d9b-42fe-8f62-f2e3fe3c812b",
+  "nombre": "Faxe | Faxe 10% Lata 1L | 1000ml",
+  "estado": "ok",
+  "fuente": "https://vinoroali.com/wp-content/uploads/2026/05/faxe-strong-1-1000x1000.jpg"
+ },
+ {
+  "skuId": "5aebb3a8-797d-4c3f-85d7-9e77642116f5",
+  "nombre": "Angelica zapata | Angelica zapata CABERNET FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/2126225511/2126225511-1-fr.png"
+ },
+ {
+  "skuId": "6b7fff03-65fc-45cf-8679-9ad132b77be7",
+  "nombre": "1888 | Sidra 1888 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://theargentino.com/cdn/shop/files/sidra1888.png?v=1754495238"
+ },
+ {
+  "skuId": "79a36794-d67f-4490-a92f-ea5d1e691de5",
+  "nombre": "Santa Julia | Santa Julia PINOT NOIR | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2023/02/Vino-Santa-Julia-Varietal-Pinot-Noir-750ml.jpg"
+ },
+ {
+  "skuId": "7d45c824-6b32-4dcc-84f4-f6aa15c0dcb6",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC ANCELOTTA | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/CHATEAUSUBSONICO_BIVARIETAL_CAMBIADOR_1000x.webp?v=1737991645"
+ },
+ {
+  "skuId": "7ea595ef-2a4b-4d23-ba7d-424dc655252d",
+  "nombre": "Las Perdices | Las Perdices Sauvignon Blanc 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156716/20-vino-blanco-sauvignon-blanc-las-perdices-6x750ml-3.jpg?v=639119589083900000"
+ },
+ {
+  "skuId": "80989066-dae0-40a2-b0b4-3079d62d0716",
+  "nombre": "Mosquita Muerta | Pispi BLEND DE TINTAS | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/MosquitaMuertaWinesPispiBlenddeTinta_750ml.jpg?v=1734448066"
+ },
+ {
+  "skuId": "8b3edfb4-a763-407c-806d-c9cc4d1d9c47",
+  "nombre": "Callia | Callia TINTO DULCE | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdnx.jumpseller.com/maxi2000ldm/image/25969763/resize/540/540?1659138296"
+ },
+ {
+  "skuId": "8ba1987e-faae-4a7f-9ab5-c23b564d850d",
+  "nombre": "Skyy | Skyy Clásico 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.cdn.retail.brookshires.com/detail/00721059007504_C1C1.jpeg"
+ },
+ {
+  "skuId": "a118aaab-53f6-44af-b5ed-3b98e6fd8edc",
+  "nombre": "Antares | Antares LAGER | 473ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/005/980/736/products/cerveza-antares-lager-lata-x473cc-1-14993-10d6541c911ca0902f17569026876386-1024-1024.webp"
+ },
+ {
+  "skuId": "d6ebdbeb-4df6-4748-9519-02b77423dab9",
+  "nombre": "Abrasado | Abrasado MALBEC TERROIR S | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/836x836/products/10385/10663/abrasado-terroir-selection-mendoza-malbec__34095.1752495187.1280.1280__44512.1755243396.jpg?c=1"
+ },
+ {
+  "skuId": "e4228fb1-4369-457f-8f9c-8e4d2ad418c5",
+  "nombre": "Las Perdices | Partridge CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156652/4-vino-tinto-cabernet-sauvignon-partridge-6x750ml-1.jpg?v=639119554947100000"
+ },
+ {
+  "skuId": "ece9de91-ad06-4828-81bb-cd1b5c7d21e3",
+  "nombre": "Benjamín | Benjamín Dulce 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.clickandfoods.com/cdn/shop/files/thumb_62368_default_big.webp?v=1750874838"
+ },
+ {
+  "skuId": "ff00c2d8-77fa-4915-86a6-995af4b9bd0d",
+  "nombre": "Rutini | Rutini Malbec 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/13858750/13858750-1-fr.png"
+ },
+ {
+  "skuId": "04188e3a-54e6-4469-9f95-a9143537b574",
+  "nombre": "Colomé | Colomé Malbec 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/110166750/110166750-1-fr.png"
+ },
+ {
+  "skuId": "061121ba-0119-4831-a05c-88e009cc2109",
+  "nombre": "Aconcagua | Aconcagua Rosa (Frutos Rojos) 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://feltonbebidas.com.ar/wp-content/uploads/2024/01/aconcagua-frutos-rojos.jpg"
+ },
+ {
+  "skuId": "16bb2405-2e22-418d-94d3-6d80b0a66159",
+  "nombre": "Coca-Cola | Coca Cola 500cc | 500ml",
+  "estado": "ok",
+  "fuente": "https://www.pidecolanta.com/images/thumbs/0001066_coca-cola-pet-x-500-ml_550.jpeg"
+ },
+ {
+  "skuId": "261f75a4-c44b-438c-a87b-cc545791764a",
+  "nombre": "Callia | Esperado MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.harvestwines.ca/wp-content/uploads/Esperado-750ml-1.png… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "2926a912-1f60-4339-966a-ecd532ec24dd",
+  "nombre": "Alambrado | Alambrado Cabernet Franc 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/004/830/077/products/alambrado_cabernet-franc-07d8fae8d67882766c17241675067243-640-0.webp"
+ },
+ {
+  "skuId": "35e1b402-2ddb-4a4f-b1b6-1a41eb678006",
+  "nombre": "Falasco | Hermandad MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/FW_HERMANDAD_MALBEC_1000x.webp?v=1731083567"
+ },
+ {
+  "skuId": "39c61a3d-ebf1-4184-a5db-5af00ea2d655",
+  "nombre": "Gancia | Gancia lata sin alcohol | 473ml",
+  "estado": "ok",
+  "fuente": "https://www.maxiconsumo.com/media/catalog/product/cache/5d1214d1b7cb71d5ceff2b3f03971916/2/2/22131_175915836168daa0592544d0.46909982.jpg"
+ },
+ {
+  "skuId": "3e0d8a22-360d-4eba-9c28-009808ab3054",
+  "nombre": "Monster | Monster White Pineaple | 473ml",
+  "estado": "ok",
+  "fuente": "https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3052066_f.jpg"
+ },
+ {
+  "skuId": "4c43f5f4-669d-4821-86d0-c8c71bcb1d13",
+  "nombre": "Jorge Rubio | Privado RESERVA CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2024/10/Vino-Jorge-Rubio-Privado-Reserva-Cabernet-Sauvignon-750ml-Etiqueta-de-Cuero.png"
+ },
+ {
+  "skuId": "522bc2e1-3e53-4c94-ad9d-95639962e45e",
+  "nombre": "Jorge Rubio | Privado RESERVA CABERNET FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2024/10/Vino-Jorge-Rubio-Privado-Reserva-Cabernet-Franc-750ml-Etiqueta-de-Cuero.png"
+ },
+ {
+  "skuId": "5625efac-3876-46df-99d3-c19d96fb0d2a",
+  "nombre": "Aquarius | Aquarius PERA | 1.5l",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/783106/Agua-Saborizada-Aquarius-Pera-1-5-Lt-1-469203.jpg?v=638206693761730000"
+ },
+ {
+  "skuId": "56fac9ab-5de7-48b8-951f-cc939da20949",
+  "nombre": "Sernova | Sernova SWEET APPLE PEAR | 700ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/006/757/969/products/162-c8e650342e4c936bdd17755693047961-1024-1024.webp"
+ },
+ {
+  "skuId": "5a908307-3e89-4d3c-80d7-26273e6b3fcc",
+  "nombre": "Cynar | Cynar ORIGINAL | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.clickandfoods.com/cdn/shop/files/Cynar_Aperitivo_750_ml_25.3_oz_Licor_Italiano_de_Alcachofa.png?v=1755618609"
+ },
+ {
+  "skuId": "5c3b7b0e-2049-42d6-b06b-5cb91c30238b",
+  "nombre": "Stones | Stones Maracuyá Lata 473cc | 473ml",
+  "estado": "ok",
+  "fuente": "https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3101008_f.jpg"
+ },
+ {
+  "skuId": "5d79bf99-116a-4a4d-aee0-1cdd750288cb",
+  "nombre": "Emilia | Emilia Extra Brut 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://ligier.com.ar/_next/image?url=https%3A%2F%2Flgr.vinotecaligier.com%2Fproductos%2FBE72406.jpg%3Fv%3D1701791718&w=3840&q=75"
+ },
+ {
+  "skuId": "62445a5f-def7-43b1-b779-5830d1d8dba6",
+  "nombre": "Padrillo | Padrillos PINOT NOIRE | 750ml",
+  "estado": "ok",
+  "fuente": "https://vinosylicores.com/cdn/shop/files/805039-Photoroom_52_67c99de8-ebda-4103-b11c-c94affbe24b3.jpg?v=1754916413&width=1214"
+ },
+ {
+  "skuId": "635d792f-20c5-4343-9904-3e206db9b370",
+  "nombre": "Salentein | Portillo SAUVIGNON BLANC | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.albertsons-media.com/is/image/ABS/970076659-ECOM?$ng-ecom-pdp-mobile$&defaultImage=Not_Available"
+ },
+ {
+  "skuId": "7aa76ab8-92ff-4d8b-9c65-202023e544a3",
+  "nombre": "Patagonia | Patagonia Amber Lager 710cc | 710ml",
+  "estado": "ok",
+  "fuente": "https://images.gotoliquorstore.com/product/1000028666/00b8c1e2-8b4f-4fcf-b06e-1e71ced01e23_510_m.jpg"
+ },
+ {
+  "skuId": "8497d515-dccc-4b1f-8797-141ded06aae8",
+  "nombre": "Aristides | Aristides BLEND ROSE | 750ml",
+  "estado": "ok",
+  "fuente": "https://aristideswines.com.ar/wp-content/uploads/2021/06/Aristides-BLEND-ROSE-cereza-w.jpg"
+ },
+ {
+  "skuId": "92a7a381-27b0-4a33-be18-e5ed3eea309b",
+  "nombre": "Smirnoff | Smirnoff TROPICAL FRUITS | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SmirnoffVodkaTropicalFruitsFlavor_700ml.jpg?v=1737561924"
+ },
+ {
+  "skuId": "9653ce86-8a9e-4389-b871-cae27883783b",
+  "nombre": "viñas de balbo | Viñas de balbo | 750ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/246373-800-auto?v=638688378277530000&width=800&height=auto&aspect=true"
+ },
+ {
+  "skuId": "983f8800-55d2-467b-9d24-c1e6a74016c1",
+  "nombre": "Buhero Negro | Fernet Buhero Negro 450cc | 450ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/916034-800-auto?v=639155145771100000&width=800&height=auto&aspect=true"
+ },
+ {
+  "skuId": "9b0ec9d3-1573-4121-a9ec-120213a07ac6",
+  "nombre": "Lay's | Lays Jamon Serrano | 77g",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/290195/Papas-Fritas-Lays-Sabor-Jam-n-Serrano-77g-1-45273.jpg?v=638246649722300000"
+ },
+ {
+  "skuId": "9d9da25d-e24a-4176-a729-3911c2db7c7e",
+  "nombre": "Abside | Abside MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.mashandgrape.com/cdn/shop/products/ABSIDE_20MALBEC_54e7d03c-f03a-481d-a982-1232cba5b37c_1024x1024.jpg?v=1630573602"
+ },
+ {
+  "skuId": "a13e1771-9340-4a96-b4df-e08b7afbb5a3",
+  "nombre": "Gran Tonel 137 | Gran Tonel 137 MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://ligier.com.ar/_next/image?url=https%3A%2F%2Flgr.vinotecaligier.com%2Fproductos%2FBE73580.jpg%3Fv%3D1786791467&w=3840&q=75"
+ },
+ {
+  "skuId": "b270d609-094b-43ad-8da9-a24fab9e7b16",
+  "nombre": "Salentein | Salentein Malbec Cabernet | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/72/thumb_71621_default_big.jpeg"
+ },
+ {
+  "skuId": "c494c0ea-a6f2-445d-9839-e039a726796c",
+  "nombre": "Schweppes | Scheweppes POMELO LATA 310 | 310ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/861/458/products/schweppes-pomelo-lata-310ml-2fca515f1cd458d40417182894057243-1024-1024.webp"
+ },
+ {
+  "skuId": "cc1f9516-26d0-4e89-994b-bc6c0b356af3",
+  "nombre": "Aquarius | Aquarius Naranja 2.25 | 2.25ml",
+  "estado": "ok",
+  "fuente": "https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3040565_f.jpg"
+ },
+ {
+  "skuId": "d27b465a-fd98-4fc6-b5d4-f88d2dae375f",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC MERLOT | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/CHATEAUSUBSONICO_BIVARIETAL_NAVEGANTE_1000x.webp?v=1740144087"
+ },
+ {
+  "skuId": "d82e457f-464f-4307-8dd1-17289cef9512",
+  "nombre": "Uma | Uma MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.liquorstore-online.com/product_images/p_195646.jpg"
+ },
+ {
+  "skuId": "d8efc185-ddf6-4a2c-8e27-270c94a71871",
+  "nombre": "auge | Auge MALBEC ROSE DULCE NATURAL | 750ml",
+  "estado": "ok",
+  "fuente": "https://a16sa.com/wp-content/uploads/2022/03/Auge.MalbecRose.DulceNat.png"
+ },
+ {
+  "skuId": "daa7372a-1c7e-445f-a98b-55a7748de3c9",
+  "nombre": "Skyy | Skyy JUNGLE | 700ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/391668/Vodka-Skyy-Jungle-700ml-0779120020088-2.jpg?v=639234300971930000"
+ },
+ {
+  "skuId": "ebaa96ba-a6a8-4480-b292-e5e30a4e322e",
+  "nombre": "Powerade | Powerade AZUL | 500ml",
+  "estado": "ok",
+  "fuente": "https://modomarketar.vteximg.com.br/arquivos/ids/156459/Powerade-Mountain-Azul-Botella-X-500-Ml-1-1721.jpg?v=637813033226670000"
+ },
+ {
+  "skuId": "ef4fa1af-979e-4c28-896e-444675ad6a57",
+  "nombre": "Monster | Monster Strawberry | 473ml",
+  "estado": "fallo",
+  "errores": [
+   "https://d13jicmd7uan86.cloudfront.net/93d6262d-1674-470a-a9f4-b4c90074… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "f1450a3d-9e34-4b81-a39c-56b817e6b193",
+  "nombre": "Johnnie Walker | Johnnie Walker Blonde 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.ctfassets.net/waruwpig3jxu/7AdXxOnAeOIgzH9SU7Bl2z/dd9412fb4cb661323cb0cacbf33092de/blonde-750ml_producthero_fullfront_desktop.webp?&w=1440&q=80"
+ },
+ {
+  "skuId": "f18ef9c4-e925-4ce9-9e37-9a5c550e0f22",
+  "nombre": "Falasco | Hermandad BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "https://assets.wine.com/winecom/image/upload/ar_1:1,c_pad,b_white,w_1200,f_auto,q_auto:good,fl_progressive/b6e6qn5mj4xrbi8eky4v.jpg"
+ },
+ {
+  "skuId": "f8347c65-9311-4006-afb6-cea7af474d6e",
+  "nombre": "Sernova | Sernova CLASICO | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SernovaVodkaClasicoSpiritoItaliano_700ml.jpg?v=1731501550"
+ },
+ {
+  "skuId": "fa284b89-e3d4-4e9d-a095-a89ebdcfc653",
+  "nombre": "Sur de los Andes | Sur de los Andes MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/107746750/107746750-1-fr.png"
+ },
+ {
+  "skuId": "fbff48c5-ba97-4ddb-9ffe-0d9a04c5eaf9",
+  "nombre": "La Máquina | La Maquina Malbec 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/004/727/095/products/la-maquina-malbec-9cc475c05fc1d5d4a717387823874928-1024-1024.webp"
+ },
+ {
+  "skuId": "027ef387-cae2-4244-b35b-779014cb1212",
+  "nombre": "Bacardí | Bacardi carta blanca | 700ml",
+  "estado": "ok",
+  "fuente": "https://lacastellana.com/cdn/shop/files/Sintitulo_700x990px_-2026-01-29T163613.916.png?v=1769726178"
+ },
+ {
+  "skuId": "0599c9d2-cc28-4c1e-b0c1-103a43813d7b",
+  "nombre": "Amstel | Amstel Retornable 1L | 1000ml",
+  "estado": "ok",
+  "fuente": "https://drinkshop.com.ar/img/productos/523147.jpg"
+ },
+ {
+  "skuId": "0e2e3ccd-86d3-4acf-b9a2-dfd6176f0ab2",
+  "nombre": "Portillo | Portillo TEMPRANILLO | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SalenteinPortilloTempranilloWine_750ml.jpg?v=1734031639"
+ },
+ {
+  "skuId": "1fe388b0-eac8-4750-982d-41ad6a24af30",
+  "nombre": "Andes | Andes ROJA RETORNABLE | 1l",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/890514/Cerveza-Roja-1l-Retornable-Andes-Origen-1-255757.jpg?v=638987206102770000"
+ },
+ {
+  "skuId": "21509a5e-661b-4507-828e-5ea2d0494716",
+  "nombre": "Restinga | Restinga Cerámica 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/restinga-ceramica-okok1-4cdbb7c4102b459fba16249015979230-640-0.webp"
+ },
+ {
+  "skuId": "247ad682-f780-4281-9353-0d03ce496714",
+  "nombre": "Chacabuco | Chacabuco MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_39e50f0d-a85f-4cbf-944b-5ed89ded49cf.jpeg"
+ },
+ {
+  "skuId": "266c58c8-bf7a-4dbe-88b7-d9dd0839af22",
+  "nombre": "Animal | Animal Malbec 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://shopgallery.vtexassets.com/arquivos/ids/1285791/Shopgallery_257926_unico_1.png?v=638277086421830000"
+ },
+ {
+  "skuId": "29a78124-6b5c-423c-ae94-73c132c5fb67",
+  "nombre": "Las Perdices | Las Perdices RED BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156692-800-800?v=639119576469530000&width=800&height=800&aspect=true"
+ },
+ {
+  "skuId": "2a77a468-08b1-4b0a-b7de-424f1c87fb7b",
+  "nombre": "Aristides | Aristides MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://licoreriasunidas.pe/cdn/shop/files/DIADELAMADRE_36.png?v=1779492697&width=1024"
+ },
+ {
+  "skuId": "2f3e18b0-a47b-4dda-9571-70714aac0957",
+  "nombre": "Bulldog | Bulldog LONDON DRY | 700ml",
+  "estado": "ok",
+  "fuente": "http://theliquorstore.com/cdn/shop/files/bulldog-gin-750ml.webp?v=1793852363"
+ },
+ {
+  "skuId": "3d0d6c91-3148-4ed1-a0b8-f3e17df6bfca",
+  "nombre": "Jack Daniel's | Jack Daniel´s BlackBerry | 700ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/2126269526/2126269526-1-fr.png"
+ },
+ {
+  "skuId": "4840a1fa-82bb-495f-b809-03735d09eb7f",
+  "nombre": "Ades | Ades Soja Naranja | 200ml",
+  "estado": "ok",
+  "fuente": "https://tb-static.uber.com/prod/image-proc/processed_images/ddf220344baa651416a6a1c6d5feab47/0e5313be7a8831b8ed60f8dab3c2df10.jpeg"
+ },
+ {
+  "skuId": "4c3e14a4-07ee-4e9d-9c1a-b7eadb19e314",
+  "nombre": "Sernova | Sernova ICE POP | 700ml",
+  "estado": "ok",
+  "fuente": "https://shopgallery.vtexassets.com/arquivos/ids/1331775-800-800?v=639288822360800000&width=800&height=800&aspect=true"
+ },
+ {
+  "skuId": "575bee09-e26a-4e35-b7e2-97011bbf3c4c",
+  "nombre": "Lay's | Lays LIMON Y HIERBAS | 77g",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/392255/Papas-Fritas-Lays-R-sticas-Lim-n-Y-Hierbas-77g-0779031098850-1.jpg?v=639244770119300000"
+ },
+ {
+  "skuId": "5828b7b4-8255-4899-9366-4983fdd1a17f",
+  "nombre": "Jorge Rubio | Privado RESERVA TEMPRANILLO | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2024/10/Vino-Jorge-Rubio-Privado-Reserva-Tempranillo-750ml-Etiqueta-de-Cuero.png"
+ },
+ {
+  "skuId": "5e6c8ddb-2cea-4b6c-84b4-f366aceafcd0",
+  "nombre": "Cordero | BAG IN BOX CORDERO CON PIEL DE LOBO | 3l",
+  "estado": "ok",
+  "fuente": "https://vinotecacampos.com.ar/wp-content/uploads/23222-f1-35.jpg"
+ },
+ {
+  "skuId": "63f68bed-6667-41f7-8978-8a1289b6b3b4",
+  "nombre": "Malaria | Malaria ORIGINAL | 700ml",
+  "estado": "ok",
+  "fuente": "https://malariagin.com/_next/image?url=%2Fbottles%2Fno-bg%2Foriginal-no-bg.webp&w=1920&q=75"
+ },
+ {
+  "skuId": "681a9e6f-0318-4f87-b5eb-2d57e67af432",
+  "nombre": "Callia | Callia EXTRA BRUT | 750ml",
+  "estado": "ok",
+  "fuente": "https://amarket.com.bo/cdn/shop/files/7798108839778_1200x1200.jpg?v=1796186399"
+ },
+ {
+  "skuId": "6986e45f-f1c5-4b40-8820-2c84a5154e60",
+  "nombre": "Pasaron Cosas | Pasaron cosas MANGO AND PEACH 750 | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/002/483/999/products/imagen-web-2024-10-24t121107-704-dbe99ef1ca6c75d0de17297828306272-480-0.webp"
+ },
+ {
+  "skuId": "6f3f2304-a3f5-4614-8cd3-7e00d321f149",
+  "nombre": "Luigi Bosca | Luigi Bosca CORTE | 750ml",
+  "estado": "ok",
+  "fuente": "https://media.asiavino.com/asiavino-product-luigi-bosca-de-sangre-corte-10000081.webp"
+ },
+ {
+  "skuId": "6f49f520-aafa-4b34-b556-4fc8c0239310",
+  "nombre": "Johnnie Walker | Johnnie Walker Red Label 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/Johnnie-Walker-Red-Label-Blended-Scotch-Whisky-750-mL-40-ABV_4b868169-f4ce-431e-a7c1-61d962143fb5.03102f3290bf2f2ba748996689dcbd85.jpeg"
+ },
+ {
+  "skuId": "7d596751-cd58-44b4-ab18-239ac9602a2d",
+  "nombre": "Las Perdices | BAG IN BOX Las perdices red blend | 3l",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156797/218-vino-tinto-blend-by-the-glass-bag-in-box-1x3l-1.jpg?v=639120237172200000"
+ },
+ {
+  "skuId": "7f0177d7-9eff-405e-9a79-e9242e31700e",
+  "nombre": "Absolut | Absolut raspberri | 700ml",
+  "estado": "ok",
+  "fuente": "http://kegnbottle.com/cdn/shop/files/absolut-raspberri-vodka-750-ml-keg-n-bottle-757432.png?v=1741215535"
+ },
+ {
+  "skuId": "8359a43c-5f71-429d-811a-7780db8348ac",
+  "nombre": "Sprite | Sprite 500cc | 500ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_624484-MLA84481018801_052025-O.webp"
+ },
+ {
+  "skuId": "8965044f-a9d2-4f9e-a6a0-835ece5f87c5",
+  "nombre": "Coca-Cola | Coca Cola ZERO LATA 354 | 354ml",
+  "estado": "ok",
+  "fuente": "https://carrefourar.vtexassets.com/arquivos/ids/395288/7790895067587_E01.jpg?v=638905980924070000"
+ },
+ {
+  "skuId": "8c9654e5-93e5-4ab5-8c0e-189cd4c04e09",
+  "nombre": "Fabre Montmayor | Fabre Montmayor RESERVA CHARDONNAY | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.liquorstore-online.com/product_images/p_194356.jpg"
+ },
+ {
+  "skuId": "9491527f-d000-4e90-9b0f-fe593046019a",
+  "nombre": "Escorihuela gascon | Escorihuela Gascon CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/EscorihuelaGascon1884ReserveCabernetSauvignonWine_750ml.jpg?v=1732879719&1000w"
+ },
+ {
+  "skuId": "96806878-a3fe-46b6-8ea3-27dc80d3a969",
+  "nombre": "Sernova | Sernova WILD BERRIES | 700ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/SernovaVodkaWildBerriesNaturalFlavours_700ml.webp?v=1731504928&width=1920"
+ },
+ {
+  "skuId": "97a586f8-4211-42fd-933b-ac5abf1166bc",
+  "nombre": "Callia | Callia Blanco Dulce 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/386381-800-auto?v=639155121691100000&width=800&height=auto&aspect=true"
+ },
+ {
+  "skuId": "a23529e5-f39d-4320-811c-898b856cbe9c",
+  "nombre": "Monster | Monster Pipeline punch | 473ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/Monster-Pipeline-Punch-473-Ml-X-12-Cans_2f536755-d2f2-4682-ab04-b95e68470e0b.1802b553edb7ea8363c79dd2be1d4b4f.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+ },
+ {
+  "skuId": "ad83f73d-4eb4-4a5f-aa30-9c166fa097f6",
+  "nombre": "Heredero | Heredero TANGERINE/MANDARINA | 700ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/004/546/278/products/botellas_botellas-02-3463b20f579e8ce2e517827424678599-1024-1024.webp"
+ },
+ {
+  "skuId": "ba75a37e-7381-4899-857a-26ec736852d7",
+  "nombre": "Emilia | Emilia CHARDONNAY | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Emilia3.jpg?v=1739885554"
+ },
+ {
+  "skuId": "bb876a49-aba9-4184-82dc-162f9c144b2e",
+  "nombre": "Absolut | Absolut Vainilla | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/836x836/products/8095/8342/absolut-vanilia-vanilla-flavored-vodka-750ml__18814.1754742194.1280.1280__08770.1793276305.jpg?c=1"
+ },
+ {
+  "skuId": "bf9eeb5a-5190-4f62-82ae-6aa284f8984c",
+  "nombre": "Civit 757 | Civit 757 malbec 2022 | 750ml",
+  "estado": "ok",
+  "fuente": "https://a16sa.com/wp-content/uploads/2022/03/BT.Malbec.png"
+ },
+ {
+  "skuId": "c0e04a8c-de98-410c-976d-7f0d76f95869",
+  "nombre": "Emilia | Emilia CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Emilia1.jpg?v=1739884016"
+ },
+ {
+  "skuId": "c1c2d319-b9eb-4131-87e0-39e4d3b16d98",
+  "nombre": "Privado | Privado RESERVA BONARDA | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2024/10/Vino-Privado-Jorge-Rubio-Reserva-Bonarda-750ml-Etiqueta-de-Cuero.jpg"
+ },
+ {
+  "skuId": "c5526453-72a6-4d6c-ac67-6ca3c890627f",
+  "nombre": "Aconcagua | Aconcagua Azul 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/871/106/products/aconcagua-handcafred-gin1-7331f7082965f90f5516446240554573-640-0.webp"
+ },
+ {
+  "skuId": "c79c4c05-a5cc-488b-a9d8-a63120b9493e",
+  "nombre": "Trumpeter | Trumpeter Chardonnay 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0d3df5b1-57a2-458f-b545-2d24bc105772.png"
+ },
+ {
+  "skuId": "c9456024-27f1-4272-a409-16fa5df1065a",
+  "nombre": "Aquarius | Aquarius PERA 500 | 500ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/881639/Aquarius-Pera-500-Ml-2-469205.jpg?v=638919057699400000"
+ },
+ {
+  "skuId": "c972ddd7-0020-4e11-9a48-94a580e76d37",
+  "nombre": "Portillo | Portillo Dulce Natural 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/portillo-dulce-ok1-3016813a85b32c16a316118379756525-640-0.webp"
+ },
+ {
+  "skuId": "d61ff0d1-b28a-4f5a-88db-704a96964aaf",
+  "nombre": "Ades | Ades Soja Frutas Tropicales | 200ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/273457/Ades-Soja-Jugo-De-Frutas-Tropicales-200-Ml-2-109.jpg?v=638914734978800000"
+ },
+ {
+  "skuId": "df1c859c-4513-4b8b-9332-76565a09c767",
+  "nombre": "Nieto Senetiner | Nieto Senetiner Extra Brut mango negro | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/nieto-ex-br-1-8bceb950993cf80d1e17012653271895-640-0.webp"
+ },
+ {
+  "skuId": "e01d0e09-12b1-4d30-9f28-1c8471b3d9e1",
+  "nombre": "Monster | Monster THE DOCTOR | 473ml",
+  "estado": "ok",
+  "fuente": "https://i.ebayimg.com/images/g/aRoAAeSwulJn9BDL/s-l1200.jpg"
+ },
+ {
+  "skuId": "e6dccf82-7dc8-4a80-9a7e-a887e6d36c07",
+  "nombre": "Dr. Lemon | Dr Lemon POMELO | 1l",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/301085-800-auto?v=638309289688530000&width=800&height=auto&aspect=true"
+ },
+ {
+  "skuId": "e7d42a01-b4b5-439d-95ea-7c901558c18d",
+  "nombre": "Cepita | Cepita Multifruta | 200ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/921751/7790895000737.jpg?v=639196283693730000"
+ },
+ {
+  "skuId": "ec095f11-1d7c-41a8-abfe-759fbe9aafef",
+  "nombre": "Tucumen | Tucumen MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://malvar.wine/cdn/shop/products/Tucumen_Malbec_750_ML.png?v=1679378963"
+ },
+ {
+  "skuId": "ed664832-c19d-4250-9f2e-c4fd5bbaffcf",
+  "nombre": "Amarula | Amarula Cream | 750ml",
+  "estado": "ok",
+  "fuente": "http://flaskfinewines.com/cdn/shop/files/210000005993.jpg?v=1736967296"
+ },
+ {
+  "skuId": "ef6a47ec-00ea-40fe-9305-709b02a32e43",
+  "nombre": "Cutty Sark | Cutty Sark 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn.specsonline.com/images/products/008120660208.jpg"
+ },
+ {
+  "skuId": "f4b8d680-7746-4684-a4c9-4e670766a0df",
+  "nombre": "Emilia | Emilia ROSE MALBEC D NATURAL | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/71/thumb_70419_default_big.jpeg"
+ },
+ {
+  "skuId": "03166edd-cc10-41e2-b022-8bf7a96f5867",
+  "nombre": "Heredero | Heredero POMELO ROSADO | 700ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/004/546/278/products/botellas_botellas-05-c5425f51c71bb86e7c17827423535596-640-0.webp"
+ },
+ {
+  "skuId": "036d5d50-dd44-41fb-93e6-addde0eb13d5",
+  "nombre": "Ajenjo | Ajenjo Vermut Rosso | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.fullescabio.com/cdn/shop/files/Ajenjo-Vermut-rosso-68c2f5732f483.webp?v=1775679579"
+ },
+ {
+  "skuId": "050cc125-25cc-4795-9cfe-820bed88b94e",
+  "nombre": "Origen | Origen MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://ardiaprod.vteximg.com.br/arquivos/ids/341337/Vino-Tinto-Malbec-Origen-Trapiche-750-Ml-_1.jpg?v=638708904473730000"
+ },
+ {
+  "skuId": "07b7a7bd-17de-4aea-86ad-c92f95402fb4",
+  "nombre": "Las Perdices | Las Perdices TORRONTES DULCE | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156713-800-800?v=639119588623830000&width=800&height=800&aspect=true"
+ },
+ {
+  "skuId": "0922033f-4151-4004-95ab-ceac0ff041ee",
+  "nombre": "Santa Julia | Santa Julia CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.heb.com/is/image/HEBGrocery/000222522-1"
+ },
+ {
+  "skuId": "0a2fa812-b22d-419f-b8f6-f08bac5b2ab1",
+  "nombre": "Fuego Blanco | Contraviento BLEND DE TINTAS | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/551/869/products/producto-tienda-nube-51-68d1a36fed93e86add17789604009073-640-0.webp"
+ },
+ {
+  "skuId": "0ad5c2c5-2ec8-4d29-bde4-a92f188e7810",
+  "nombre": "Finca Gabriel | Finca Gabriel Dulce Natural 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://barondelvino.com/wp-content/uploads/2019/04/Diseno-sin-titulo-66.jpg"
+ },
+ {
+  "skuId": "11856578-325e-434c-b5a5-26fd04b34867",
+  "nombre": "Smirnoff | Smirnoff WATERMELON | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/7b6601e6-92c2-4f94-9748-b400b082312b-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "1376cc6b-5ac2-4543-b43f-72e8034a0cb7",
+  "nombre": "Mosquita Muerta | Mosquita Muerta BLEND DE TINTAS | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/MosquitaMuertaWinesBlenddeTintasMalbec_750ml.jpg?v=1734115644&width=840"
+ },
+ {
+  "skuId": "1430bec1-8fa3-4d0d-89e2-4e69a61a920d",
+  "nombre": "Puna | Puna RESERVA MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://adv-almacendevinos.com.ar/wp-content/uploads/2021/12/1055-Puna-Reserva-Malbec.jpg"
+ },
+ {
+  "skuId": "151c5167-56f6-465e-b155-096a52645593",
+  "nombre": "Ajenjo | Ajenjo Vermut Rojo | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/004/737/942/products/ajenjo-vermut-rojo-7e09b80071949f84eb17473116516966-1024-1024.webp"
+ },
+ {
+  "skuId": "15e8f21e-0a9e-4307-861f-1b606016117f",
+  "nombre": "Ajenjo | Ajenjo vermut dry | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/photoroom_20250215_110209-bdd75a50eca2dacde317396313177198-640-0.webp"
+ },
+ {
+  "skuId": "1837c48c-c8a3-4de3-b382-6d9cc3c53ff1",
+  "nombre": "Chandon | Chandon Delice | 750ml",
+  "estado": "ok",
+  "fuente": "https://vinosylicores.com/cdn/shop/files/6744.jpg?v=1751666256"
+ },
+ {
+  "skuId": "1cbd9fa0-c254-450e-9f30-bc3554e2f92c",
+  "nombre": "La Celia | La Celia RESERVA MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://assets.wine.com/winecom/image/upload/ar_4:3,c_pad,b_white,w_1200,f_auto,q_auto:good,fl_progressive/llkdu9ymes3us18dxpwe.jpg"
+ },
+ {
+  "skuId": "225399b3-fb06-49fa-8b04-36b6570c5f3e",
+  "nombre": "Campari | Campari 450cc | 450ml",
+  "estado": "ok",
+  "fuente": "https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3070933_f.jpg"
+ },
+ {
+  "skuId": "225a783c-e899-4181-8436-c9b4d73462c1",
+  "nombre": "Alma Mora | Alma mora CHARDONNAY BLANCO | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.vinosyspirits.com/cdn/shop/files/alma_mora_chardonnay_71a3635403f8_sq600-1000_1000x.jpg?v=1773686402"
+ },
+ {
+  "skuId": "2c526468-1cde-4ca0-a754-b2edbb16e4fc",
+  "nombre": "Circus | Circus MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.liquorstore-online.com/product_images/p_200523.jpg"
+ },
+ {
+  "skuId": "2d7106b9-4dfe-4e2c-8b1a-a708884f4f8b",
+  "nombre": "Coco Bongo | Coco Bongo 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/787972-800-600-photoroom-54ff83dc9e9c49ca2e17568418254128-640-0.webp"
+ },
+ {
+  "skuId": "2ecafdfb-a53c-47b6-8a7d-830b2553dd7e",
+  "nombre": "Smirnoff | Smirnoff CITRUS | 700ml",
+  "estado": "ok",
+  "fuente": "http://www.thebarreltap.com/cdn/shop/files/SmirnoffCitrusVodka750mL.webp?v=1748276497"
+ },
+ {
+  "skuId": "2f04ff8d-cf19-4cd3-8ecc-1bcb5bc1d9f3",
+  "nombre": "Tía María | Tía María Crema 750cc | 690ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/551/869/products/foto-tienda-nube-vito-1020-x-1020-px-2025-07-22t203436-561-23dc445e2e613235b817532280058521-640-0.webp"
+ },
+ {
+  "skuId": "30bf1f8c-e865-418a-94b5-0de9ae693415",
+  "nombre": "Schweppes | Schweppes CITRUS | 1.5l",
+  "estado": "ok",
+  "fuente": "https://vegaperu.vtexassets.com/arquivos/ids/166146/724167.jpg?v=638428487955130000"
+ },
+ {
+  "skuId": "3140fc05-74df-4159-9c45-eb7ab0f1733c",
+  "nombre": "Cordero | Cordero EXTRA BRUT | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/cordero-ex-br-2c5782d8a0e328d82e17255619986740-640-0.webp"
+ },
+ {
+  "skuId": "3a878bf9-6457-4bc0-ae87-ee84df940e62",
+  "nombre": "Novecento Raices | Novecento Raices MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://cheers.com.np/uploads/products/8920870046005336382505441800842399777022.png"
+ },
+ {
+  "skuId": "41528e7e-f7fb-43e7-a537-62bbd2015cfc",
+  "nombre": "Grant's | Grant's Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "http://jensensliquors.com/cdn/shop/files/grants-triple-wood-ll.png?v=1726860840"
+ },
+ {
+  "skuId": "48261a13-e531-4edb-95f5-e254bae2f5e7",
+  "nombre": "Salentein | Salentein Extra Brut | 750ml",
+  "estado": "ok",
+  "fuente": "https://dcdn-us.mitiendanube.com/stores/001/252/393/products/11-e736d30fac290160d116915885170465-1024-1024.webp"
+ },
+ {
+  "skuId": "496f4963-f9fc-4bf0-a8f3-1da5145761d8",
+  "nombre": "Portillo | Portillo SYRAH | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SalenteinPortilloSyrahWine_750ml.jpg?v=1734032904"
+ },
+ {
+  "skuId": "4a43c87a-2bde-4de7-8b01-7ab9ebd4c607",
+  "nombre": "Lay's | Lays Panceta | 77g",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/871933/Papa-Fritas-Panceta-X-77-Gr-Lays-1-1039048.jpg?v=638853610878100000"
+ },
+ {
+  "skuId": "4a85a898-f5a2-4413-8629-32960c6a356a",
+  "nombre": "El Buscador Obstinado | El Buscador Obstinado 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/68/thumb_67993_default_big.jpeg"
+ },
+ {
+  "skuId": "52934347-1057-4d55-bdbb-cf53a5315a51",
+  "nombre": "Killka | Killka CORTE DE TINTAS | 750ml",
+  "estado": "ok",
+  "fuente": "https://gobar.vtexassets.com/arquivos/ids/157737/Killka-Corte-de-Tintas-2019.jpg?v=637542263220930000"
+ },
+ {
+  "skuId": "603e9010-b53f-4399-9b27-6c600d87f089",
+  "nombre": "Burnett's | Burnetts 1L | 1l",
+  "estado": "ok",
+  "fuente": "http://onlineliquor.com/cdn/shop/files/large-_1500x1500_3e3ce4b7-8773-49cf-9b8d-79399d2ad53d.jpg?v=1791529708"
+ },
+ {
+  "skuId": "631bcaf1-5842-47c7-b7fd-03ad0fdfb1b9",
+  "nombre": "Ricardo Santos | Ricardo Santos MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://assets.wine.com/winecom/image/upload/ar_1:1,c_pad,b_white,w_1200,f_auto,q_auto:good,fl_progressive/jxqliwjku7wcq6k3rbgq.jpg"
+ },
+ {
+  "skuId": "65683fc4-6c4f-4fee-8f3b-fe0fdcf1a72c",
+  "nombre": "Tres Plumas | Tres plumas melon | 700ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/8.jpg?v=1739302726&width=840"
+ },
+ {
+  "skuId": "658cebc0-67fe-4ec1-ac42-ab2a9dcc739d",
+  "nombre": "Malaria | Malaria LONDON DRY | 700ml",
+  "estado": "ok",
+  "fuente": "https://fprxyqym7ckqe6zt.public.blob.vercel-storage.com/product-images/malaria-placasmeli-1200x900-ld-1-e154c05d.png"
+ },
+ {
+  "skuId": "68af94d7-0e9c-4c65-b337-66a81497c768",
+  "nombre": "Terrier | Terrier CITRIC | 750ml",
+  "estado": "ok",
+  "fuente": "https://whiskypedia.com.ar/wp-content/uploads/2020/09/Terrier-citric.jpg.webp"
+ },
+ {
+  "skuId": "68cecec5-ea1c-4c4a-8f91-3b8fcb46aefa",
+  "nombre": "Tres Plumas | Tres plumas FRUTILLA | 700ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/Screenshot2025-02-12at12-30-31tres-plumas-frutilla.png_ImagenPNG1500x1500pixels_-Escala_62.png?v=1739374241&width=840"
+ },
+ {
+  "skuId": "6afe1ff9-440f-41b0-8996-54f01910d889",
+  "nombre": "Havana Club | Havana club ESPECIAL | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.clickandfoods.com/cdn/shop/files/havanaclubanejoespecial750ml25ozjpg.jpg?v=1755790225"
+ },
+ {
+  "skuId": "701d4612-b8c3-490b-906d-a87d9b6cdbd4",
+  "nombre": "Santa Julia | Santa Julia TORRONTES | 750ml",
+  "estado": "ok",
+  "fuente": "https://fosterswineandspirits.com/wp-content/uploads/2026/01/Santa-Julia-Torrontes.jpeg"
+ },
+ {
+  "skuId": "705acd0e-fb79-4175-88a2-cfc0c70a0e3e",
+  "nombre": "Absolut | Absolut Peach Durazno | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.absolut.com/wp-content/uploads/Container-PEACH.jpg… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "7258bfbc-02b5-4b85-b961-43f8a15d7f59",
+  "nombre": "Sprite | Sprite LATA 354 | 354ml",
+  "estado": "ok",
+  "fuente": "https://tb-static.uber.com/prod/image-proc/processed_images/5605608f81eae1eeb82b2685c1ec353f/1bebcdc1aaf582664f9507d51d3e72de.jpeg"
+ },
+ {
+  "skuId": "74c241ef-cfa1-48ec-8666-a592963e35d7",
+  "nombre": "Jameson | Jameson 1Lts | 1000ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/Jameson-Original-Irish-Whiskey-1-L-Bottle-40-ABV_c0453592-1f61-438b-b684-1cf8be717970.26cc81c435b476a1262fb668ffaa52ef.jpeg"
+ },
+ {
+  "skuId": "764c2990-f952-4f69-af5c-c4ee980a92ef",
+  "nombre": "Pringles | Pringles Original | 104g",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-3stx4pub31/images/stencil/original/products/9616/26471/pringles-papas-original-104g__14329.1700242067.jpg?c=3"
+ },
+ {
+  "skuId": "79306c0b-ec74-4471-a61b-28a80be9671b",
+  "nombre": "Callia | Callia MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/BodegasCalliaMalbecWine_750ml.jpg?v=1767982402"
+ },
+ {
+  "skuId": "79ed64f7-7b6d-4196-9f6e-f9a842666ade",
+  "nombre": "Santa Julia | Santa Julia CUVEE | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2022/04/Espumante-Julia-Classic-Cuvee-750ml.jpg"
+ },
+ {
+  "skuId": "79f0e76e-5fb1-4b49-9327-9134b35b243c",
+  "nombre": "Mosquita Muerta | Mosquita Muerta Black MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/MosquitaMuertaWinesBlackMalbecWine_750ml.png?v=1734113978&width=840"
+ },
+ {
+  "skuId": "7a31f466-019d-425b-b22e-a1ba8bd7aeb4",
+  "nombre": "Bodegas Bianchi | Boca 1905 MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.bodegasbianchi.com.ar/cdn/shop/files/River_-_boca_Mesa_de_trabajo_1_copia_5.png?v=1743445698&width=2083"
+ },
+ {
+  "skuId": "7a61fe49-91ad-413f-9dfd-fab9e4a696ef",
+  "nombre": "Zaha | Zaha CABERNET FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "https://cityhive-production-cdn.cityhive.net/product_details/66059b1c9aaefa2bce85647c/primary_image/large.png?sig=80599da4af3b23a4875480522b25ccd94bab1f9376734da50dc95b5e87f58cfe?format=square"
+ },
+ {
+  "skuId": "7a6f1e9b-917e-439c-acc1-dc71e2e20a7a",
+  "nombre": "Dr. Lemon | Dr lemon 1L | 1l",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Screenshot2024-12-04at12-23-293070962_f.jpg_ImagenJPEG600x600pixels.png?v=1733325829"
+ },
+ {
+  "skuId": "7f3241f7-2300-4796-a9e6-ad10ba174fad",
+  "nombre": "Quilmes | Quilmes Clásica RETORNABLE | 1000ml",
+  "estado": "ok",
+  "fuente": "https://masonlineprod.vtexassets.com/arquivos/ids/272997/Cerveza-Clasica-Quilmes-Retornable-1-L-2-5504.jpg?v=639009942778030000"
+ },
+ {
+  "skuId": "87c79f00-9017-4628-a09a-90a44508febd",
+  "nombre": "Cordero | Cordero Chardonnay 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://winedos.com/wp-content/uploads/cordero-con-piel-de-lobo-chardo… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "8a5364d0-d2b8-408d-9984-276e6c96c6a9",
+  "nombre": "Beefeater | Beefeater Orange 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://liquor.co.za/cdn/shop/files/PR27687BI2106_001000122231_BEEFEATER_BLOOD_ORANGE_1x750ML_SZ5.webp?v=1791368648"
+ },
+ {
+  "skuId": "8c4bde12-afeb-4b76-ac01-858a2ab84eec",
+  "nombre": "Civit 757 | Civit 757 CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://a16sa.com/wp-content/uploads/2022/03/Varietal.CabernetS.png"
+ },
+ {
+  "skuId": "8e31f789-bcfc-4574-9d43-a9a8c8890d75",
+  "nombre": "Tinto Negro | Tinto Negro CABERNET FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-iuzua3aqk6/images/stencil/1280x1280/products/3772/3628939/113433__98933.1639693051.jpg?c=2"
+ },
+ {
+  "skuId": "926067a1-aa87-4131-85b7-765011778192",
+  "nombre": "Baggio | Baggio naranja premium | 1l",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-3stx4pub31/products/1689/images/4412/d_nq_np_710544-mla41542304856_042020-v1-d1f49cf2a30b99f56915956310616451-640-0__04149.1650283002.386.513.jpg?c=3"
+ },
+ {
+  "skuId": "96dcf708-f9a9-4b14-a785-2fb1e3a7ec80",
+  "nombre": "Johnnie Walker | Johnnie Walker Red Label Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "https://media.cmsmax.cloud/8PrS20CAuElfdvrL7B8VCjKp/johnnie-walker-red-1l-nb3e4a.png"
+ },
+ {
+  "skuId": "970841e9-a94b-465b-9937-62233dce94c2",
+  "nombre": "Patagonia | Patagonia Lager del Sur | 473ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/PatagoniaLagerDelSurBlondeBeer_473ml.webp?v=1737033430"
+ },
+ {
+  "skuId": "978b5afa-a822-4ae8-ad82-526ad52d804a",
+  "nombre": "Las Perdices | Partridge RED BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/156655/5-vino-tinto-blend-partridge-6x750ml-3.jpg?v=639119555472930000"
+ },
+ {
+  "skuId": "9d3c5642-a849-4c80-9cc9-1a6d4ac09534",
+  "nombre": "Absolut | Absolut PERA | 700ml",
+  "estado": "ok",
+  "fuente": "https://www.binnys.com/cdn-cgi/image/width=1000,height=1000,fit=pad,background=%23fff,format=auto/globalassets/catalogs/binnys/14/1400/140049/140049.jpg?v=639296812620000000"
+ },
+ {
+  "skuId": "a1e77618-a72f-42b7-85fc-b7ec631daab0",
+  "nombre": "José Cuervo | Jose cuervo silver azul | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/106911750/106911750-1-fr.png"
+ },
+ {
+  "skuId": "a2aaa2a5-fae2-4eb8-bd24-0c265b782f58",
+  "nombre": "Las Perdices | Las perdices extra brut | 750ml",
+  "estado": "ok",
+  "fuente": "https://lasperdicesar.vtexassets.com/arquivos/ids/157293/vino-espumante-extra-brut-las-perdices-metodo-tradicional-3x750ml-1.webp?v=639316572926530000"
+ },
+ {
+  "skuId": "a5d3d947-e06e-4b4a-b475-82b955fe4fb9",
+  "nombre": "Los intocables | Los intocables RED BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "https://maitsevtallinn.s3.eu-north-1.amazonaws.com/7791540051913.jpg"
+ },
+ {
+  "skuId": "a5f2bf4d-5b81-41ab-9813-485d7bc12523",
+  "nombre": "Golden Drak | Golden Draak Brewmaster | 330ml",
+  "estado": "ok",
+  "fuente": "https://belgianmart.com/cdn/shop/products/gumd_800x.jpg?v=1638556958"
+ },
+ {
+  "skuId": "a629338d-ccc2-4b1d-bc1d-bcc70b84445d",
+  "nombre": "Padrillo | Padrillo Malbec 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://wineonsale.com/cdn/shop/files/PadrillosMalbec2021_750ml.jpg?v=1716396623"
+ },
+ {
+  "skuId": "a63b2e21-a44f-4494-bc6b-5a5aa73db4ec",
+  "nombre": "Schweppes | Schweppes GINGER ALE | 310ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SchweppesGingerAleforDrinks_310ml.png?v=1733334207"
+ },
+ {
+  "skuId": "a73cffb0-90d4-45c4-9e31-da15a47229c9",
+  "nombre": "José Cuervo | Jose cuervo especial | 750ml",
+  "estado": "ok",
+  "fuente": "https://3brothersliquor.com/cdn/shop/products/BuyJoseCuervoEspecialGoldOnline_540x_3ab7ad21-a0ed-4809-afcb-d811bf93e08e.jpg?v=1610618458&width=540"
+ },
+ {
+  "skuId": "ac3de1f6-b244-4fa2-ae9b-f7a30782e36e",
+  "nombre": "Cusenier | Cusenier DULCE DE LECHE | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/CusenierDulcedeLecheLiquor_700ml.jpg?v=1736274597"
+ },
+ {
+  "skuId": "b5a4de65-4128-4d8f-888b-d47435ac050c",
+  "nombre": "Las Perdices | Ala colorada ANCELLOTTA | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.vivino.com/thumbs/BjIsPoGiQkqq7usCmEAlNw_pb_x960.png"
+ },
+ {
+  "skuId": "bc8a8019-3df2-433f-8969-c9d71d098e34",
+  "nombre": "Portillo | Portillo CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://buywinesonline.com/cdn/shop/files/SalenteinPortilloCabernetSauvignon_1024x.jpg?v=1695247709"
+ },
+ {
+  "skuId": "c1578322-c56c-4c4b-ab97-cc1e759a804c",
+  "nombre": "Aconcagua | Aconcagua Naranja (Pomelo Rosado) 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://quirinobebidas.com.ar/wp-content/uploads/2025/12/CUADRADO-1-scaled.png"
+ },
+ {
+  "skuId": "cbf16a31-432c-477b-8714-9bc32ed4d673",
+  "nombre": "Dr. Lemon | Dr Lemon Clasic Limon | 473ml",
+  "estado": "ok",
+  "fuente": "https://ardiaprod.vtexassets.com/arquivos/ids/247429/Dr--Lemon-Limon-lata-473-Ml-_1.jpg?v=638157867522070000"
+ },
+ {
+  "skuId": "ce2e9569-956e-49fa-9adf-f9ce81234ac1",
+  "nombre": "Cordero | Cordero BLANCO DULCE | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2025/04/Vino-Blanco-Dulce-Natural-Cordero-con-Piel-de-Lobo.jpg"
+ },
+ {
+  "skuId": "d07061fa-0ef3-4bbb-af96-714bae6bd7cd",
+  "nombre": "Tanqueray | Tanqueray LONDON DRY | 700ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/original/products/13498/13807/tanqueray-london-dry-gin__48920.1752495733.1280.1280__25833.1755243853.jpg?c=1"
+ },
+ {
+  "skuId": "d2d6d504-d15f-471c-bcc6-89511f7d410e",
+  "nombre": "Aconcagua | Aconcagua Blanco (Cardamomo) 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/aconcagua-blanco1-047b43fe9fe22dc60a16448526722954-640-0.webp"
+ },
+ {
+  "skuId": "d3fe6e21-aca5-47a2-8e0e-93c570618ca6",
+  "nombre": "Gordon's | Gordons PINK | 700ml",
+  "estado": "ok",
+  "fuente": "http://www.remedyliquor.com/cdn/shop/products/gordons_dry_gin_pink.png?v=1655459877"
+ },
+ {
+  "skuId": "d5c5c529-27d3-40a2-b916-04aee0057939",
+  "nombre": "Lay's | Lay's Ketchup | 77g",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/826781/Papas-fritas-sabor-a-ketchup-Lays-x-77-Gr-Papas-Fritas-Sabor-A-Ketchup-Lays-X-77-Gr-2-972373.jpg?v=638718529814070000"
+ },
+ {
+  "skuId": "d7334e78-3783-42a0-9125-b5847655212a",
+  "nombre": "Cardu | Cardhu 12 years | 700ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-k0y7xl9dpv/products/11637/images/15956/167199__36433.1666370010.386.513.JPG?c=1"
+ },
+ {
+  "skuId": "dd8fe666-9f29-48eb-9183-fd0104a0f10a",
+  "nombre": "Rutini | Rutini MERLOT | 750ml",
+  "estado": "ok",
+  "fuente": "https://santicheese.com/cdn/shop/products/COLECCION-MERLOT-LARGE.jpg?v=1544529125&width=1080"
+ },
+ {
+  "skuId": "e197d708-ad5c-4069-83b9-91690e5a6254",
+  "nombre": "Fuego Blanco | Fuego Blanco MALBEC SYRAH | 750ml",
+  "estado": "ok",
+  "fuente": "https://sante.nyc3.digitaloceanspaces.com/staging-products-images/1ctj76m5kw4u4d-1203910_1736158818684.png"
+ },
+ {
+  "skuId": "edb1e315-21bb-4829-86d3-9911bb247772",
+  "nombre": "Salentein | Salentein MALBEC ORGÁNICO | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.albertsons-media.com/is/image/ABS/960232928-ECOM?$ng-ecom-pdp-mobile$&defaultImage=Not_Available"
+ },
+ {
+  "skuId": "efbeecfa-0da6-47f6-814c-87dcb26ba6d0",
+  "nombre": "New Age | New Age blanco dulce | 750ml",
+  "estado": "ok",
+  "fuente": "https://taylorswineshop.com/cdn/shop/files/new-age-sweet-white-wine-taylors-shop-796_980x.jpg?v=1733022321"
+ },
+ {
+  "skuId": "f11704f9-e84f-426c-bc82-eb0d3cbfd12b",
+  "nombre": "Killka | Killka CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/SalenteinKillkaCabernetSauvignonWine_750ml.jpg?v=1734014353&1000w"
+ },
+ {
+  "skuId": "f3faa4ca-b43b-40d1-bcfd-a8d8c8e2beea",
+  "nombre": "Sheridans | Sheridans | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/sheridan1-92f93b30149ab1cb1816196254497039-640-0.webp"
+ },
+ {
+  "skuId": "f5975dae-dcb6-4007-ac29-8a4fce019033",
+  "nombre": "Gancia | Dr Lemon POMELO VODKA LATA | 473ml",
+  "estado": "ok",
+  "fuente": "https://eldoradouy.vtexassets.com/arquivos/ids/1168054/7790950140859.jpg?v=638588181323230000"
+ },
+ {
+  "skuId": "f8ff032e-9510-41ce-a868-fa8a594dfa5c",
+  "nombre": "Malibú | Malibú 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/640w/products/5233/5474/malibu-original-caribbean-rum-with-coconut-liqueur-750ml__16239.1752496243.1280.1280__16208.1.jpg"
+ },
+ {
+  "skuId": "fa86c48a-7137-47bb-841a-ff0d51f1709b",
+  "nombre": "Chateau subsonico | Chateau Subsonico NARANJO | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/CHATEAUSUBSONICO_NARANJO_1000x.webp?v=1731093313"
+ },
+ {
+  "skuId": "fbe3e3e6-f03c-47e8-9543-f70a37ed218a",
+  "nombre": "Chandon | Chandon | 750ml",
+  "estado": "ok",
+  "fuente": "https://vinosylicores.com/cdn/shop/files/5225.jpg?v=1751665691"
+ },
+ {
+  "skuId": "00c7ef9a-cb0e-49da-8b83-d0b5a715b68e",
+  "nombre": "Campari | Campari LITRO | 1l",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/c78151c8-5e05-4a84-a372-b1bd792b2a56.p… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "0112ec2f-0658-447a-b151-8504ba1a2be9",
+  "nombre": "Abrasado | Abrsado Historic Blends MAL BONAR | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.wine-searcher.com/images/labels/05/43/11020543.jpg"
+ },
+ {
+  "skuId": "0334c152-d3a8-40eb-b552-58603887fcbd",
+  "nombre": "Alma telteca | Alma Telteca CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/66/thumb_65294_default_big.jpeg"
+ },
+ {
+  "skuId": "03929d38-9e73-4d35-8e8f-dcd1bd72f3a4",
+  "nombre": "Heredero | Heredero Boysenberry 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/004/546/278/products/botellas_botellas-03-38eb484ef275b8982c17827424002329-640-0.webp"
+ },
+ {
+  "skuId": "039fc4f1-dd4b-4cc3-b0b8-b018e9e1c652",
+  "nombre": "Bombay | Bombay BRAMBLE | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/24074167-13fe-4103-8df9-d8be4ba3c00c_5… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "06266e6f-654c-4275-954a-85307e11c154",
+  "nombre": "Siempre tengo un plan B | Siempre tengo un plan B DULCE NATURAL TORRONTES | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/004/830/077/products/budeguer-vino-siempre-tengo-un-plan-b-torrontes-dulce-5b14e75a6dee8e8ca717246769327459-640-0.webp"
+ },
+ {
+  "skuId": "06b157e2-1f88-4189-b6b4-6705a0c14b33",
+  "nombre": "Doña Paula | Doña Paula MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.albertsons-media.com/is/image/ABS/960039855-C1N1?$ng-ecom-pdp-mobile$&defaultImage=Not_Available"
+ },
+ {
+  "skuId": "06d05895-ada4-4710-9da3-43141cc98fb2",
+  "nombre": "Dilema | Dilema MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/Screenshot2025-02-12at16-18-36Vino-Tinto-Malbec-Dilema-750-Ml-_1.jpg_ImagenJPEG1000x1000pixels_-Escala_93.png?v=1739387924&width=840"
+ },
+ {
+  "skuId": "07f68340-01c0-4170-b1cb-e5e710613e86",
+  "nombre": "Pyros | Pyros MALBEC B N4 | 750ml",
+  "estado": "ok",
+  "fuente": "https://wineonlinedelivery.com/cdn/shop/files/Y4kNqyUMT0WL1jr0r7Lmcw_pb_600x600_3f5b7337-0455-4c87-8e8a-fcf49ef78015.png?v=1749829100"
+ },
+ {
+  "skuId": "0897a838-b4cc-44d1-9789-6176445c4b44",
+  "nombre": "Altos Las Hormigas | Altos Las Hormigas MALBEC ORGANIC | 750ml",
+  "estado": "ok",
+  "fuente": "https://altoslashormigas.com/wp-content/uploads/2025/07/WEB-Clasico-Organico-NV.png"
+ },
+ {
+  "skuId": "08d023a4-d8f0-4e10-93b1-2d1182e180bf",
+  "nombre": "Cuesta del Madero | Cuesta del Madero CLASICO | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/58/thumb_57476_default_big.jpeg"
+ },
+ {
+  "skuId": "0977c0ed-0b01-4a0a-9f66-bf8f520b6587",
+  "nombre": "Alma telteca | Alma Telteca MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "http://dcdn-us.mitiendanube.com/stores/005/091/765/products/image2025040309434432924-81797981370032f9d717462762416459-640-0.webp"
+ },
+ {
+  "skuId": "0ebfdb65-302c-48a0-ab89-25992139c04b",
+  "nombre": "Toneles | Tonel 46 Malbec private selection 2021 | 750ml",
+  "estado": "ok",
+  "fuente": "https://dkolopwjqarcp.cloudfront.net/Custom/Content/Products/27/78/27785_tonel-46-malbec-private-selection-tto-750ml_m1_638814379821713329.webp"
+ },
+ {
+  "skuId": "0fb48fea-afaa-4035-a761-94db3add1835",
+  "nombre": "Whyte y Mackay | Whyte y Mackay 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.wine-searcher.com/images/labels/62/44/10526244.jpg"
+ },
+ {
+  "skuId": "10ef8e41-6208-49ac-a10c-68ab5d2cbf97",
+  "nombre": "zunzun | Zunzun MALBEC BONARDA | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/001/551/869/products/producto-tienda-nube-90-2ac653fe4e3ad54fde17802005636167-1024-1024.webp"
+ },
+ {
+  "skuId": "128b22b1-2289-4576-a2dd-3084305cf34f",
+  "nombre": "Havana Club | Havana Club 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.liquorstore-online.com/product_images/p_196021.jpg"
+ },
+ {
+  "skuId": "171d4316-1cb8-4b9e-8ef8-fd46be01c95d",
+  "nombre": "Tonel 46 | Tonel 46 CABERNET SAUVIGNON RESERVA | 750ml",
+  "estado": "ok",
+  "fuente": "http://buywinesonline.com/cdn/shop/files/Tonel_Cabernet_Reserva_46.png?v=1759440685"
+ },
+ {
+  "skuId": "17375911-605f-4ced-a946-58726a07c9b3",
+  "nombre": "Branca | Branca menta 450 | 450ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-3stx4pub31/images/stencil/1280x1280/products/14584/36658/Fernet_Branca_Ricetta_Italiana_Bitter_Amaro_Herbal_Infusion_Liqueur_Mint_Flavor_450_ml_15.2_fl_oz__98726.1764092218.jpg?c=3"
+ },
+ {
+  "skuId": "175fc124-ed8e-4d29-9295-6d44bc0c8edb",
+  "nombre": "Gancia | Gancia Hibiscus | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/GanciaHibiscusSpritzAperitif_750ml.jpg?v=1732905650&width=1445"
+ },
+ {
+  "skuId": "17877683-7bc4-4991-8dad-43350a79cbb8",
+  "nombre": "Sapo de otro pozo | Sapo de otro pozo BLEND DE TINTAS | 750ml",
+  "estado": "ok",
+  "fuente": "https://primoliquors.com/cdn/shop/files/ucipbycn5mzbroobnlxo.png?v=1795901998&width=3840"
+ },
+ {
+  "skuId": "17b6a865-4add-44cb-a97f-158ab79ca7cf",
+  "nombre": "Singleton | The Singleton 15 YEARS | 700ml",
+  "estado": "ok",
+  "fuente": "https://theliquorbarn.com/cdn/shop/files/Singleton15_d31bb351-1b74-400e-9db9-3ac6cd73f685.webp?v=1730776963&width=1500"
+ },
+ {
+  "skuId": "181cbf03-38e2-4d75-9257-c0e9cc7b8349",
+  "nombre": "Aime | Aime BLANCO DULCE | 750ml",
+  "estado": "ok",
+  "fuente": "https://elahorroonline.com.ar/wp-content/uploads/2025/07/VINO-AIME-KMK-01-600x600.jpg"
+ },
+ {
+  "skuId": "1af020ca-9d8e-4101-864b-4010eec8e9c5",
+  "nombre": "Dada | Dada MALBEC SANGIOVESE | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/68/thumb_67482_default_big.jpeg"
+ },
+ {
+  "skuId": "1b256a7d-9fdf-44c9-b859-e0f52e56f86f",
+  "nombre": "Strega | Strega Limoncello 700cc | 700ml",
+  "estado": "ok",
+  "fuente": "https://vinosylicores.com/cdn/shop/files/LICORLIMONCELLOSTREGA700ML.webp?v=1751669400"
+ },
+ {
+  "skuId": "1fbd8136-10d9-4b63-9b89-39b625190102",
+  "nombre": "Marcelo Pelleriti | Marcelo Pellereti BLEND | 750ml",
+  "estado": "ok",
+  "fuente": "https://wineanthology.com/images/thumbs/0024887_marcelo-pelleriti-blend-of-terroir-2019.gif"
+ },
+ {
+  "skuId": "209cad82-631c-42c4-9c30-b0a732e835fd",
+  "nombre": "Barceló | Barceló blanco añejado | 750ml",
+  "estado": "ok",
+  "fuente": "https://ronbarcelo.com/wp-content/uploads/2021/03/BarceloBlanco.png"
+ },
+ {
+  "skuId": "235e3e32-4d66-42e8-b66f-71a43b360e59",
+  "nombre": "Dr. Lemon | Dr lemon blackcherry | 473ml",
+  "estado": "fallo",
+  "errores": [
+   "https://booz-media-uploads.s3.sa-east-1.amazonaws.com/optimized/babe44… → no es imagen (jpeg)"
+  ]
+ },
+ {
+  "skuId": "2817f6ff-eb57-402d-91e7-a95e815fbff0",
+  "nombre": "Jack Daniel's | Jack Daniel's 1.75Lts | 1750ml",
+  "estado": "ok",
+  "fuente": "https://woodencork.com/cdn/shop/products/Jack_Daniels_Whiskey_1.75L_grande.png?v=1699066844"
+ },
+ {
+  "skuId": "285095c9-cf7e-42c2-abc6-8f234db180cc",
+  "nombre": "Toneles | Tonel 78 malbec bonarda | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://wineanthology.com/images/thumbs/0017729_tonel-78-barrel-select… → HTTP 404"
+  ]
+ },
+ {
+  "skuId": "2a184cfa-6f82-46a7-8f5c-fd2a3313041d",
+  "nombre": "Santa Julia | Tensión La Ribera CABERNET SAUVIGNON - FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "http://northsouthwines.com/wp-content/uploads/tension-cab-sau-cab-fra.webp"
+ },
+ {
+  "skuId": "2ab8b843-85e8-4f6b-9e12-fdbbdc1c23c3",
+  "nombre": "Johnnie Walker | Johnnie Walker Black Label Litro | 1000ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/d013e424-de2b-4959-aeb6-a9ecb4f41dde.p… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "2afef337-05e6-4457-9044-d1f6545638cb",
+  "nombre": "Amarula | Amarula Café 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/236803750/236803750-1-fr.png"
+ },
+ {
+  "skuId": "2da0dd1a-392c-4dce-88cf-d53ce0a43874",
+  "nombre": "Terrier | Terrier SPÍCY | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.espaciovino.com.ar/media/default/0001/68/thumb_67990_default_big.jpeg"
+ },
+ {
+  "skuId": "2dd956a4-176b-4470-9b71-75f403b0c880",
+  "nombre": "Santa Julia | Santa Julia RESERVA MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.winetransit.com/media/catalog/product/cache/83a65f9bafb401… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "2e819c5c-25ce-462f-aabb-8287a2389269",
+  "nombre": "Pyros | Pyros CABERNET FRANC B N2 | 750ml",
+  "estado": "ok",
+  "fuente": "https://http2.mlstatic.com/D_NQ_NP_936088-MLA112579418369_062026-O.webp"
+ },
+ {
+  "skuId": "2fd86014-ad24-46dd-b269-d2d1ab9cfd8a",
+  "nombre": "Ballantines | Ballantines | 700ml",
+  "estado": "ok",
+  "fuente": "https://caskcartel.com/cdn/shop/products/blend_bal5_5c63b7aa-8572-4751-90a8-94388635ec7c.jpg?v=1611582914&width=900"
+ },
+ {
+  "skuId": "307725d8-cbb9-414c-8a20-72bd3cb91d7a",
+  "nombre": "El Bautismo | El bautismo MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.vinosyspirits.com/cdn/shop/files/14507_64640d52cdee_sq600-1000_1000x.jpg?v=1773685338"
+ },
+ {
+  "skuId": "31b8c5d8-eb68-4a82-aa26-afaa37327a35",
+  "nombre": "Callia | Callia SYRAH MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://media.liquormax.com/dtakhbk0dduu5inarcubm/086785750613.jpg"
+ },
+ {
+  "skuId": "31ec1f2a-f731-4cb1-9648-d6496553f44a",
+  "nombre": "Del Valle | Fresa Fizz del Valle 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/DelValleFresaFizz_720ml.jpg?v=1773767220"
+ },
+ {
+  "skuId": "350136de-deaf-46cc-9b20-9607675cafb3",
+  "nombre": "Portillo | Portillo MERLOT | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.kroger.com/product/images/xlarge/front/0008678575004"
+ },
+ {
+  "skuId": "3746d3f5-d4ac-4770-b99a-e53d7ff58840",
+  "nombre": "Golden Drak | Golden draak clasic | 330ml",
+  "estado": "ok",
+  "fuente": "https://hopcitybeer.com/cdn/shop/files/OnlineBeerPics3_12_e945655b-2290-4f0b-ab51-827d32b998c1.png?v=1749829469&width=480"
+ },
+ {
+  "skuId": "37f94275-ba89-4c76-b6b0-a02de9cf7ae7",
+  "nombre": "Trapiche | Trapiche PURO ROSÉ | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/TrapichePuroRoseRosadoWine_750ml.webp?v=1730827409&1370w"
+ },
+ {
+  "skuId": "39e97d50-2495-4ddf-91a7-eebd0178575d",
+  "nombre": "Restinga | Restinga London Dry | 750ml",
+  "estado": "ok",
+  "fuente": "https://restingagin.com/wp-content/uploads/botella-2025-1.png"
+ },
+ {
+  "skuId": "3ba84e7e-e0c6-442d-8555-dd4ac52dff58",
+  "nombre": "Tanqueray | Tanqueray SEVILLA | 700ml",
+  "estado": "ok",
+  "fuente": "https://flaskfinewines.com/cdn/shop/files/faeyrqdquwrfb2vqrcvq_grande.jpg?v=1743968282"
+ },
+ {
+  "skuId": "3cc8810a-efe6-4f8a-b02b-dcca498f12e9",
+  "nombre": "Salentein | Alyda BRUT NATURE | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/005/903/013/products/431-alyda-van-salentein-espumante-brut-nature-99e65ccce9d0d3ffd517476880406825-480-0.webp"
+ },
+ {
+  "skuId": "3fa55ad5-2767-4149-ad8e-876c90a527c4",
+  "nombre": "Falasco | Antonieta ROSE | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/FW_ANTONIETA_ROSE_1000x.webp?v=1731087725"
+ },
+ {
+  "skuId": "401d2bc2-5be0-4364-b063-6e0f36ecd1fc",
+  "nombre": "LUI | Lui Reserva CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.bswliquor.com/cdn/shop/files/870232_4faad649-73cb-4061-bcb8-fb0a9bf857cd.jpg?v=1779829058"
+ },
+ {
+  "skuId": "41b5a005-c2b0-4c67-861c-2a6e25d4e625",
+  "nombre": "Anisette | Anisette 8 HERMANOS | 1l",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/Anis8HermanosLiquor_1l.png?v=1733242740&width=1920"
+ },
+ {
+  "skuId": "41dbfe00-8b8f-4075-899d-2fe5d227541f",
+  "nombre": "Bombay | Bombay SAPHIRE | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/1658750/1658750-1-fr.png"
+ },
+ {
+  "skuId": "4227d9ef-30f4-40df-b7e9-1eda6736b5ec",
+  "nombre": "Johnnie Walker | Johnnie walker black 200 años | 700ml",
+  "estado": "ok",
+  "fuente": "https://sipwhiskey.com/cdn/shop/products/BuyJohnnieWalkerBlackLabel200thAnniversaryEditionOnline.jpg?v=1595878094&width=900"
+ },
+ {
+  "skuId": "43a2d5f5-c3ef-4364-996b-be1fdea036c9",
+  "nombre": "Finca Gabriel | Finca gabriel CABERNET SAUVIGNON | 750ml",
+  "estado": "ok",
+  "fuente": "https://casadevinosmendoza.com.ar/wp-content/uploads/2024/09/Vino-Finca-Gabriel-Cabernet-Sauvignon-750ml.png"
+ },
+ {
+  "skuId": "44792fd0-be74-422c-90ab-fe0996cae34d",
+  "nombre": "VAT 69 | VAT 69 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://tb-static.uber.com/prod/image-proc/processed_images/b33ee8ab15d1335929c219b753d777d4/0e5313be7a8831b8ed60f8dab3c2df10.jpeg"
+ },
+ {
+  "skuId": "44b015dd-81a3-4c85-b15c-3d94b8cd7d8f",
+  "nombre": "Pitu | Pitu CACHACA | 1l",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/02257114-6a00-48b8-842e-c2da54219494-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "46f0aadc-c786-459e-8c3c-68702e5b65a0",
+  "nombre": "Jim Beam | Jim Beam Vainilla 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/640w/products/2097/2312/jim-beam-vanilla-bourbon-liqueur__77316.1754742185.1280.1280__04722.1.jpg"
+ },
+ {
+  "skuId": "47759967-96a5-4528-b858-cb97227c8e58",
+  "nombre": "Skyy | Skyy apricot durazno | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/products/06c28c1b-4a6d-4fcf-8dab-6e9a3d2de45… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "4a082c90-c923-496c-b652-ec88042c4677",
+  "nombre": "Dellepiane | Granadina Dellepiane | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.dellepianespirits.com/store/wp-content/uploads/2020/05/granadina_2025-Ago.png"
+ },
+ {
+  "skuId": "4bd28362-ba9f-4d2d-a8ee-9f5917c72524",
+  "nombre": "Tres Plumas | Tres plumas DURAZNO | 700ml",
+  "estado": "ok",
+  "fuente": "https://sumon.com.pe/wp-content/uploads/2024/10/licor-tres-plumas-durazno-700ml.webp"
+ },
+ {
+  "skuId": "4d6d23fd-9fea-4167-b6fe-e1b3150ca0a1",
+  "nombre": "Danzka | DANZKA Vodka | 1l",
+  "estado": "ok",
+  "fuente": "https://ik.imagekit.io/empirewine/item-uuid/26860-DE8E3478.jpg?tr=f-jpg,cm-pad_resize,bg-FFFFFF,h-600,w-600"
+ },
+ {
+  "skuId": "4da465d0-33a1-4de5-a5c1-547d8ac771cf",
+  "nombre": "Achaval Ferrer | Achaval ferrer MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.elmaliquor.com/wp-content/uploads/2023/09/Achaval-Ferrer-M… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "508e51d9-df50-4e43-a0b4-89c9cba6357c",
+  "nombre": "Jägermeister | Jagermeister MANIFEST | 1l",
+  "estado": "ok",
+  "fuente": "http://cwspirits.com/cdn/shop/files/JagermeisterManifestLiqueur.jpg?v=1782845844"
+ },
+ {
+  "skuId": "512a39f7-a244-4165-a3dc-4ad208230b4b",
+  "nombre": "Johnnie Walker | Johnnie Walker Blue Label 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/4372750/4372750-1-fr.png"
+ },
+ {
+  "skuId": "51bef913-fc65-4e07-8ff1-f74a629e14e6",
+  "nombre": "Beefeater | Beefeater 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.binnys.com/cdn-cgi/image/width=1000,height=1000,fit=pad,background=%23fff,format=auto/globalassets/catalogs/binnys/15/1502/150211/150211-1.png?v=637957364890000000"
+ },
+ {
+  "skuId": "51d86eb7-15de-4136-bf99-760a27ae7662",
+  "nombre": "Skyy | Skyy passion fruit | 750ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/SkyyInfusionsVodkaPassionFruitFlavor_750ml.jpg?v=1737737122"
+ },
+ {
+  "skuId": "52113fa0-ffce-46d9-9548-9f7b146474b8",
+  "nombre": "La Fuerza | La Fuerza 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://winenliquor.com/wp-content/uploads/la-fuerza-red-750ml-800x800.jpg"
+ },
+ {
+  "skuId": "5292bcac-4933-4609-a1ce-399a12151944",
+  "nombre": "Malbecaster | Malbecaster MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://images.heb.com/is/image/HEBGrocery/002136508-1"
+ },
+ {
+  "skuId": "548ebfe7-cc93-4f83-9002-c7d2bf93ae2a",
+  "nombre": "Fuego Blanco | Fuego Blanco CABERNET FRANC MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://icdn.bottlenose.wine/images/full/622871.png?ar=1&fit=crop&crop=entropy"
+ },
+ {
+  "skuId": "54a5aff2-a9f4-4747-a8c4-09d63c4bb26e",
+  "nombre": "Aguijón de Abeja | Aguijon de Abeja Reina CABERNET FRANC | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/reina-cab-fran1-d710932c962857383416280190969990-640-0.webp"
+ },
+ {
+  "skuId": "54da9eac-10c8-4070-8df1-762209286d03",
+  "nombre": "Terrier | Terrier PINK | 750ml",
+  "estado": "ok",
+  "fuente": "https://lgr.vinotecaligier.com/productos/BE77140.jpg?v=1786791870"
+ },
+ {
+  "skuId": "5649e63b-d405-472c-8a3a-6586e656081f",
+  "nombre": "Pasaron Cosas | Pasaron cosas DOUBLE COLOR 750 | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/002/483/999/products/imagen-web-2024-10-24t115715-274-0d38d9230b146a57ae17297820062431-640-0.webp"
+ },
+ {
+  "skuId": "564c677a-7e65-4bcf-8678-9761b4a99dcc",
+  "nombre": "Johnnie Walker | Johnie Walker gold label | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/137781750/137781750-1-fr.png"
+ },
+ {
+  "skuId": "598c3bbf-226d-4e71-a22c-b2782907310d",
+  "nombre": "Pasaron Cosas | Pasaron cosas PINK STRAWBERRY | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/002/483/999/products/imagen-web-2024-10-24t120830-790-12e0dab2c227998cc817297826710892-640-0.webp"
+ },
+ {
+  "skuId": "5a8af8a2-652a-428e-9577-bd0c33511eed",
+  "nombre": "Colón | Colon EXTRA BRUT | 750ml",
+  "estado": "ok",
+  "fuente": "https://drinkshop.com.ar/img/productos/12424.jpg"
+ },
+ {
+  "skuId": "5d197901-0f2f-4cc6-b768-5fa8195afdd7",
+  "nombre": "Branca | Fernet branca MENTA | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/36729750/36729750-1-fr.png"
+ },
+ {
+  "skuId": "604cf5ad-4acc-4f18-b670-4a4e8c2f6c91",
+  "nombre": "Beefeater | Beefeater Pink 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/fadf6ff0-282a-4334-8e69-51ecb99db0fb_7… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "6367e728-eebc-4e48-a58a-262a6f83b6ca",
+  "nombre": "Skyy | Skyy COCONUT | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.instacart.com/image-server/1200x1200/www.instacart.com/assets/domains/product-image/file/large_c7b1ec06-bc78-4c94-829a-7c10abbe5ab9.png"
+ },
+ {
+  "skuId": "65182776-bc55-431b-b49d-e9ede96d234e",
+  "nombre": "Absolut | Absolut 700cc | 700ml",
+  "estado": "ok",
+  "fuente": "https://dtjucktru7npk.cloudfront.net/5fde132ca9cc36749c65b7c4/items/7ba84358-f0a4-45bf-aae7-5039749fc440/1200/e28b91d4-03ff-4211-977a-99f5469c6c1a.png"
+ },
+ {
+  "skuId": "66305580-e61e-4cb5-afa4-8e523738df63",
+  "nombre": "Finca Las Moras | Finca Las Moras MALBEC | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.kroger.com/product/images/xlarge/front/0008427999854?banner=harristeeter"
+ },
+ {
+  "skuId": "68cc584f-fc1e-418b-a9f6-b0ff333c24b9",
+  "nombre": "Evan William | Evan William 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/1717750/1717750-1-fr.png"
+ },
+ {
+  "skuId": "6c2d21fc-9071-4d16-beb9-66fbb690946c",
+  "nombre": "Jägermeister | Jäger Cold Brew 700cc | 700ml",
+  "estado": "ok",
+  "fuente": "https://cdn.caskers.com/catalog/product/cache/4f6989790ecdd0e389055fabaf312a4d/j/_/j_germeister-cold-brew-coffee-1.jpg"
+ },
+ {
+  "skuId": "6c8ddd1f-afc2-4fa5-bc8b-1211426232c2",
+  "nombre": "White Horse | White Horse 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://ik.imagekit.io/empirewine/item-uuid/13098-97C253FA.jpeg?tr=f-jpg,c-at_max,bg-FFFFFF,b-20_FFFFFF,h-600,w-600"
+ },
+ {
+  "skuId": "6e111e1d-9c2b-452f-be19-be73927c4bfb",
+  "nombre": "Dr. Lemon | Dr Lemon TROPICAL GIN | 473ml",
+  "estado": "ok",
+  "fuente": "https://www.distribuidorabebidas.com.uy/wp-content/uploads/sites/31/2022/05/244.png"
+ },
+ {
+  "skuId": "6f0ac0f3-69e7-405b-96a5-3b0f1d223ae8",
+  "nombre": "Beefeater | Beefeater Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "https://media.cmsmax.cloud/evAgAkuYae2nnbGWOA7boP51/01KSGTXKYQXR0W2XMSWXCB9BZ3.png"
+ },
+ {
+  "skuId": "711a5061-919b-491b-bc5a-acb00320d0f8",
+  "nombre": "La Scala | La Scala Licor DULCE DE LECHE | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/001/476/675/products/884600d0-3a97-41c0-aaf1-d4f23e3b045f-7e48a58d5e71a7f36817792015382778-480-0.webp"
+ },
+ {
+  "skuId": "736649e5-9fa7-4ce7-9af7-fa1bd633e2d6",
+  "nombre": "Bailey's | Bailey's Classic 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/Baileys-Original-Irish-Cream-Liqueur-750-mL-17-ABV_c93babd4-617b-4798-b377-1397bf4172d1.b34d402876cda37a672a480824be4d5d.jpeg"
+ },
+ {
+  "skuId": "7402dd45-0769-4eb3-bad7-61f0c4064450",
+  "nombre": "Fabre Montmayor | Fabre M Reserva merlot 2019 | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.thewlist.shop/cdn/shop/files/tinto-fabre-montmayou-merlot-reserva-750-ml-scaled.jpg?v=1773954917"
+ },
+ {
+  "skuId": "761d72c6-0ac0-47e4-87b7-22fb22b3564d",
+  "nombre": "Dr. Lemon | Dr Lemon RED BERRIES | 1l",
+  "estado": "ok",
+  "fuente": "https://unimarc.vtexassets.com/arquivos/ids/248009/000000000000674958-UN-01.jpg?v=638799781347730000"
+ },
+ {
+  "skuId": "7666c9ae-c781-445f-b10c-1e3b37a79b02",
+  "nombre": "Cynar | Cynar proof negro | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.remedyliquor.com/cdn/shop/products/CYNAR_LIQUEUR_ARTICHOKE_APERITIF_70PF_1L.jpg?v=1756430870"
+ },
+ {
+  "skuId": "7a4972eb-b3b2-488b-a858-5321bd2ba63b",
+  "nombre": "Bailey's | Bailey's Caramelo 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/Baileys-Salted-Caramel-Irish-Cream-Liqueur-750-ml-Glass-Bottle-17-ABV_1a559413-61e7-42af-87c1-e21b70504fc4.08474c954447fb5340a8fc37d88c82a0.jpeg"
+ },
+ {
+  "skuId": "7eef9c78-bc1f-4a16-9f95-d3a42ff4698e",
+  "nombre": "Dr. Lemon | Dr lemon mojito | 473ml",
+  "estado": "ok",
+  "fuente": "https://www.distribuidorabebidas.com.uy/wp-content/uploads/sites/31/2022/05/246.png"
+ },
+ {
+  "skuId": "804916c8-aa16-4b49-b20e-8e4211fe44ea",
+  "nombre": "Jack Daniel's | Jack Daniel's 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/b2b116bc-8683-490b-847a-2f9a77a8f18b-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "83455911-7afe-4cfc-ab8b-4adc71c25f6d",
+  "nombre": "Ron Rico | Ron Rico PLATA | 750ml",
+  "estado": "ok",
+  "fuente": "http://costplusliquors.com/cdn/shop/products/rico-siver_8c15a6f2-71de-4eb8-98ec-3a0f79815c18.jpg?v=1637018031"
+ },
+ {
+  "skuId": "83772615-dede-4b43-9c1b-8f9e9d00257f",
+  "nombre": "Johnnie Walker | Johnnie Walker 18 Años 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.remedyliquor.com/cdn/shop/files/JOHNNIE_WALKER_SCOTCH_BLENDED_18YR_750ML.png?v=1733434093"
+ },
+ {
+  "skuId": "84f56933-382d-452b-a639-06d49e3dc5b7",
+  "nombre": "Tanqueray | Tanqueray ROYALE | 700ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-4nzgid62dq/images/stencil/1280x1280/products/1393/8864/PDP-BRAND-Tanqueray-BlackcurrantRoyaleGin-FEATIMG-1440x1440__25908.1711507942.png?c=2"
+ },
+ {
+  "skuId": "852df0cd-d317-45c9-8bbd-bfd0cf730b2a",
+  "nombre": "Sernova | Sernova tropical | 700ml",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/845780/Vodka-Sernova-Tropical-Passion-700-Ml-1-877832.jpg?v=638670225899070000"
+ },
+ {
+  "skuId": "860b8c0c-4c0a-4538-adee-561db62a6148",
+  "nombre": "Tres Plumas | Tres plumas LIMONCELLO | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Screenshot2025-02-11at16-55-57limoncellomedia.png_ImagenPNG654x654pixels.png?v=1739303767"
+ },
+ {
+  "skuId": "88cbc3d1-9573-4ba8-8633-76bad3fca816",
+  "nombre": "Andes | Andes RUBIA RETORNABLE | 1000ml",
+  "estado": "ok",
+  "fuente": "https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3100629_f.jpg"
+ },
+ {
+  "skuId": "89628f3a-77b3-402d-92ae-0680942f045e",
+  "nombre": "Jack Daniel's | Jack Daniel's Fire Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "https://media.cmsmax.cloud/8PrS20CAuElfdvrL7B8VCjKp/jack-daniels-tennessee-fire-1l-acijgs.png"
+ },
+ {
+  "skuId": "8d5564e4-8236-4b67-a704-90cf9c50b38c",
+  "nombre": "Fireball | Fireball 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://qualityliquorstore.com/cdn/shop/files/buy-fireball-cinnamon-whiskey__53545.jpg?v=1767739508&width=900"
+ },
+ {
+  "skuId": "8de34803-909d-4a51-b803-b023f0532d57",
+  "nombre": "Conejo Verde | Conejo Verde Malbec | 750ml",
+  "estado": "ok",
+  "fuente": "https://familiafalasco.com/cdn/shop/files/CONEJOVERDE_MALBEC_1000x.webp?v=1731089046"
+ },
+ {
+  "skuId": "8f6120c5-07c3-432a-ad05-e94ac9a4b445",
+  "nombre": "Heraclito | Heraclito 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://vstore.nyc3.digitaloceanspaces.com/public/ozonodrinks/products/4454-heraclito-london-dry-gin-x750ml-argentina.jpg"
+ },
+ {
+  "skuId": "927aa31c-5f4d-476f-bc51-757dbe633ea6",
+  "nombre": "1 de Agosto | 1 de Agosto Caña 930cc | 930ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/1-de-agosto1-f40199907aa5e1f1ed16343119550953-640-0.webp"
+ },
+ {
+  "skuId": "949700a8-cfdc-43be-b419-265c4923c032",
+  "nombre": "Vittone | Fernet vittone | 750ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/Vittone_Fernet_Speciale_Appetizer_450_ml.jpg?v=1732899344&width=840"
+ },
+ {
+  "skuId": "962a1de6-43a7-4f94-b36c-67ddef17156b",
+  "nombre": "Singleton | The Singleton 18 YEARS | 700ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-t5ovgcn8tc/images/stencil/1280x1280/products/33948/92724/ac5c13d810ac32c5d0215972546b329a8d04360a__51110.1779345181.jpg?c=1&imbypass=on"
+ },
+ {
+  "skuId": "96c01dd6-0b18-466a-bc28-0a47b828f5b6",
+  "nombre": "Nuvo | Nuvo 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-0ddlsmhg83/images/stencil/836x836/products/8091/8339/nuvo-french-sparkling-vodka-liqueur__28786.1754742340.1280.1280__03553.1755243006.jpg?c=1"
+ },
+ {
+  "skuId": "9768e829-8b40-495e-8a3c-81bc23d4ca5e",
+  "nombre": "J&B | J&B 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://i5.walmartimages.com/seo/J-B-Rare-Blended-Scotch-Whisky-750-mL-40-ABV_71b18cec-8fcf-45a6-ba39-f916c40e1d4c.9e4352c78e86c14e2b051fe011acfaf2.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+ },
+ {
+  "skuId": "985f6cff-0071-481d-8b17-ebbe96ae3daa",
+  "nombre": "Jim Beam | Jim Beam Honey 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/130546750/130546750-1-fr.png"
+ },
+ {
+  "skuId": "9979d621-dd1a-4959-809e-f26042158389",
+  "nombre": "Cestari | Fernet Cestari 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/002/483/999/products/cestari-fernet-750ml1-bb015a1690f2f1dd7516788332607330-480-0.webp"
+ },
+ {
+  "skuId": "9a7777f2-7f1d-4d99-8b79-6f558dd4f3ce",
+  "nombre": "Tres Plumas | Tres plumas triple sec | 700ml",
+  "estado": "ok",
+  "fuente": "https://mycava.com/cdn/shop/files/Screenshot2025-02-12at13-42-01productos-50.png_ImagenPNG1500x1500pixels_-Escala_62.png?v=1739378533&width=840"
+ },
+ {
+  "skuId": "9d259e7e-4480-4f98-9524-24205eb273b9",
+  "nombre": "Absolut | Absolut watermelon | 700ml",
+  "estado": "ok",
+  "fuente": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2025/04/ABSOLUT-WATERMELON-VODKA-700ML.jpg"
+ },
+ {
+  "skuId": "a05c0bbc-9b3a-4a9c-86ff-a8ffce00c3e7",
+  "nombre": "Chivas Regal | Chivas Regal 12 Años Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-d4ygz9et8q/images/stencil/1280x1280/products/1143/2773/Chivas-Regal__14548.1753293304.jpg?c=2"
+ },
+ {
+  "skuId": "a0942270-4f23-45a9-a62b-3725ad086d42",
+  "nombre": "Bacardí | Bacardi carta oro | 1l",
+  "estado": "ok",
+  "fuente": "https://cdn.shopify.com/s/files/1/0623/8411/1789/products/bacardi-rum-gold-1l-943061.jpg?v=1710305198"
+ },
+ {
+  "skuId": "a5002326-c083-43ae-9bab-76c3c5d52aa8",
+  "nombre": "Bacardí | Bacardi gold | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.liquorexpress.us/cdn/shop/files/BacardiCartaOroSuperiorGoldRum750ml.webp?v=1765445102"
+ },
+ {
+  "skuId": "a81136ce-4141-453a-af1f-3f7c9e26a9ae",
+  "nombre": "Flor de caña | Flor de caña añejo oro | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://topshelfwineandspirits.com/cdn/shop/products/Untitled-1_c59d32… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "ae101757-c761-4f79-b3b8-331057de4eea",
+  "nombre": "Conejo Verde | Conejo Verde Chenin Dulce | 750ml",
+  "estado": "ok",
+  "fuente": "https://vinosdelmundo.com.uy/wp-content/uploads/2025/10/Conejo-Verde-Chenin-Dulce.png"
+ },
+ {
+  "skuId": "b662929c-9d28-4f4e-a902-3d462212c26b",
+  "nombre": "Amarula | Amarula Raspberry 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://africanmarketplace.sg/cdn/shop/products/Amarula-Raspberry-Chocolate-Cream-Liqueur-750ml_grande.jpg?v=1654905224"
+ },
+ {
+  "skuId": "b69d159d-360a-49e7-afd8-1e35ad8af058",
+  "nombre": "Monster | Monster MANGO LOCO | 473ml",
+  "estado": "ok",
+  "fuente": "https://media.falabella.com/tottusPE/42724634_1/w=1500,h=1500,fit=cover"
+ },
+ {
+  "skuId": "b7b3d59a-864b-4eba-b48a-4d27b766b6c9",
+  "nombre": "Monster | Monster Ultra Watermelon | 473ml",
+  "estado": "ok",
+  "fuente": "https://i.ebayimg.com/images/g/7SoAAeSwYlxpMGmm/s-l400.jpg"
+ },
+ {
+  "skuId": "b9884b2a-253f-494d-837e-d34854ce3f19",
+  "nombre": "Carpano | Carpano bianco | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.marketviewliquor.com/mm5/graphics/00000001/CARPANOBIANCOVERMOUTH750.jpg"
+ },
+ {
+  "skuId": "b9c778cc-5e90-458f-8ba5-ba1f3385c357",
+  "nombre": "Chivas Regal | Chivas Regal Extra 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/234783750/234783750-1-fr.png"
+ },
+ {
+  "skuId": "b9d1845c-78f6-486e-a8bf-dfaf94917a43",
+  "nombre": "Martini | Martini ROSSO | 1l",
+  "estado": "ok",
+  "fuente": "https://ik.imagekit.io/empirewine/item-uuid/4622-ED7F57CF.png?tr=f-jpg,cm-pad_resize,bg-FFFFFF,h-600,w-600"
+ },
+ {
+  "skuId": "be1043f2-377d-474c-a36e-12cea22fa569",
+  "nombre": "Chivas Regal | Chivas Regal 12 Años 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn11.bigcommerce.com/s-d4ygz9et8q/images/stencil/1280x1280/products/1143/2773/Chivas-Regal__14548.1753293304.jpg?c=2"
+ },
+ {
+  "skuId": "bec6b28c-8461-493f-866b-9cb35689d0c8",
+  "nombre": "Absolut | Absolut Mango | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://topshelfwineandspirits.com/cdn/shop/files/TSproductimage-Recove… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "c83c1698-b108-4b87-902e-bd0a88022c9d",
+  "nombre": "Ciroc | Ciroc 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://www.missionliquor.com/cdn/shop/products/12203_b47d4aab3d2a876c5299da8bfb3b2a2a_600x_1293eee2-3bd9-455b-81ee-0b3cde9b285f.jpg?v=1587971731"
+ },
+ {
+  "skuId": "c9c4ddb7-0a6e-4c98-b747-f0f54f6bd658",
+  "nombre": "Johnnie Walker | Johnnie Walker Green Label 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "http://theliquorstore.com/cdn/shop/files/johnnie-walker-green-label-15-year-blended-malt-scotch-whisky.webp?v=1792661925"
+ },
+ {
+  "skuId": "ca299ed3-5112-4059-aec3-18672edfde30",
+  "nombre": "Tres Plumas | Tres plumas chocolate | 700ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/diseno-sin-titulo-photoroom-5478a68b071bd4810217479433289385-640-0.webp"
+ },
+ {
+  "skuId": "cac32b44-c5ae-421a-b796-ea4697ff0ab9",
+  "nombre": "Faxe | Faxe Premium Lata 1L | 1000ml",
+  "estado": "ok",
+  "fuente": "https://gdu-multimedia.azurewebsites.net/api/gdu/multimedia/7936cc13-7818-4cea-9bf4-5820bd006f79/content"
+ },
+ {
+  "skuId": "cb01d3c1-ec8e-4444-8a59-310ee332df80",
+  "nombre": "Grey Goose | Grey Goose 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.greygoose.com/binaries/content/gallery/greygoose/products/grey-goose-vodka/product-card-750ml.jpg"
+ },
+ {
+  "skuId": "cb5d2b5b-2d5e-469f-bb41-b03bae754dc6",
+  "nombre": "Santa Julia | Santa Julia Lata 269cc | 269ml",
+  "estado": "ok",
+  "fuente": "https://atomoconviene.com/atomo-ecommerce/64515-large_default/vino-varietal-santa-julia-lata-rose-269-cc--.jpg"
+ },
+ {
+  "skuId": "d0590211-1e82-4473-9f35-1a3ed328d359",
+  "nombre": "Borghetti | Borghetti cafe | 700ml",
+  "estado": "ok",
+  "fuente": "http://chipsliquor.com/cdn/shop/products/BorgettiCafe.jpg?v=1661628053"
+ },
+ {
+  "skuId": "d62383b9-d3b9-4741-9b51-f3dbb45b0d3e",
+  "nombre": "Jack Daniel's | Jack Daniel's Apple Litro | 1000ml",
+  "estado": "ok",
+  "fuente": "https://cdn.caskers.com/catalog/product/cache/4f6989790ecdd0e389055fabaf312a4d/j/a/jack-daniel_s-tennessee-apple-_1.75l_-1_1.jpg"
+ },
+ {
+  "skuId": "d8359fe7-1f1e-4666-b6f6-7bc83e156e2a",
+  "nombre": "Bulleit | Bulleit Bourbon 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/91467750/91467750-1-fr.png"
+ },
+ {
+  "skuId": "d85e4c27-7cfd-4da5-944c-20641aab2225",
+  "nombre": "Grant's | Grant's 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://shopsk.com/cdn/shop/products/Grants-Triple-Wood-Scotch__94856.1578506351.1280.1280.jpg?v=1651605497&width=1200"
+ },
+ {
+  "skuId": "de1bd9a7-5e10-4d79-b7a4-9151e2520111",
+  "nombre": "Blu Spirito | Blu SPIRITO | 700ml",
+  "estado": "ok",
+  "fuente": "https://gobar.vtexassets.com/arquivos/ids/160020/Gin-Spirito-Blu-1.png?v=638599457261830000"
+ },
+ {
+  "skuId": "dfd68a69-d17e-4a07-8485-c96eb6092cb3",
+  "nombre": "Label 5 | Label 5 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://cdn.specsonline.com/images/products/008427998699.jpg"
+ },
+ {
+  "skuId": "e0b0033b-7387-483b-8f24-c4b691717173",
+  "nombre": "Macallan | Macallan 12 years | 700ml",
+  "estado": "ok",
+  "fuente": "https://internetwines.com/cdn/shop/files/Macallan12yrDblCask_2025_4480x.jpg?v=1755197698"
+ },
+ {
+  "skuId": "eb38ba95-d1dd-4870-baee-7cc8a5bf000d",
+  "nombre": "Tres Plumas | Tres plumas manzana | 700ml",
+  "estado": "ok",
+  "fuente": "https://catha.pe/wp-content/uploads/2025/11/TRES-PLUMAS-LICOR-DE-MANZANA-x-700ML.jpg"
+ },
+ {
+  "skuId": "ed129b79-239c-466c-90ff-f8fa37c0459c",
+  "nombre": "Tres Plumas | Tres plumas BANANA | 700ml",
+  "estado": "ok",
+  "fuente": "https://catha.pe/wp-content/uploads/2025/11/tres-plumas-banana.jpg"
+ },
+ {
+  "skuId": "ed6edf9f-0227-465b-b51a-9813c90289f0",
+  "nombre": "Old Parr | Old Parr 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://www.totalwine.com/dynamic/x1000,sq/images/109338750/109338750-1-fr.png"
+ },
+ {
+  "skuId": "ef093087-1ef1-44aa-8658-90bd09e27cc3",
+  "nombre": "Ron Rico | Ron Rico Dorado | 750ml",
+  "estado": "ok",
+  "fuente": "http://dcdn-us.mitiendanube.com/stores/005/091/765/products/image2025040513122439708-0f077fec8218f0b8ed17464615639314-640-0.webp"
+ },
+ {
+  "skuId": "f2712ee1-b940-4328-a2c5-ceffb4488ce1",
+  "nombre": "Coca-Cola | Fanta LATA 354 | 1un",
+  "estado": "ok",
+  "fuente": "https://jumboargentina.vtexassets.com/arquivos/ids/890688-800-auto?v=638990070473800000&width=800&height=auto&aspect=true"
+ },
+ {
+  "skuId": "f98c0c02-26c9-4253-bc9f-e7d3c4c38e85",
+  "nombre": "Heraclito | Heraclito 40 Botánicos 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "https://vstore.nyc3.digitaloceanspaces.com/public/ozonodrinks/products/5123-heraclito-40-botanicos-dry-gin-x750ml-argentina.png"
+ },
+ {
+  "skuId": "fc68162a-c9fe-4b60-919b-9c1ee40b5177",
+  "nombre": "Tres Plumas | Tres Plumas BLUE CURACAO | 700ml",
+  "estado": "ok",
+  "fuente": "http://mycava.com/cdn/shop/files/Screenshot2025-02-12at15-13-38Licor-Tres-Plumas-Curacao-Blue-700-ML.jpg_ImagenJPEG640x640pixels.png?v=1739384036"
+ },
+ {
+  "skuId": "fc831373-69c5-47cf-b522-4d2f5a593f8d",
+  "nombre": "Cusenier | Cusenier HUEVO | 700ml",
+  "estado": "ok",
+  "fuente": "https://labarraccu.com.ar/cdn/shop/files/sec_image_original_8c529618-0897-48fc-be6e-d3d8be0de102_800x.jpg?v=1787217823"
+ },
+ {
+  "skuId": "fcb78682-b199-4e82-9656-e47fc1f25c42",
+  "nombre": "Terrier | Terrier WILD | 750ml",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/001/211/660/products/7586768c-b145-4313-a40f-8f02fb9b354c-3645ab2caa96452ecd17045455356906-640-0.webp"
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "skuId": "7f5e2e61-78cc-4ab4-98d4-fca356a52e3c",
+  "nombre": "Aperol | Aperol 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/1fe80bc5-5bac-44fa-8d12-68919bd59b25-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "261f75a4-c44b-438c-a87b-cc545791764a",
+  "nombre": "Callia | Esperado MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.harvestwines.ca/wp-content/uploads/Esperado-750ml-1.png… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "ef4fa1af-979e-4c28-896e-444675ad6a57",
+  "nombre": "Monster | Monster Strawberry | 473ml",
+  "estado": "fallo",
+  "errores": [
+   "https://d13jicmd7uan86.cloudfront.net/93d6262d-1674-470a-a9f4-b4c90074… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "11856578-325e-434c-b5a5-26fd04b34867",
+  "nombre": "Smirnoff | Smirnoff WATERMELON | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/7b6601e6-92c2-4f94-9748-b400b082312b-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "705acd0e-fb79-4175-88a2-cfc0c70a0e3e",
+  "nombre": "Absolut | Absolut Peach Durazno | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.absolut.com/wp-content/uploads/Container-PEACH.jpg… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "87c79f00-9017-4628-a09a-90a44508febd",
+  "nombre": "Cordero | Cordero Chardonnay 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://winedos.com/wp-content/uploads/cordero-con-piel-de-lobo-chardo… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "00c7ef9a-cb0e-49da-8b83-d0b5a715b68e",
+  "nombre": "Campari | Campari LITRO | 1l",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/c78151c8-5e05-4a84-a372-b1bd792b2a56.p… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "039fc4f1-dd4b-4cc3-b0b8-b018e9e1c652",
+  "nombre": "Bombay | Bombay BRAMBLE | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/24074167-13fe-4103-8df9-d8be4ba3c00c_5… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "235e3e32-4d66-42e8-b66f-71a43b360e59",
+  "nombre": "Dr. Lemon | Dr lemon blackcherry | 473ml",
+  "estado": "fallo",
+  "errores": [
+   "https://booz-media-uploads.s3.sa-east-1.amazonaws.com/optimized/babe44… → no es imagen (jpeg)"
+  ]
+ },
+ {
+  "skuId": "285095c9-cf7e-42c2-abc6-8f234db180cc",
+  "nombre": "Toneles | Tonel 78 malbec bonarda | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://wineanthology.com/images/thumbs/0017729_tonel-78-barrel-select… → HTTP 404"
+  ]
+ },
+ {
+  "skuId": "2ab8b843-85e8-4f6b-9e12-fdbbdc1c23c3",
+  "nombre": "Johnnie Walker | Johnnie Walker Black Label Litro | 1000ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/d013e424-de2b-4959-aeb6-a9ecb4f41dde.p… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "2dd956a4-176b-4470-9b71-75f403b0c880",
+  "nombre": "Santa Julia | Santa Julia RESERVA MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.winetransit.com/media/catalog/product/cache/83a65f9bafb401… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "44b015dd-81a3-4c85-b15c-3d94b8cd7d8f",
+  "nombre": "Pitu | Pitu CACHACA | 1l",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/02257114-6a00-48b8-842e-c2da54219494-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "47759967-96a5-4528-b858-cb97227c8e58",
+  "nombre": "Skyy | Skyy apricot durazno | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/products/06c28c1b-4a6d-4fcf-8dab-6e9a3d2de45… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "4da465d0-33a1-4de5-a5c1-547d8ac771cf",
+  "nombre": "Achaval Ferrer | Achaval ferrer MALBEC | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://www.elmaliquor.com/wp-content/uploads/2023/09/Achaval-Ferrer-M… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "604cf5ad-4acc-4f18-b670-4a4e8c2f6c91",
+  "nombre": "Beefeater | Beefeater Pink 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/fadf6ff0-282a-4334-8e69-51ecb99db0fb_7… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "804916c8-aa16-4b49-b20e-8e4211fe44ea",
+  "nombre": "Jack Daniel's | Jack Daniel's 750cc | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "http://bevmo.com/cdn/shop/files/b2b116bc-8683-490b-847a-2f9a77a8f18b-b… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "a81136ce-4141-453a-af1f-3f7c9e26a9ae",
+  "nombre": "Flor de caña | Flor de caña añejo oro | 750ml",
+  "estado": "fallo",
+  "errores": [
+   "https://topshelfwineandspirits.com/cdn/shop/products/Untitled-1_c59d32… → HTTP 403"
+  ]
+ },
+ {
+  "skuId": "bec6b28c-8461-493f-866b-9cb35689d0c8",
+  "nombre": "Absolut | Absolut Mango | 700ml",
+  "estado": "fallo",
+  "errores": [
+   "http://topshelfwineandspirits.com/cdn/shop/files/TSproductimage-Recove… → HTTP 403"
+  ]
+ }
+]
