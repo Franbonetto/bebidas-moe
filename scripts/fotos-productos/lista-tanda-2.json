@@ -1,0 +1,502 @@
+[
+ {
+  "skuId": "626f5d52-ea2b-4333-8938-27208abd44c4",
+  "nombre": "Heineken | Heineken litro | 1000ml",
+  "vendidas": 219
+ },
+ {
+  "skuId": "38d021b2-1185-475f-a502-4bfe32ec3019",
+  "nombre": "Imperial | Imperial Ipa litro | 1000ml",
+  "vendidas": 57
+ },
+ {
+  "skuId": "8adcff24-95b3-4e85-bd11-ca8fbbff2d8a",
+  "nombre": "Imperial | Imperial Golden litro | 1000ml",
+  "vendidas": 54
+ },
+ {
+  "skuId": "6e5ad40c-6b0e-48d0-88dd-aa96a79282de",
+  "nombre": "Stella Artois | Stella Artois | 1000ml",
+  "vendidas": 47
+ },
+ {
+  "skuId": "19e6bbe7-cd98-4078-b836-f4df3863248f",
+  "nombre": "Brahma | Brahma RETORNABLE | 1000ml",
+  "vendidas": 35
+ },
+ {
+  "skuId": "8415a798-9bb8-4cf0-9343-638407605685",
+  "nombre": "Andes | Andes IPA RETORNABLE | 1l",
+  "vendidas": 29
+ },
+ {
+  "skuId": "7e39f373-3b49-49e4-8b58-88959819703e",
+  "nombre": "Imperial | Imperial LAGER RETORNABLE | 1l",
+  "vendidas": 28
+ },
+ {
+  "skuId": "3fd1f642-683b-4966-8ae5-81e1d99bfe65",
+  "nombre": "Sprite | Sprite RETORNABLE 2L | 2l",
+  "vendidas": 23
+ },
+ {
+  "skuId": "24c68bdc-9b47-4721-8b74-550bc49e2a95",
+  "nombre": "Coca-Cola | Coca Cola RETORNABLE 2L | 2l",
+  "vendidas": 20
+ },
+ {
+  "skuId": "1f304131-64c2-4ff1-b5cd-f74bf3d99bce",
+  "nombre": "Grolsch | Grolsch RETORNABLE | 925ml",
+  "vendidas": 18
+ },
+ {
+  "skuId": "0626f51c-6372-43d5-97a3-608b58342bab",
+  "nombre": "Coca-Cola | Coca Cola VIDRIO RETORNABLE | 1.25l",
+  "vendidas": 17
+ },
+ {
+  "skuId": "0cd20cac-8439-4476-8aa1-0b14a38390cb",
+  "nombre": "Ferus | Ferus cabernet franc | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "5b228fa0-3e84-4a50-9c90-5d495ae1594c",
+  "nombre": "Tonel 14 | Tonel 14 CABERNET SAUVIGNON | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "6192e725-eb9d-4043-8969-3f0ef2de51e8",
+  "nombre": "Red Bull | Red Bull | 250ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "6a58e8c8-8552-4ec0-a7af-7a3f0ea5bf1c",
+  "nombre": "Dilema | Dilema Blanco Dulce | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "6eaa4eef-4a41-4bc4-b0e7-a434bd7a0a27",
+  "nombre": "Trumpeter | Trumpeter Sauvignon Blanc | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "98616b39-7f6d-4595-bc65-b542c4d975a2",
+  "nombre": "DV Catena | DV Catena Malbec Malbec 2024 | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "a531e8fa-f09e-44c5-ab47-08cdd71738ff",
+  "nombre": "Alamos | Alamos MALBEC | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "b62a9ee6-e770-46c0-90a6-b93e511761fd",
+  "nombre": "Saint Felicien | Sain Felicien MALBEC | 750ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "da58a22d-6bdf-4e5c-98cd-54322edf81ab",
+  "nombre": "Peroni | Peroni Porron | 330ml",
+  "vendidas": 12
+ },
+ {
+  "skuId": "f3aede39-964f-4a1b-9084-29d45f2d50fc",
+  "nombre": "Cepita | Cepita botella | 1.5l",
+  "vendidas": 12
+ },
+ {
+  "skuId": "a33af269-9d29-4bba-9743-dcb37eba201a",
+  "nombre": "fenchel | Fenchel Dorada | 473ml",
+  "vendidas": 11
+ },
+ {
+  "skuId": "cdd8eb43-db1f-43dc-81be-78d6b30b34f6",
+  "nombre": "Lay's | Lays CLASICAS | 1un",
+  "vendidas": 11
+ },
+ {
+  "skuId": "f2be05e6-e29b-4bf6-ba0a-f1a868fe1232",
+  "nombre": "Aquarius | Aquarius POMELO | 1.5l",
+  "vendidas": 11
+ },
+ {
+  "skuId": "1c37095e-f166-46e8-8dbd-964bd78114a5",
+  "nombre": "Salentein | Salentein Reserva Malbec | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "31bde19d-754f-4d59-8f03-065a99998910",
+  "nombre": "Stella Artois | Stella 330ml | 330ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "41049eb7-b02f-4a64-a446-8784fc2a2936",
+  "nombre": "Emilia | Emilia Dulce Natural | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "8976b519-637f-4916-b23b-06dbb04a39b3",
+  "nombre": "Las Perdices | Partridge MALBEC | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "9b3b6d2d-4767-47e3-bb44-b3d7cf930a2d",
+  "nombre": "Santa Julia | Santa Julia TINTO DULCE | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "a5ac9559-8c77-4c08-b8fa-4b101a52d81e",
+  "nombre": "Del Valle | Del Valle Gold | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "afb779ba-cb0b-4500-b8f8-f8d84f06632b",
+  "nombre": "Clos de los siete | Clos de los siete | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "de662aba-fdb3-4a9a-9e4d-4fb859b9f2a8",
+  "nombre": "Emilia | Emilia MALBEC | 750ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "e129f344-4739-45ec-9b65-de4293565569",
+  "nombre": "Carpano | Carpano | 950ml",
+  "vendidas": 10
+ },
+ {
+  "skuId": "038dc584-c64b-436d-a9d6-e740ba706b6b",
+  "nombre": "Cunnington | Cunnington pomelo | 2.25l",
+  "vendidas": 9
+ },
+ {
+  "skuId": "07eb9440-645f-4ce3-9c15-8f8b4a80d92c",
+  "nombre": "Monster | Monster ULTRA | 473ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "1605b91e-a71d-4ed2-ad4e-e65986879100",
+  "nombre": "Smirnoff | Smirnoff RASPBERRY | 700ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "20b6c98f-7ffc-44eb-8c2b-c990829bd84f",
+  "nombre": "Patagonia | Patagonia 24.7 | 473ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "43b00f9e-ece3-4c95-a239-a8d2d0bc7546",
+  "nombre": "Pájaros Argentinos | Pajaros argentinos MALBEC | 750ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "52b88bd9-befa-44a3-b444-8613b07b7adb",
+  "nombre": "Patagonia | Patagonia Vera Ipa 710cc | 710ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "86160899-944b-4456-b40d-943ea4e52d17",
+  "nombre": "Heineken | Heineken Sin Alcohol 473 | 473ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "8660c006-b374-45ea-9811-f4d1565d674a",
+  "nombre": "Budweiser | Budweiser | 1000ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "9476766e-cace-4fd4-88d6-837d7f93ec88",
+  "nombre": "Monster | Monster Ultra Peachy Keen | 473ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "98397bfe-0527-48ea-8262-b16bb3788744",
+  "nombre": "Speed | Speed tropical | 473ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "cc1a2831-2384-40cd-a67c-f4f07943d97c",
+  "nombre": "Jorge Rubio | Privado RESERVA MALBEC | 750ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "f754ff31-5094-430b-ba5e-191a90ef8e0a",
+  "nombre": "Ferus | Ferus malbec | 750ml",
+  "vendidas": 9
+ },
+ {
+  "skuId": "0803b216-8821-4d1d-9b09-732cec657ef9",
+  "nombre": "The Mula | The Mula CITRAMANGO Botellin 500 | 500ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "0d64f086-9de5-4c6c-bbbf-763c85829e34",
+  "nombre": "The Mula | The mula Porter | 1000ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "523f41cb-0e8a-4da2-a450-fab6e0119017",
+  "nombre": "Amargo Obrero | Amargo Obrero | 950ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "7f1c7b8f-69d0-4995-9c8d-814e176d24c7",
+  "nombre": "Doritos | Doritos QUESO | 77g",
+  "vendidas": 8
+ },
+ {
+  "skuId": "8c52c20c-3899-4b85-9a33-11a3d0b75351",
+  "nombre": "Salentein | Salentein Malbec Petit Verdot | 750ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "8cd1f9ad-6137-437d-aaed-6d9f7653f22a",
+  "nombre": "Aceite de Oliva | Aceite de Oliva LAUR | 500ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "b48fb36d-57c8-4341-88e4-91b958a9e942",
+  "nombre": "Sayri | Sayri Claro | 1un",
+  "vendidas": 8
+ },
+ {
+  "skuId": "bae7f872-68d3-473b-accf-dcbfef6a1407",
+  "nombre": "777 | Fernet 777 | 750ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "e0c56c5c-7f8e-4b08-8734-d060bc76dcd6",
+  "nombre": "Los Lube | Queso Saborizado | 100g",
+  "vendidas": 8
+ },
+ {
+  "skuId": "017b0fd6-b28a-4dda-add5-97cfbb8ff7a5",
+  "nombre": "1882 | Fernet 1882 | 750ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "0b94f2e0-4c42-4cee-bd0a-fef2a4facd4e",
+  "nombre": "Tucumán | Tucumen cabernet Sauvignon | 750ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "44b0db9f-a4d5-465c-b354-25fea740df5b",
+  "nombre": "Coca-Cola | Coca Cola vidrio 237 | 237ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "4bedbe11-7e8c-4ea9-a7c1-5c5690093a3e",
+  "nombre": "Aquarius | Aquarius pomelo 2.25 | 2.25l",
+  "vendidas": 7
+ },
+ {
+  "skuId": "764eab8d-e839-46b2-ba08-c72e02e4066e",
+  "nombre": "Bonaqua | Soda BONAQUA | 1.5l",
+  "vendidas": 7
+ },
+ {
+  "skuId": "7e07e64c-6281-4cc3-95df-51b349f45c73",
+  "nombre": "Marlo | Marlo Blanco Dulce | 750ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "8d583218-68a4-411e-b653-d57432d103c0",
+  "nombre": "Cheverry | Cheverry AAA | 473ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "972e888b-2825-478f-bd3a-53a25e8ac21a",
+  "nombre": "Monster | Monster original | 473ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "d400649a-4d6a-444e-b5eb-4449fbfc13ed",
+  "nombre": "bermejo | Mas loco que una cabra frutos rojos | 750ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "e71617e2-661b-43c3-b0db-e38e542133a8",
+  "nombre": "The Mula | The Mula MADAGASCAR BOTELLIN 500 | 500ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "0caaa8f7-ca11-4fa6-a38c-8ce60a161009",
+  "nombre": "Aquarius | Aquarius Manzana | 1500ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "11a93b88-b278-43c8-a5ef-33b6f238fdc4",
+  "nombre": "Gizeh | Gizen Extra Fine | 50un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "2564c423-8d22-4dce-8600-9e961b347f92",
+  "nombre": "Skyy | Skyy COSMIC | 700ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "2eafe828-e26d-4ad6-90bb-33bd0c55688f",
+  "nombre": "Patagonia | Patagonia Vera Ipa | 473ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "31385725-af02-4ad7-8969-13aa773d61c6",
+  "nombre": "Bonaqua | Agua Bonaqua sin gas | 500ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "3da86ca8-353d-4269-99eb-690abd2db8d8",
+  "nombre": "Santa Julia | Santa Julia MALBEC | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "4bbd90c3-bac5-4aea-bc02-f72d187ef41f",
+  "nombre": "Salentein | Salentein Brut Nature | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "577f74f9-7dbd-43cd-9ba2-bd56219bdd51",
+  "nombre": "Coca-Cola | Coca Cola Jack Daniels Lata | 269ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "5d3bcf87-5cd1-4155-9e15-efae98893dce",
+  "nombre": "Johnnie Walker | Johnnie Walker Black Label | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "6636320d-08e4-44aa-82c4-174869071cef",
+  "nombre": "Mac Barren | Mac Barren Aromatic 05 | 1un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "6fda5d04-2beb-483c-acf0-252e7be35452",
+  "nombre": "Mix | Mix Happy | 1un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "71e3da15-950e-400c-86d5-ca311735fda5",
+  "nombre": "Lay's | 3D ORIGINAL | 85g",
+  "vendidas": 6
+ },
+ {
+  "skuId": "7edf761f-0e7f-4b96-83c0-83e352644c03",
+  "nombre": "Corona | Corona 0.0 pack x4 | 330ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "8a9a94df-4a17-4c48-bfc9-b8181cfb35c4",
+  "nombre": "bermejo | Mas loco que una cabra durazno | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "8bd21a72-bcf1-4a19-84f5-13dfe2c49df3",
+  "nombre": "The Mula | The Mula GOLDEN COFEE Botellin 500 | 500ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "b01e1396-7834-4c4c-9b59-58397d524436",
+  "nombre": "Speed | Speed Zero | 473ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "b584c32c-c2b8-434c-8e38-ea0201340b34",
+  "nombre": "Don David | Don David PINOT NOIR | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "bcc18ed4-2233-4507-a427-62e32ba31eb9",
+  "nombre": "Aquarius | Aquarius pera 2.25 | 2.25ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "bf98804d-5bd9-404b-890c-0839eea4e99e",
+  "nombre": "Smirnoff | Smirnoff MANZANA VERDE | 700ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "d9545a74-aa5a-4a67-9fba-8ede465323c6",
+  "nombre": "Dada | Dada art malbec | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "ee33330d-28ed-4338-8cef-514038336566",
+  "nombre": "Hippie | Hippie Love PINOT NOIR | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "f3a73f22-bb0c-453a-aa50-3680d3ee4cf6",
+  "nombre": "El enemigo | El enemigo MALBEC | 750ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "fa27b952-0edd-4791-ad5f-7e518811e7e0",
+  "nombre": "Patagonia | Patagonia 24.7 710cc | 710ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "10dff1a9-61ed-4541-816e-70f7bae8d5a7",
+  "nombre": "Patagonia | Patagonia Lager del Sur 710cc | 710ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "11877d1c-3498-432f-92af-1e20a31a23c8",
+  "nombre": "Aime | Aime MALBEC | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "1325970e-7dfb-4936-910b-e40d0ed5ae5f",
+  "nombre": "Cheverry | Cheverry BLONDE | 473ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "19f55c1d-c242-4bc5-961f-a63fdee8e463",
+  "nombre": "Colón | Colon durazno | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "310d414f-b32c-47e2-bdaa-875792d494dc",
+  "nombre": "Las Perdices | Las Perdices Sweety | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "3d7e81d5-b11e-4d2f-92d7-50d3d6952b34",
+  "nombre": "Angelica zapata | Angelica zapata MALBEC | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "41b407c3-4366-4333-a74b-56dc346238a0",
+  "nombre": "Aquarius | Aquarius Manzana | 2250ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "42de3082-fd0c-4bf1-95d4-87ad33f9e2f6",
+  "nombre": "Skyy | Skyy RASPBERRY | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "4553cba3-66bf-42cc-bf8a-c40d3518b1c4",
+  "nombre": "Lay's | Cheetos ORIGINAL | 85g",
+  "vendidas": 5
+ },
+ {
+  "skuId": "46c2f41e-2c18-4c4a-9514-f76aa24a61c3",
+  "nombre": "Blender's | Blender's | 1000ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "4a03994f-bece-4111-b40c-b60d212f8cd5",
+  "nombre": "Pringles | Pringles CHEDDAR Y BACON | 105g",
+  "vendidas": 5
+ },
+ {
+  "skuId": "4a9d6391-9212-4da3-a800-b6fef5eeb9d4",
+  "nombre": "Estrella Galicia | Estrella Galicia | 473ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "61e989c8-e5b9-42e2-b624-69cabb7a06d2",
+  "nombre": "Aquarius | Aquarius NARANJA | 1.5l",
+  "vendidas": 5
+ }
+]

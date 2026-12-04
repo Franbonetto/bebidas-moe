@@ -46,9 +46,9 @@ async function normalizar(buf, recorte) {
     const m = await sharp(buf).metadata();
     base = base.extract({
       left: Math.round((recorte.izq ?? 0) * m.width),
-      top: 0,
+      top: Math.round((recorte.arriba ?? 0) * m.height),
       width: Math.round(recorte.ancho * m.width),
-      height: m.height,
+      height: Math.round((recorte.alto ?? 1) * m.height),
     });
   }
   const plana = await base.flatten({ background: "#ffffff" }).toBuffer();

@@ -1,0 +1,352 @@
+[
+ {
+  "skuId": "048a080f-a647-4ba9-b2e5-6f4a5e54b2d4",
+  "nombre": "Brahma | Brahma x24",
+  "igualA": "bbe4b7cc-64f4-453d-979d-165f1d5f63a2"
+ },
+ {
+  "skuId": "058bf294-cbaa-4ce7-b9f0-4df2cfd0ab3c",
+  "nombre": "Imperial | Imperial cream stout x6",
+  "igualA": "418c1278-1a3d-4ccd-9579-6489f2220c4c"
+ },
+ {
+  "skuId": "0759e14b-2701-4bd2-abf2-a71d7422bafd",
+  "nombre": "Schneider | Schneider Limón Pack x6 · 473cc",
+  "igualA": "2268f9b6-59ea-42d5-bbc9-a5ed7940c253"
+ },
+ {
+  "skuId": "0cde9ece-81b7-4e10-95fd-8a468b0ac67d",
+  "nombre": "Andes | Andes Negra Pack x24 · 473cc",
+  "igualA": "34207c3b-2665-43fa-b4ac-965267e40a5b"
+ },
+ {
+  "skuId": "0f1060d2-5807-4bf1-ac8a-baaff4c62801",
+  "nombre": "Andes | Andes Roja Pack x6 · 473cc",
+  "igualA": "d52c8b67-620d-44d8-80ab-ae82f0b86b2e"
+ },
+ {
+  "skuId": "0f60ad88-1387-465d-a3d0-150b0d7bb567",
+  "nombre": "Imperial | Imperial Golden pack x24",
+  "igualA": "285e8d58-5a0e-4d95-a3f0-22c39a7eb7f6"
+ },
+ {
+  "skuId": "102f6f8e-dca8-4721-a220-ff7d6276f5c6",
+  "nombre": "Stella Artois | Stella Artois cajon",
+  "igualA": "6e5ad40c-6b0e-48d0-88dd-aa96a79282de"
+ },
+ {
+  "skuId": "116be93f-04c0-4029-98a0-1769f01a3bc3",
+  "nombre": "Dr. Lemon | Dr Lemon con Vodka pack x24",
+  "igualA": "b9aa562d-e9ce-435b-9598-1e2a4e697aaa"
+ },
+ {
+  "skuId": "1780edc3-02f5-4303-89bf-ddcda7247a95",
+  "nombre": "Amstel | Amstel pack x24",
+  "igualA": "bea12cc2-eed9-435a-8c55-f2311137b44d"
+ },
+ {
+  "skuId": "1b205562-ffce-49c9-8a0c-7cbcfa52e7ea",
+  "nombre": "Grolsch | Grolsch pack x24",
+  "igualA": "fb123db9-f9bc-441f-b556-66bdd112a308"
+ },
+ {
+  "skuId": "2d91b1d1-15e9-487a-bf00-44cf69d8377f",
+  "nombre": "Schneider | Schneider Pack 710 x24",
+  "igualA": "29d00a96-11a3-4134-a186-38f005443e17"
+ },
+ {
+  "skuId": "2fbd7ac3-43d0-4f5c-9983-39e5abe99a5c",
+  "nombre": "Imperial | Imperial Golden porrones caja x12",
+  "igualA": "6013fb83-3aa4-4ace-b2e2-6d01385b47b0"
+ },
+ {
+  "skuId": "2fd43db7-f524-401b-8827-36260c92fb1e",
+  "nombre": "Heineken | Heineken Porrones caja x24",
+  "igualA": "aa9cadba-79d3-4ee1-9512-75060784407f"
+ },
+ {
+  "skuId": "3097fac3-268c-44c6-92fc-70f1571d52a4",
+  "nombre": "Miller | Miller Porrones cajax12",
+  "igualA": "50b82be5-210d-4b98-b6cf-83f58d83e405"
+ },
+ {
+  "skuId": "35109937-6ea7-4e5d-8fc1-81dee52e59f9",
+  "nombre": "Andes | Andes IPA x6 473",
+  "igualA": "bb5b562a-669e-4520-93dc-aab64e524562"
+ },
+ {
+  "skuId": "38e6d03e-4d4b-4a09-b02a-59254fb31147",
+  "nombre": "Andes | Andes Roja Pack x24 · 473cc",
+  "igualA": "d52c8b67-620d-44d8-80ab-ae82f0b86b2e"
+ },
+ {
+  "skuId": "4079554d-9707-46c9-b86b-357b326a33f4",
+  "nombre": "Sprite | Sprite 3L Pack x6",
+  "igualA": "cafd138a-b8ec-4c56-9e90-6e79690389b7"
+ },
+ {
+  "skuId": "473b026e-93a8-450a-af78-05d17d3ab548",
+  "nombre": "Patagonia | Patagonia AMBER LAGER x6",
+  "igualA": "21401eca-2a15-496c-b4bb-4e7bf5c4017f"
+ },
+ {
+  "skuId": "4a35333a-ffea-4d80-aa4f-ef1d1b12fc7e",
+  "nombre": "Imperial | Imperial Lager pack x24",
+  "igualA": "31e106f5-be28-4a14-adc0-962637e650d7"
+ },
+ {
+  "skuId": "51f355de-bbd9-434c-886c-2ed54cbeae3b",
+  "nombre": "Andes | Andes Rubia Cajon",
+  "igualA": "c2514057-62ea-46f8-a001-3fb1e81e64ff"
+ },
+ {
+  "skuId": "5238f044-2e4b-4c30-8022-a1eb35a300d1",
+  "nombre": "Grolsch | Grolsch Cajon",
+  "igualA": "1f304131-64c2-4ff1-b5cd-f74bf3d99bce"
+ },
+ {
+  "skuId": "54d78b61-7cb5-4d6b-96f2-4ff99c6c1256",
+  "nombre": "Patagonia | Patagonia Vera Ipa Pack x6",
+  "igualA": "2eafe828-e26d-4ad6-90bb-33bd0c55688f"
+ },
+ {
+  "skuId": "57d9d602-7785-4241-8447-00bcb58fd9a3",
+  "nombre": "Coca-Cola | Coca Cola 2.25L Pack x6",
+  "igualA": "058594ea-3112-4ee0-bdfa-422c045b70af"
+ },
+ {
+  "skuId": "60cf3fba-9ed7-4e25-b2d4-6629b787ce0a",
+  "nombre": "Stella Artois | Stella x6",
+  "igualA": "5f44daa5-b69e-460c-ac3a-7a3d2b00abb6"
+ },
+ {
+  "skuId": "6133a168-6fd7-4eb3-9b72-571bf5e93d90",
+  "nombre": "Andes | Andes Negra Pack x6 · 473cc",
+  "igualA": "34207c3b-2665-43fa-b4ac-965267e40a5b"
+ },
+ {
+  "skuId": "63d4c768-45c9-4a61-aee7-7785f8956e97",
+  "nombre": "Heineken | Heineken Porrones Sin Alcohol caja x24",
+  "igualA": "e0fc046e-2efc-412e-94e2-1f8d17e0c2f8"
+ },
+ {
+  "skuId": "65d980c7-0b7a-45b1-b78a-34409d6572b2",
+  "nombre": "Sprite | Sprite Retornable 2lts Cajon",
+  "igualA": "3fd1f642-683b-4966-8ae5-81e1d99bfe65"
+ },
+ {
+  "skuId": "6c06daa1-7586-44e6-96f0-ffc015808d7c",
+  "nombre": "Imperial | Imperial Golden cajon",
+  "igualA": "8adcff24-95b3-4e85-bd11-ca8fbbff2d8a"
+ },
+ {
+  "skuId": "7449fb27-e134-42df-8e16-8f47199c78da",
+  "nombre": "Schweppes | Schweppes Pomelo 2.25L Pack x6",
+  "igualA": "bc9e5aef-3f8f-4a1b-9262-292e9f7dbfbe"
+ },
+ {
+  "skuId": "747354bb-fdc3-464d-8c7b-35151eb226a6",
+  "nombre": "Imperial | Imperial Ipa Cajon",
+  "igualA": "38d021b2-1185-475f-a502-4bfe32ec3019"
+ },
+ {
+  "skuId": "781a43bf-9843-4ea0-b98b-800781ce7266",
+  "nombre": "Budweiser | Budweiser Cajón",
+  "igualA": "8660c006-b374-45ea-9811-f4d1565d674a"
+ },
+ {
+  "skuId": "7a8474de-97fb-4a73-8aea-8dc6da096a1d",
+  "nombre": "Imperial | Imperial Golden Pack x6 · 330 ml Porrón",
+  "igualA": "6013fb83-3aa4-4ace-b2e2-6d01385b47b0"
+ },
+ {
+  "skuId": "7e5ee2b8-68d8-4cfe-b810-6c768808d311",
+  "nombre": "Coca-Cola | Coca Cola Retornable 2lts Cajon",
+  "igualA": "24c68bdc-9b47-4721-8b74-550bc49e2a95"
+ },
+ {
+  "skuId": "7f485124-22a0-4792-b86c-85c34ec4cef5",
+  "nombre": "Schneider | Schneider pomelo pack x24",
+  "igualA": "9fdd80db-c5db-4e87-ad0b-58162ad8490c"
+ },
+ {
+  "skuId": "823fe3e1-4e73-4e45-ac80-be7b41d2dfa9",
+  "nombre": "Quilmes | Quilmes 1890 x4 710",
+  "igualA": "1f9489dd-5999-4925-87d3-7926e2402323"
+ },
+ {
+  "skuId": "86af6262-741f-44f7-9ef7-f73b7d17f077",
+  "nombre": "Imperial | Imperial APA x6",
+  "igualA": "6ac03988-8e41-428a-ae7f-5b962f822d3b"
+ },
+ {
+  "skuId": "8aab25c9-6ef6-4147-8d8a-181bc9c73451",
+  "nombre": "Quilmes | Quilmes 1890 710 x16",
+  "igualA": "1f9489dd-5999-4925-87d3-7926e2402323"
+ },
+ {
+  "skuId": "955044df-5d99-49d7-8857-aa321136315f",
+  "nombre": "Andes | Andes Ipa cajon",
+  "igualA": "8415a798-9bb8-4cf0-9343-638407605685"
+ },
+ {
+  "skuId": "96221131-b9cc-4b74-9137-72128a8486a2",
+  "nombre": "Imperial | Imperial Roja Pack x6 · 473cc",
+  "igualA": "6d46e372-0152-4e08-af02-1b17c899bce3"
+ },
+ {
+  "skuId": "9dfd93b5-ec2e-443e-a5fd-b51439bf87ea",
+  "nombre": "Imperial | Imperial Roja Pack x24 · 473cc",
+  "igualA": "6d46e372-0152-4e08-af02-1b17c899bce3"
+ },
+ {
+  "skuId": "a3fbeaaa-61bb-4502-b9b6-d5fa232cb6e3",
+  "nombre": "Coca-Cola | Coca Cola 3L Pack x6",
+  "igualA": "17a675f6-7c0e-4323-8d29-ab89a1d2c690"
+ },
+ {
+  "skuId": "ada4032a-9892-4643-827e-6e50a04a8b72",
+  "nombre": "Cepita | Cepita Pack x6 · 1L",
+  "igualA": "827d24cc-9a80-49b9-9ba4-115d836cdffb"
+ },
+ {
+  "skuId": "ada56f48-4dac-4850-99c7-eb365681f5d9",
+  "nombre": "Patagonia | Patagonia 24.7 pack x6",
+  "igualA": "20b6c98f-7ffc-44eb-8c2b-c990829bd84f"
+ },
+ {
+  "skuId": "b4dcf5d4-1a7d-4cd2-9ca8-f7bca9968a53",
+  "nombre": "Imperial | Imperial Ipa pack x24",
+  "igualA": "e1b29d5c-81d5-46c0-819c-587f2713ceff"
+ },
+ {
+  "skuId": "bb705888-08c9-48f3-9c06-465fa8527620",
+  "nombre": "Coca-Cola | Coca Cola 1.5L Pack x6",
+  "igualA": "82ce9cb3-742d-49d2-961d-c9e43f7937b4"
+ },
+ {
+  "skuId": "bbd96cd7-890a-4f8a-a711-e8d6165edadd",
+  "nombre": "Quilmes | Quilmes 1890 pack x24",
+  "igualA": "7a01ae04-3356-46e2-9ca6-ab876471fae4"
+ },
+ {
+  "skuId": "bd374ccb-0729-42e6-8b10-f0458f6de7e7",
+  "nombre": "Stella Artois | Stella 330ml x6",
+  "igualA": "31bde19d-754f-4d59-8f03-065a99998910"
+ },
+ {
+  "skuId": "c1ed70e4-82f5-4d5b-ae54-f60a3aeff63e",
+  "nombre": "Imperial | Imperial cream stout x24",
+  "igualA": "418c1278-1a3d-4ccd-9579-6489f2220c4c"
+ },
+ {
+  "skuId": "c5ef0e60-503e-4101-8ed3-d6592e233a9e",
+  "nombre": "Sprite | Sprite 2.25L Pack x6",
+  "igualA": "1093ef7b-97ef-4b93-a813-ac896802e0d1"
+ },
+ {
+  "skuId": "c99fe768-5069-4cf1-8165-68150967bc9d",
+  "nombre": "Imperial | Imperial Lager cajón",
+  "igualA": "7e39f373-3b49-49e4-8b58-88959819703e"
+ },
+ {
+  "skuId": "ca314164-011f-4870-a746-592180828c82",
+  "nombre": "Heineken | Heineken pack x24",
+  "igualA": "ba23d0c1-f36c-471c-abfa-a74fe7e63b52"
+ },
+ {
+  "skuId": "cac03944-00eb-46c6-84b7-c0d33b7c9670",
+  "nombre": "Heineken | Heineken Sin Alcohol Pack x6 · 330 ml Porrón",
+  "igualA": "e0fc046e-2efc-412e-94e2-1f8d17e0c2f8"
+ },
+ {
+  "skuId": "cc62da1e-af7f-4ade-96c5-5b2b08cf9fb9",
+  "nombre": "Stella Artois | Stella x24",
+  "igualA": "5f44daa5-b69e-460c-ac3a-7a3d2b00abb6"
+ },
+ {
+  "skuId": "d6b01009-c0cb-4b99-b33e-8b6096ca0a7f",
+  "nombre": "Andes | Andes Ipa Pack x24",
+  "igualA": "bb5b562a-669e-4520-93dc-aab64e524562"
+ },
+ {
+  "skuId": "d7980975-aee9-46f7-9711-baed24fad3c5",
+  "nombre": "Brahma | Brahma Cajon",
+  "igualA": "19e6bbe7-cd98-4078-b836-f4df3863248f"
+ },
+ {
+  "skuId": "d7e4c9c6-3487-439c-aca4-e7b867fe0a96",
+  "nombre": "Andes | Andes Rubia x6 473",
+  "igualA": "c2514057-62ea-46f8-a001-3fb1e81e64ff"
+ },
+ {
+  "skuId": "d8ab03f0-48ff-473c-955f-58bce20da97f",
+  "nombre": "Sprite | Sprite 1.5L Pack x6",
+  "igualA": "6ed0aaad-591f-462f-a3e6-ef0b928322c8"
+ },
+ {
+  "skuId": "dd06dc25-7e50-4ce4-8c29-2a3fa0d8fb2b",
+  "nombre": "Schneider | Schneider pack x24",
+  "igualA": "cce66e5b-2989-4264-bd30-d62479b66858"
+ },
+ {
+  "skuId": "ddb8f774-26a9-4e4e-8d7f-6879c0056b69",
+  "nombre": "Heineken | Heineken Cajon",
+  "igualA": "626f5d52-ea2b-4333-8938-27208abd44c4"
+ },
+ {
+  "skuId": "e19852d6-1b39-43b0-bb0d-cb3d1df3f5b2",
+  "nombre": "Schneider | Schneider Limón pack x24",
+  "igualA": "2268f9b6-59ea-42d5-bbc9-a5ed7940c253"
+ },
+ {
+  "skuId": "eb399df8-87fa-47d1-999a-adbf5abbbdff",
+  "nombre": "Schneider | Schneider pomelo pack x6",
+  "igualA": "9fdd80db-c5db-4e87-ad0b-58162ad8490c"
+ },
+ {
+  "skuId": "f018fc6e-2dfb-454d-8ffd-4fb54a63a328",
+  "nombre": "Estrella Galicia | Estrella Galicia Pack x6 · 473cc",
+  "igualA": "4a9d6391-9212-4da3-a800-b6fef5eeb9d4"
+ },
+ {
+  "skuId": "f0d0cb34-7b8b-4c50-8b11-7598feb1d0c6",
+  "nombre": "Miller | Miller Pack x6 330cc",
+  "igualA": "50b82be5-210d-4b98-b6cf-83f58d83e405"
+ },
+ {
+  "skuId": "f84a3821-36fb-4316-b908-9c2d9f801844",
+  "nombre": "Corona | Corona 710cc caja x12",
+  "igualA": "c0298c1a-a4de-449e-9319-c0f76dff764b"
+ },
+ {
+  "skuId": "fa62b4fa-e6cf-4d30-ac0e-3c8af4db1c94",
+  "nombre": "Grolsch | Grolsch pack x6",
+  "igualA": "fb123db9-f9bc-441f-b556-66bdd112a308"
+ },
+ {
+  "skuId": "fb9d9399-bec3-4455-94d8-2b0e09cb5a5a",
+  "nombre": "Corona | Corona porrones caja x24",
+  "igualA": "8af87439-b216-4b40-a0ea-5d6316573f77"
+ },
+ {
+  "skuId": "fcbb0a94-6a48-4b75-8342-48cfcc739ecb",
+  "nombre": "Imperial | Imperial APA x24",
+  "igualA": "6ac03988-8e41-428a-ae7f-5b962f822d3b"
+ },
+ {
+  "skuId": "fd6f97fe-3273-489e-803c-a2e2d1be07f2",
+  "nombre": "Schweppes | Schweppes Tonica 1.5L Pack x6",
+  "igualA": "6a9e5a92-ba26-4c5f-a213-13678caa446f"
+ },
+ {
+  "skuId": "ff009bd8-aeed-4801-8479-12057322ad91",
+  "nombre": "Heineken | Heineken 710 pack x6",
+  "igualA": "cba8aaf7-e03c-412e-a37f-894c75d338f3"
+ },
+ {
+  "skuId": "ff1457ab-17f9-44f1-bb3a-ba29b7bc90fd",
+  "nombre": "Heineken | Heineken 710 pack x24",
+  "igualA": "cba8aaf7-e03c-412e-a37f-894c75d338f3"
+ }
+]

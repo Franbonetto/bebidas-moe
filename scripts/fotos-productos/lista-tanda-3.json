@@ -1,0 +1,4567 @@
+[
+ {
+  "skuId": "11bfe996-881c-4e72-ac37-002ad5f67618",
+  "nombre": "Maní | Maní Mix Cervecero | 1un",
+  "vendidas": 62
+ },
+ {
+  "skuId": "80344187-eaf2-4c33-bdd3-58ca09ac81f6",
+  "nombre": "Moe | Mani Saborizado | 1un",
+  "vendidas": 33
+ },
+ {
+  "skuId": "582cf40a-6fb0-4b65-a767-23f91493214a",
+  "nombre": "The Mula | The Mula Apa 1L | 1000ml",
+  "vendidas": 30
+ },
+ {
+  "skuId": "7f50be0e-103f-425a-8a93-20b8384085b6",
+  "nombre": "Moe | Maní Pelado con Sal | 100g",
+  "vendidas": 24
+ },
+ {
+  "skuId": "9c2e5c3f-caa6-4f43-8cf9-a93d8c322c0c",
+  "nombre": "Maní | Mani Cáscara | 1un",
+  "vendidas": 23
+ },
+ {
+  "skuId": "618fe51c-99b8-48b6-bf69-93d3970b274d",
+  "nombre": "Speed | Speed 250cc | 250ml",
+  "vendidas": 22
+ },
+ {
+  "skuId": "a11d5ee0-4963-4c1c-af89-8ee31533209d",
+  "nombre": "fenchel | Fenchel Ipa Arg | 473ml",
+  "vendidas": 18
+ },
+ {
+  "skuId": "778f2624-729d-4ef6-a998-f6177d9a1afe",
+  "nombre": "Schweppes | Schweppes Pomelo 1.5L | 1500ml",
+  "vendidas": 15
+ },
+ {
+  "skuId": "706be8bd-90ae-4469-8641-741d3c99280e",
+  "nombre": "Moe | envase retornable cerveza | 990ml",
+  "vendidas": 14
+ },
+ {
+  "skuId": "a33af269-9d29-4bba-9743-dcb37eba201a",
+  "nombre": "fenchel | Fenchel Dorada | 473ml",
+  "vendidas": 11
+ },
+ {
+  "skuId": "95597880-4e3c-4add-8bf3-22d62530954d",
+  "nombre": "Moe | Dátiles | 150g",
+  "vendidas": 10
+ },
+ {
+  "skuId": "a246eca4-8f4d-4562-9074-cf690e42b5d8",
+  "nombre": "Moe | Mani Pelado sin Sal | 1un",
+  "vendidas": 10
+ },
+ {
+  "skuId": "4ef33989-f917-462a-9691-c8878e485f2e",
+  "nombre": "Chacra | Salamin Picado Grueso CHACRA | 40g",
+  "vendidas": 9
+ },
+ {
+  "skuId": "8cd1f9ad-6137-437d-aaed-6d9f7653f22a",
+  "nombre": "Aceite de Oliva | Aceite de Oliva 1/2L | 500ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "b48fb36d-57c8-4341-88e4-91b958a9e942",
+  "nombre": "Sayri | Tabaco Sayri Claro | 1un",
+  "vendidas": 8
+ },
+ {
+  "skuId": "e0c56c5c-7f8e-4b08-8734-d060bc76dcd6",
+  "nombre": "Los Lube | Queso Saborizado | 100g",
+  "vendidas": 8
+ },
+ {
+  "skuId": "fd33e972-6088-4e4a-a59d-de9a480b9a7f",
+  "nombre": "Chacra | Chorizo Tipo Español CHACRA | 100ml",
+  "vendidas": 8
+ },
+ {
+  "skuId": "28a4fb6e-b646-4f86-bdcd-2a02711cb45d",
+  "nombre": "Moe | Pistachos Salados CHICOS | 1un",
+  "vendidas": 7
+ },
+ {
+  "skuId": "8d583218-68a4-411e-b653-d57432d103c0",
+  "nombre": "Cheverry | Cheverry AAA | 473ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "972e888b-2825-478f-bd3a-53a25e8ac21a",
+  "nombre": "Monster | Monster original | 473ml",
+  "vendidas": 7
+ },
+ {
+  "skuId": "11a93b88-b278-43c8-a5ef-33b6f238fdc4",
+  "nombre": "Gizeh | Gizen Extra Fine | 50un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "6636320d-08e4-44aa-82c4-174869071cef",
+  "nombre": "Mac Barren | Tabaco Mac Barren #05 Aromatic | 1un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "6fda5d04-2beb-483c-acf0-252e7be35452",
+  "nombre": "Mix | Mix Happy | 1un",
+  "vendidas": 6
+ },
+ {
+  "skuId": "71e3da15-950e-400c-86d5-ca311735fda5",
+  "nombre": "Lay's | 3D ORIGINAL | 85g",
+  "vendidas": 6
+ },
+ {
+  "skuId": "7a517ce9-9944-44a1-a44f-0fc4846a8a59",
+  "nombre": "Moe | kiwi | 200g",
+  "vendidas": 6
+ },
+ {
+  "skuId": "7edf761f-0e7f-4b96-83c0-83e352644c03",
+  "nombre": "Corona | Corona 0.0 pack x4 | 330ml",
+  "vendidas": 6
+ },
+ {
+  "skuId": "04dbb581-cc05-4ae1-9d80-3c10b2939154",
+  "nombre": "Moe | Nueces | 1un",
+  "vendidas": 5
+ },
+ {
+  "skuId": "662303fa-7295-41be-a0a1-9eba61c2f4a4",
+  "nombre": "The Mula | The Mula BLUEBERRY Botellin 500 | 500ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "7840bc9a-fd10-44c0-8462-0043a9f9f435",
+  "nombre": "Las Perdices | Partridge CHARDONNAY DULCE N | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "7f5e2e61-78cc-4ab4-98d4-fca356a52e3c",
+  "nombre": "Aperol | Aperol 750cc | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "8f63d792-5c74-40f2-bb87-2d30f59b3ea5",
+  "nombre": "The Mula | The Mula Clásica Stout 1L | 1000ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "9d41c4fa-2cd2-4c67-9841-fe7d669f7566",
+  "nombre": "Salentein | Salentein  Blanc de Noirs | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "ab18f8a5-5366-46ed-9395-22ef7e87c528",
+  "nombre": "Lay's | Lays queso crema y cebolla | 77g",
+  "vendidas": 5
+ },
+ {
+  "skuId": "bc896c9b-2856-4d67-ba5d-e54a80066329",
+  "nombre": "Moe | Pistachos Salados GRANDES | 1un",
+  "vendidas": 5
+ },
+ {
+  "skuId": "d6e921a4-3b7d-4a7a-976e-e946b9a5e0c5",
+  "nombre": "Merle | Merle Pink 750cc | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "e054b502-eadc-4979-a5fa-97e3aa26fbdb",
+  "nombre": "Portillo | Portillo Naranjo Dulce 750cc | 750ml",
+  "vendidas": 5
+ },
+ {
+  "skuId": "07a021f1-9596-406f-b537-ec4b7727bc8f",
+  "nombre": "Estrella Galicia | Estrella Galicia Porron | 355ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "0fa46f1e-b1a7-458b-9c6e-3f3912e47729",
+  "nombre": "Aquarius | Aquarius Limonada | 1.5l",
+  "vendidas": 4
+ },
+ {
+  "skuId": "14a86b1b-6bfc-419f-a265-92daf05b05dd",
+  "nombre": "Killka | Killka Chardonnay 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "1582f7e1-b52b-43f2-b9af-0a1ee8eaf048",
+  "nombre": "Monster | Monster Ultra Sunrise | 473ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "2109b320-4f3e-4a8a-8fa5-d6e68475028a",
+  "nombre": "Aristides | Aristides CABERNET SAUVIGNON | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "21b7fc8a-3577-4cc9-acce-9839b6c713cc",
+  "nombre": "Cordillera | Cordillera Pink 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "2c5d4c73-0a64-48c2-a80c-606eb6870ffa",
+  "nombre": "Kamikaze | Kamikaze AMBER LAGER | 473ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "380a88d8-8d9b-42fe-8f62-f2e3fe3c812b",
+  "nombre": "Faxe | Faxe 10% Lata 1L | 1000ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "5644fa8a-8321-4321-bbda-6b02dbe0d670",
+  "nombre": "Frutos Secos | Almendras | 1un",
+  "vendidas": 4
+ },
+ {
+  "skuId": "5766e3dd-172b-444f-98c3-1d1d4624ba68",
+  "nombre": "Corona | Corona 0.0 330cc | 330ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "5aebb3a8-797d-4c3f-85d7-9e77642116f5",
+  "nombre": "Angelica zapata | Angelica zapata CABERNET FRANC | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "6b7fff03-65fc-45cf-8679-9ad132b77be7",
+  "nombre": "1888 | Sidra 1888 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "79a36794-d67f-4490-a92f-ea5d1e691de5",
+  "nombre": "Santa Julia | Santa Julia PINOT NOIR | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "7d45c824-6b32-4dcc-84f4-f6aa15c0dcb6",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC ANCELOTTA | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "7ea595ef-2a4b-4d23-ba7d-424dc655252d",
+  "nombre": "Las Perdices | Las Perdices Sauvignon Blanc 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "80989066-dae0-40a2-b0b4-3079d62d0716",
+  "nombre": "Mosquita Muerta | Pispi BLEND DE TINTAS | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "809cfea4-9eb9-4171-894f-5aafa3348055",
+  "nombre": "Argento | Tabaco Argento Natural #51 | 1un",
+  "vendidas": 4
+ },
+ {
+  "skuId": "8b3edfb4-a763-407c-806d-c9cc4d1d9c47",
+  "nombre": "Callia | Callia TINTO DULCE | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "8ba1987e-faae-4a7f-9ab5-c23b564d850d",
+  "nombre": "Skyy | Skyy Clásico 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "93ac722f-c4c7-4688-9e2c-1481d38fbb2d",
+  "nombre": "Moe | Vaso Fernet Moe | 1un",
+  "vendidas": 4
+ },
+ {
+  "skuId": "a118aaab-53f6-44af-b5ed-3b98e6fd8edc",
+  "nombre": "Antares | Antares LAGER | 473ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "b81d4665-0233-48e2-8ef3-1bb34d0e9eda",
+  "nombre": "Gizeh | Filtros 5mm 150u | 150un",
+  "vendidas": 4
+ },
+ {
+  "skuId": "d1a19b9e-f048-4e23-a0ba-8073f1d2dbe7",
+  "nombre": "bermejo | Mas loco que una cabra naranja | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "d6ebdbeb-4df6-4748-9519-02b77423dab9",
+  "nombre": "Abrasado | Abrasado MALBEC TERROIR S | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "dc906b3b-ec33-40b0-8dba-c81d6244370d",
+  "nombre": "Acetaia milan | Aceto Milan Espeso Cremoso | 250ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "e4228fb1-4369-457f-8f9c-8e4d2ad418c5",
+  "nombre": "Las Perdices | Partridge CABERNET SAUVIGNON | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "ea83e0fd-8c82-42e0-9150-104dcbb37444",
+  "nombre": "Las Perdices | Las perdices RESERVA MALBEC | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "ece9de91-ad06-4828-81bb-cd1b5c7d21e3",
+  "nombre": "Benjamín | Benjamín Dulce 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "ff00c2d8-77fa-4915-86a6-995af4b9bd0d",
+  "nombre": "Rutini | Rutini Malbec 750cc | 750ml",
+  "vendidas": 4
+ },
+ {
+  "skuId": "04188e3a-54e6-4469-9f95-a9143537b574",
+  "nombre": "Colomé | Colomé Malbec 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "061121ba-0119-4831-a05c-88e009cc2109",
+  "nombre": "Aconcagua | Aconcagua Rosa (Frutos Rojos) 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "083e5294-6041-4d5e-84bf-18ff120608a2",
+  "nombre": "Emilia | Emilia DULCE Senetiner | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "1153a833-0213-413e-9be9-29eff1fd8c1e",
+  "nombre": "Finca Gabriel | Finca gabriel malbec edicion especial | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "16bb2405-2e22-418d-94d3-6d80b0a66159",
+  "nombre": "Coca-Cola | Coca Cola 500cc | 500ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "261f75a4-c44b-438c-a87b-cc545791764a",
+  "nombre": "Callia | Esperado MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "2926a912-1f60-4339-966a-ecd532ec24dd",
+  "nombre": "Alambrado | Alambrado Cabernet Franc 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "35e1b402-2ddb-4a4f-b1b6-1a41eb678006",
+  "nombre": "Falasco | Hermandad MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "39c61a3d-ebf1-4184-a5db-5af00ea2d655",
+  "nombre": "Gancia | Gancia lata sin alcohol | 473ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "3e0d8a22-360d-4eba-9c28-009808ab3054",
+  "nombre": "Monster | Monster White Pineaple | 473ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "41881085-f3b2-43d9-b4e7-a3f64e1ecdea",
+  "nombre": "Merle | Merle Contemporary clasico | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "4232d1c6-3ccc-4598-92e7-22bf6b0911e8",
+  "nombre": "Lay's | Pep | 120g",
+  "vendidas": 3
+ },
+ {
+  "skuId": "4a7538d1-7ab4-4587-836b-63b8adf05d21",
+  "nombre": "Chacra | Jamón Cocido CHACRA | 100ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "4c43f5f4-669d-4821-86d0-c8c71bcb1d13",
+  "nombre": "Jorge Rubio | Privado RESERVA CABERNET SAUVIGNON | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "522bc2e1-3e53-4c94-ad9d-95639962e45e",
+  "nombre": "Jorge Rubio | Privado RESERVA CABERNET FRANC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "5625efac-3876-46df-99d3-c19d96fb0d2a",
+  "nombre": "Aquarius | Aquarius PERA | 1.5l",
+  "vendidas": 3
+ },
+ {
+  "skuId": "56fac9ab-5de7-48b8-951f-cc939da20949",
+  "nombre": "Sernova | Sernova SWEET APPLE PEAR | 700ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "5a908307-3e89-4d3c-80d7-26273e6b3fcc",
+  "nombre": "Cynar | Cynar ORIGINAL | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "5c3b7b0e-2049-42d6-b06b-5cb91c30238b",
+  "nombre": "Stones | Stones Maracuyá Lata 473cc | 473ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "5d79bf99-116a-4a4d-aee0-1cdd750288cb",
+  "nombre": "Emilia | Emilia Extra Brut 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "62445a5f-def7-43b1-b779-5830d1d8dba6",
+  "nombre": "Padrillo | Padrillos PINOT NOIRE | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "635d792f-20c5-4343-9904-3e206db9b370",
+  "nombre": "Salentein | Portillo SAUVIGNON BLANC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "7aa76ab8-92ff-4d8b-9c65-202023e544a3",
+  "nombre": "Patagonia | Patagonia Amber Lager 710cc | 710ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "8497d515-dccc-4b1f-8797-141ded06aae8",
+  "nombre": "Aristides | Aristides BLEND ROSE | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "92a7a381-27b0-4a33-be18-e5ed3eea309b",
+  "nombre": "Smirnoff | Smirnoff TROPICAL FRUITS | 700ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "9653ce86-8a9e-4389-b871-cae27883783b",
+  "nombre": "viñas de balbo | Viñas de balbo | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "9738a652-976d-4a8d-ae01-c6950c0ed7ed",
+  "nombre": "Red Field | Tabaco Red Field 2 Vainilla | 1un",
+  "vendidas": 3
+ },
+ {
+  "skuId": "983f8800-55d2-467b-9d24-c1e6a74016c1",
+  "nombre": "Buhero Negro | Fernet Buhero Negro 450cc | 450ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "9b0ec9d3-1573-4121-a9ec-120213a07ac6",
+  "nombre": "Lay's | Lays Jamon Serrano | 77g",
+  "vendidas": 3
+ },
+ {
+  "skuId": "9d9da25d-e24a-4176-a729-3911c2db7c7e",
+  "nombre": "Abside | Abside MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "9f8cca51-73d2-4f9e-9f19-e49e32b03e1b",
+  "nombre": "Jägermeister | Jäger Clásico 700cc | 700ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "a13e1771-9340-4a96-b4df-e08b7afbb5a3",
+  "nombre": "Gran Tonel 137 | Gran Tonel 137 MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "b270d609-094b-43ad-8da9-a24fab9e7b16",
+  "nombre": "Salentein | Salentein Malbec Cabernet | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "c494c0ea-a6f2-445d-9839-e039a726796c",
+  "nombre": "Schweppes | Scheweppes POMELO LATA 310 | 310ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "c614a81d-5b1a-4b17-89d9-578d12f4999b",
+  "nombre": "Branca | ESTUCHE Branca 750 2 vasos 1 mazo | 1un",
+  "vendidas": 3
+ },
+ {
+  "skuId": "cc1f9516-26d0-4e89-994b-bc6c0b356af3",
+  "nombre": "Aquarius | Aquarius Naranja 2.25 | 2.25ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "cdda0a53-c7ea-4cca-8046-5893e581b357",
+  "nombre": "Esmeralda | Esmeralda MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "d27b465a-fd98-4fc6-b5d4-f88d2dae375f",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC MERLOT | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "d82e457f-464f-4307-8dd1-17289cef9512",
+  "nombre": "Uma | Uma MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "d8efc185-ddf6-4a2c-8e27-270c94a71871",
+  "nombre": "auge | Auge MALBEC ROSE DULCE NATURAL | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "daa7372a-1c7e-445f-a98b-55a7748de3c9",
+  "nombre": "Skyy | Skyy JUNGLE | 700ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "df21c630-f44c-4dd0-81c1-40239a771c40",
+  "nombre": "Argento | Tabaco Argento Menta #58 | 1un",
+  "vendidas": 3
+ },
+ {
+  "skuId": "ebaa96ba-a6a8-4480-b292-e5e30a4e322e",
+  "nombre": "Powerade | Powerade AZUL | 500ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "ef4fa1af-979e-4c28-896e-444675ad6a57",
+  "nombre": "Monster | Monster Strawberry | 473ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "ef67a85a-63ad-4bfd-8ffe-eb385fe1d63a",
+  "nombre": "Sinergia | Sinergia MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "f1450a3d-9e34-4b81-a39c-56b817e6b193",
+  "nombre": "Johnnie Walker | Johnnie Walker Blonde 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "f18ef9c4-e925-4ce9-9e37-9a5c550e0f22",
+  "nombre": "Falasco | Hermandad BLEND | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "f8347c65-9311-4006-afb6-cea7af474d6e",
+  "nombre": "Sernova | Sernova CLASICO | 700ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "fa284b89-e3d4-4e9d-a095-a89ebdcfc653",
+  "nombre": "Sur de los Andes | Sur de los Andes MALBEC | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "fbff48c5-ba97-4ddb-9ffe-0d9a04c5eaf9",
+  "nombre": "La Máquina | La Maquina Malbec 750cc | 750ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "fde87286-b47c-4bba-a6b0-044860cd74c9",
+  "nombre": "Playita | Playita LAGER | 473ml",
+  "vendidas": 3
+ },
+ {
+  "skuId": "027ef387-cae2-4244-b35b-779014cb1212",
+  "nombre": "Bacardí | Bacardi carta blanca | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "0599c9d2-cc28-4c1e-b0c1-103a43813d7b",
+  "nombre": "Amstel | Amstel Retornable 1L | 1000ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "0e2e3ccd-86d3-4acf-b9a2-dfd6176f0ab2",
+  "nombre": "Portillo | Portillo TEMPRANILLO | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "0eb41768-5eac-4c1f-b94f-c083f351e178",
+  "nombre": "Benjamín | Benjamin MALBEC | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "103adaed-d0ed-490b-acc5-c681b0348f32",
+  "nombre": "Mac Barren | Tabaco Mac Barren #225 Doble Vainilla | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "1f29dc88-c3cc-4bfd-9ca1-893d5a847388",
+  "nombre": "Cagnoli | Cagnoli Picado Fino | 200g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "1fe388b0-eac8-4750-982d-41ad6a24af30",
+  "nombre": "Andes | Andes ROJA RETORNABLE | 1l",
+  "vendidas": 2
+ },
+ {
+  "skuId": "21509a5e-661b-4507-828e-5ea2d0494716",
+  "nombre": "Restinga | Restinga Cerámica 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "247ad682-f780-4281-9353-0d03ce496714",
+  "nombre": "Chacabuco | Chacabuco MALBEC | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "264915f1-b7e3-4cbd-af5c-cd6953fcad39",
+  "nombre": "Argento | Tabaco Argento Vainilla #54 | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "266c58c8-bf7a-4dbe-88b7-d9dd0839af22",
+  "nombre": "Animal | Animal Malbec 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "29a78124-6b5c-423c-ae94-73c132c5fb67",
+  "nombre": "Las Perdices | Las Perdices RED BLEND | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "2a77a468-08b1-4b0a-b7de-424f1c87fb7b",
+  "nombre": "Aristides | Aristides MALBEC | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "2f3e18b0-a47b-4dda-9571-70714aac0957",
+  "nombre": "Bulldog | Bulldog LONDON DRY | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "345d07ae-dba3-4718-b472-7deea221d4ec",
+  "nombre": "Jack Daniel's | Miniatura Jack Daniels | 50ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "369a6313-15db-40b3-b3f3-41cdf6a1fef4",
+  "nombre": "Cuatro mil | 4000 PINOT NOIR | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "3b154c05-e435-4245-a41e-9e99b357be47",
+  "nombre": "Ivess | ivess 1.5 pack x6 | 1500ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "3cc64075-c3f0-4960-ac56-7d57c723db21",
+  "nombre": "Antonia Ginard | Antonia Girard NARANJO | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "3d0d6c91-3148-4ed1-a0b8-f3e17df6bfca",
+  "nombre": "Jack Daniel's | Jack Daniel´s BlackBerry | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "4840a1fa-82bb-495f-b809-03735d09eb7f",
+  "nombre": "Ades | Ades Soja Naranja | 200ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "4c3e14a4-07ee-4e9d-9c1a-b7eadb19e314",
+  "nombre": "Sernova | Sernova ICE POP | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "55638ee6-9de4-4138-8469-24fff22de417",
+  "nombre": "Red Field | Tabaco Red Field 3 Chocolate | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "575bee09-e26a-4e35-b7e2-97011bbf3c4c",
+  "nombre": "Lay's | Lays LIMON Y HIERBAS | 77g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "580152b7-4aa9-4f0f-b940-e5ee577c46ae",
+  "nombre": "Moe | Punto ar Nuit Malbec | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "5828b7b4-8255-4899-9366-4983fdd1a17f",
+  "nombre": "Jorge Rubio | Privado RESERVA TEMPRANILLO | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "5e6c8ddb-2cea-4b6c-84b4-f366aceafcd0",
+  "nombre": "Cordero | BAG IN BOX CORDERO CON PIEL DE LOBO | 3l",
+  "vendidas": 2
+ },
+ {
+  "skuId": "61b99808-d57e-4e7b-8cb9-0608818e37a1",
+  "nombre": "Rosato Tonico | Rosato Tonico | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "63f68bed-6667-41f7-8978-8a1289b6b3b4",
+  "nombre": "Malaria | Malaria ORIGINAL | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "64ab6ab5-8a21-4821-a8ec-ea135f5c60f8",
+  "nombre": "Chacra | Fiambre de Cerdo Cocido CHACRA | 100ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "64e0fd79-98d4-4613-acbc-27c08a67481e",
+  "nombre": "Los Lube | Queso Gouda | 100g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "681a9e6f-0318-4f87-b5eb-2d57e67af432",
+  "nombre": "Callia | Callia EXTRA BRUT | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "6986e45f-f1c5-4b40-8820-2c84a5154e60",
+  "nombre": "Pasaron Cosas | Pasaron cosas MANGO AND PEACH 750 | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "6f3f2304-a3f5-4614-8cd3-7e00d321f149",
+  "nombre": "Luigi Bosca | Luigi Bosca CORTE | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "6f49f520-aafa-4b34-b556-4fc8c0239310",
+  "nombre": "Johnnie Walker | Johnnie Walker Red Label 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "7237693b-ee76-4807-a2af-05364a768843",
+  "nombre": "Acetaia milan | Aceto Millan TREBBIANO | 250ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "7d596751-cd58-44b4-ab18-239ac9602a2d",
+  "nombre": "Las Perdices | BAG IN BOX Las perdices red blend | 3l",
+  "vendidas": 2
+ },
+ {
+  "skuId": "7e3e32bd-d327-40e5-81ca-fa89f5e4a8d0",
+  "nombre": "Killka | Killka CABERNET FRANC | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "7f0177d7-9eff-405e-9a79-e9242e31700e",
+  "nombre": "Absolut | Absolut raspberri | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "8359a43c-5f71-429d-811a-7780db8348ac",
+  "nombre": "Sprite | Sprite 500cc | 500ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "8965044f-a9d2-4f9e-a6a0-835ece5f87c5",
+  "nombre": "Coca-Cola | Coca Cola ZERO LATA 354 | 354ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "8c9654e5-93e5-4ab5-8c0e-189cd4c04e09",
+  "nombre": "Fabre Montmayor | Fabre Montmayor RESERVA CHARDONNAY | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "8e8d9310-fe7e-4604-9a72-1bb3d1c30a7c",
+  "nombre": "Cagnoli | Fuet Cagnoli Punto Justo | 150g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "91ddc8e7-89e4-4771-b79b-2d0c2a41e480",
+  "nombre": "Mix | Mix Energético | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "9491527f-d000-4e90-9b0f-fe593046019a",
+  "nombre": "Escorihuela gascon | Escorihuela Gascon CABERNET SAUVIGNON | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "96806878-a3fe-46b6-8ea3-27dc80d3a969",
+  "nombre": "Sernova | Sernova WILD BERRIES | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "96b7b3e5-bd5a-414c-b9b6-ab8ca9ce976b",
+  "nombre": "The Mula | The Mula Clásica Scotch 1L | 1000ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "97a586f8-4211-42fd-933b-ac5abf1166bc",
+  "nombre": "Callia | Callia Blanco Dulce 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "a23529e5-f39d-4320-811c-898b856cbe9c",
+  "nombre": "Monster | Monster Pipeline punch | 473ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "a5602f61-681a-40ed-ac05-75e66491e254",
+  "nombre": "Salentein | Salentein Cabernet Franc Malbec | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "a64d9f70-7195-42c6-9e0f-005218c6a579",
+  "nombre": "Salentein | Salentein numina cabernet sau | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ad741488-db89-47d4-b428-d14342941454",
+  "nombre": "Gabriela | Gabriela VAINILLA x1 | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ad83f73d-4eb4-4a5f-aa30-9c166fa097f6",
+  "nombre": "Heredero | Heredero TANGERINE/MANDARINA | 700ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "b5df7d1c-4324-4a36-aa26-0089af9f96a1",
+  "nombre": "Mix | Mix Premium | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "b9700ec7-d292-402b-87df-3b8138a1d40c",
+  "nombre": "Coca-Cola | Fanta vidrio 237 | 237ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ba75a37e-7381-4899-857a-26ec736852d7",
+  "nombre": "Emilia | Emilia CHARDONNAY | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "bb876a49-aba9-4184-82dc-162f9c144b2e",
+  "nombre": "Absolut | Absolut Vainilla | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "bf9eeb5a-5190-4f62-82ae-6aa284f8984c",
+  "nombre": "Civit 757 | Civit 757 malbec 2022 | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c0e04a8c-de98-410c-976d-7f0d76f95869",
+  "nombre": "Emilia | Emilia CABERNET SAUVIGNON | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c1c2d319-b9eb-4131-87e0-39e4d3b16d98",
+  "nombre": "Privado | Privado RESERVA BONARDA | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c5526453-72a6-4d6c-ac67-6ca3c890627f",
+  "nombre": "Aconcagua | Aconcagua Azul 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c6086836-4b8c-4dac-856e-d24a12cea626",
+  "nombre": "Cagnoli | Mortadela pistacho cagnoli | 250g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c79c4c05-a5cc-488b-a9d8-a63120b9493e",
+  "nombre": "Trumpeter | Trumpeter Chardonnay 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c7ee67bb-078c-47d3-8d16-9ee00b54ab93",
+  "nombre": "Finca Las Moras | Finca Las Moras Blanco 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c9456024-27f1-4272-a409-16fa5df1065a",
+  "nombre": "Aquarius | Aquarius PERA 500 | 500ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "c972ddd7-0020-4e11-9a48-94a580e76d37",
+  "nombre": "Portillo | Portillo Dulce Natural 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ca1a81a8-f424-4f4f-aed6-316d84b26fd4",
+  "nombre": "Frutos Secos | Chips de Banana | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "cf8e97e4-2446-4642-883f-3ef431f72cab",
+  "nombre": "1888 | Sidra 1888 lata | 473ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "d61ff0d1-b28a-4f5a-88db-704a96964aaf",
+  "nombre": "Ades | Ades Soja Frutas Tropicales | 200ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "dc6870bd-b25c-4c08-8bef-51e8efe63e78",
+  "nombre": "Stella Artois | ESTUCHE Stella A 4 Latas 1 copa | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ddcca408-e11a-49a0-b166-8e194d011c52",
+  "nombre": "Laur | Aceitunas Verdes en salmuera | 660g",
+  "vendidas": 2
+ },
+ {
+  "skuId": "df1c859c-4513-4b8b-9332-76565a09c767",
+  "nombre": "Nieto Senetiner | Nieto Senetiner Extra Brut mango negro | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "df217dce-2420-4881-a42b-627910000108",
+  "nombre": "Jorge Rubio | ESTUCHE Jorge Rubio Reserva Malbec | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e01d0e09-12b1-4d30-9f28-1c8471b3d9e1",
+  "nombre": "Monster | Monster THE DOCTOR | 473ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e4e36a4e-1665-480f-b6af-0830f3f41e9f",
+  "nombre": "Runa | Runa Tirado Arándanos 1L (sin botella) | 1000ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e5255bb8-d8a4-4ab3-a1f7-9f93da845773",
+  "nombre": "Frutos Secos | Castañas Cajú | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e6dccf82-7dc8-4a80-9a7e-a887e6d36c07",
+  "nombre": "Dr. Lemon | Dr Lemon POMELO | 1l",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e7c4389a-7a09-47b5-ae4d-d8a7bfed8de7",
+  "nombre": "Schweppes | Schweppes pomelo 500 | 500ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "e7d42a01-b4b5-439d-95ea-7c901558c18d",
+  "nombre": "Cepita | Cepita Multifruta | 200ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ebaad596-8fc1-4386-8d42-9c8b08271ed6",
+  "nombre": "Alambrado | ESTUCHE Alambrado MALBEC | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ec095f11-1d7c-41a8-abfe-759fbe9aafef",
+  "nombre": "Tucumen | Tucumen MALBEC | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ed664832-c19d-4250-9f2e-c4fd5bbaffcf",
+  "nombre": "Amarula | Amarula Cream | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ef6a47ec-00ea-40fe-9305-709b02a32e43",
+  "nombre": "Cutty Sark | Cutty Sark 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "f40f368a-d313-456c-b7cc-2b74962f94ee",
+  "nombre": "Santa Julia | Santa Julia Syrah 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "f4b8d680-7746-4684-a4c9-4e670766a0df",
+  "nombre": "Emilia | Emilia ROSE MALBEC D NATURAL | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "fbc1921d-6065-40e8-94ed-9dc5ae621f82",
+  "nombre": "Gabriela | Gabriela CHOCOLATE x1 | 1un",
+  "vendidas": 2
+ },
+ {
+  "skuId": "ffe90cf4-9344-477f-b3a5-9fdb1718b112",
+  "nombre": "Casa Agostina | Casa Agostina Malbec 750cc | 750ml",
+  "vendidas": 2
+ },
+ {
+  "skuId": "02c395c6-a6b8-40c4-ab1e-b56969789d9c",
+  "nombre": "Finca Leternitat | Leternitat BLEND DE BLANCAS | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "03166edd-cc10-41e2-b022-8bf7a96f5867",
+  "nombre": "Heredero | Heredero POMELO ROSADO | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "036d5d50-dd44-41fb-93e6-addde0eb13d5",
+  "nombre": "Ajenjo | Ajenjo Vermut Rosso | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "04299cb8-69d4-44b5-ac0b-6fd777eaff29",
+  "nombre": "Aldebaran | Aldebaran CABERNET SAUVIGNON | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "050cc125-25cc-4795-9cfe-820bed88b94e",
+  "nombre": "Origen | Origen MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "07b7a7bd-17de-4aea-86ad-c92f95402fb4",
+  "nombre": "Las Perdices | Las Perdices TORRONTES DULCE | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "0922033f-4151-4004-95ab-ceac0ff041ee",
+  "nombre": "Santa Julia | Santa Julia CABERNET SAUVIGNON | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "096bd06b-41aa-4c09-ba34-ead9b1ad9fce",
+  "nombre": "Mac Barren | Tabaco Mac Barren #02 Vainilla | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "0a2fa812-b22d-419f-b8f6-f08bac5b2ab1",
+  "nombre": "Fuego Blanco | Contraviento BLEND DE TINTAS | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "0ad5c2c5-2ec8-4d29-bde4-a92f188e7810",
+  "nombre": "Finca Gabriel | Finca Gabriel Dulce Natural 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "11856578-325e-434c-b5a5-26fd04b34867",
+  "nombre": "Smirnoff | Smirnoff WATERMELON | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "11fe3095-729a-42fa-8f1f-6dc5d4bc0ed9",
+  "nombre": "Red Field | Tabaco Red Field 1 Natural | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "1376cc6b-5ac2-4543-b43f-72e8034a0cb7",
+  "nombre": "Mosquita Muerta | Mosquita Muerta BLEND DE TINTAS | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "1430bec1-8fa3-4d0d-89e2-4e69a61a920d",
+  "nombre": "Puna | Puna RESERVA MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "151c5167-56f6-465e-b155-096a52645593",
+  "nombre": "Ajenjo | Ajenjo Vermut Rojo | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "15e8f21e-0a9e-4307-861f-1b606016117f",
+  "nombre": "Ajenjo | Ajenjo vermut dry | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "1837c48c-c8a3-4de3-b382-6d9cc3c53ff1",
+  "nombre": "Chandon | Chandon Delice | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "19cd9591-3e71-49f2-9016-e97f4c2e530c",
+  "nombre": "Red Field | Tabaco Red Field 14 Premium Natural | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "1cbd9fa0-c254-450e-9f30-bc3554e2f92c",
+  "nombre": "La Celia | La Celia RESERVA MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2057097b-b522-4d29-8eea-5dbb3f5f4cc2",
+  "nombre": "Pastizal | Pastizal Contemporáneo 375cc | 375ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "225399b3-fb06-49fa-8b04-36b6570c5f3e",
+  "nombre": "Campari | Campari 450cc | 450ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "225a783c-e899-4181-8436-c9b4d73462c1",
+  "nombre": "Alma Mora | Alma mora CHARDONNAY BLANCO | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2418a1f8-c34a-4698-a1eb-67320598651a",
+  "nombre": "Sinergia | Sinergia MALBEC ROBLE | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "24fceaa1-fba4-453b-8b07-9bfaf362de0c",
+  "nombre": "Los Lube | Queso Sardo | 100g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "25d276ca-3654-4568-95be-59c5876ee149",
+  "nombre": "Cagnoli | Cagnoli Picado Grueso | 200ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2c2becf0-92a7-47a9-a289-4b72aa4bd32e",
+  "nombre": "Merle | ESTUCHE MERLE RIVER CITRIV VASO | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2c526468-1cde-4ca0-a754-b2edbb16e4fc",
+  "nombre": "Circus | Circus MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2d403397-d049-45bd-a8ba-6fafb400693d",
+  "nombre": "Salentein | Salentein numina pinot noir | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2d7106b9-4dfe-4e2c-8b1a-a708884f4f8b",
+  "nombre": "Coco Bongo | Coco Bongo 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2ec682da-c153-4c35-a385-0121587dd5d9",
+  "nombre": "Finca Gabriel | Finca Gabriel Cabernet Sauvignon Roble | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2ecafdfb-a53c-47b6-8a7d-830b2553dd7e",
+  "nombre": "Smirnoff | Smirnoff CITRUS | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "2f04ff8d-cf19-4cd3-8ecc-1bcb5bc1d9f3",
+  "nombre": "Tía María | Tía María Crema 750cc | 690ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "30bf1f8c-e865-418a-94b5-0de9ae693415",
+  "nombre": "Schweppes | Schweppes CITRUS | 1.5l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "31161a37-ac28-43dc-99ba-11e9f12385a9",
+  "nombre": "La Scala | La Scala Limoncello CREMA | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "3140fc05-74df-4159-9c45-eb7ab0f1733c",
+  "nombre": "Cordero | Cordero EXTRA BRUT | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "31e81177-9542-4ef7-b638-0dea65b37e14",
+  "nombre": "Moe | Mix frutos secos sin mani | 200g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "35b7bf81-32b5-478c-98f7-39e9cccc50ff",
+  "nombre": "Jorge Rubio | ESTUCHE Jorge Rubio OASIS PINOT NOIR | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "36aa8a1f-eb57-41d3-a438-ad294a534e4c",
+  "nombre": "Privado | Privado Oasis Sur PINOT NOIR | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "36d038ab-0aae-430f-a89a-e6fbce3fb576",
+  "nombre": "Ruca Malen | Ruca Malen MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "380a9050-8f0a-42b9-9819-4075187cc2b3",
+  "nombre": "Fuego Negro | Fuego Negro DULCE NATURAL | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "3a878bf9-6457-4bc0-ae87-ee84df940e62",
+  "nombre": "Novecento Raices | Novecento Raices MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "3d48e9f7-44b9-4f1f-bf4a-edfdad7e1d67",
+  "nombre": "Cheetos | Cheetos ONDULADOS | 85g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "41528e7e-f7fb-43e7-a537-62bbd2015cfc",
+  "nombre": "Grant's | Grant's Litro | 1000ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "419ba542-690b-42ac-ab8a-ec016a567370",
+  "nombre": "DV Catena | DV CATENA PINOT PINOT | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "41fcb8d9-ed7b-45d2-83d7-b877390b29df",
+  "nombre": "Abrasado | Abrasado Cabernet 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "48261a13-e531-4edb-95f5-e254bae2f5e7",
+  "nombre": "Salentein | Salentein Extra Brut | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "496f4963-f9fc-4bf0-a8f3-1da5145761d8",
+  "nombre": "Portillo | Portillo SYRAH | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "4a43c87a-2bde-4de7-8b01-7ab9ebd4c607",
+  "nombre": "Lay's | Lays Panceta | 77g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "4a85a898-f5a2-4413-8629-32960c6a356a",
+  "nombre": "El Buscador Obstinado | El Buscador Obstinado 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "4aff05fd-212c-435e-b161-3b2ad971b72a",
+  "nombre": "Finca Leternitat | Leternitat MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "4d750cec-264e-4fdb-bb66-f62b115ad29d",
+  "nombre": "Finca Ayres | Finca Ayres BONARDA | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "52934347-1057-4d55-bdbb-cf53a5315a51",
+  "nombre": "Killka | Killka CORTE DE TINTAS | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "52ad63b7-648e-43fe-8db4-a83f6ecdaeb9",
+  "nombre": "Smirnoff | Smirnoff citric tangerine | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "55bad6ce-ee0d-4eed-a937-db466cd032ce",
+  "nombre": "Mac Barren | Tabaco Mac Barren #16 Chocolate | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "5b9ee463-f291-48ca-972a-6dcb3656f368",
+  "nombre": "Smirnoff | Smirnoff citric grap | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "5c6b43c3-4c2a-4a1d-b407-752a410647fe",
+  "nombre": "Killka | Killka Sauvignon Blanc 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "5d6558b1-d8d2-45a2-95ac-b658c05eceef",
+  "nombre": "Frutos Secos | Arándanos Frutos secos | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "5f37d776-8e0b-429a-aa04-fd01ea5bcfa9",
+  "nombre": "Moe | Escabeche Tatu Pollo | 300g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "603e9010-b53f-4399-9b27-6c600d87f089",
+  "nombre": "Burnett's | Burnetts 1L | 1l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "60ab7ec9-b01e-4463-8c2e-cc54526291a1",
+  "nombre": "Abrasado | Abrasado historic blends CAB MAL MER | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "631bcaf1-5842-47c7-b7fd-03ad0fdfb1b9",
+  "nombre": "Ricardo Santos | Ricardo Santos MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "65683fc4-6c4f-4fee-8f3b-fe0fdcf1a72c",
+  "nombre": "Tres Plumas | Tres plumas melon | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "658cebc0-67fe-4ec1-ac42-ab2a9dcc739d",
+  "nombre": "Malaria | Malaria LONDON DRY | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "66709091-17b5-4bf9-861e-4a72d3493c02",
+  "nombre": "Jorge Rubio | Privado viñedos antiguos cabernet sau | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "68af94d7-0e9c-4c65-b337-66a81497c768",
+  "nombre": "Terrier | Terrier CITRIC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "68cecec5-ea1c-4c4a-8f91-3b8fcb46aefa",
+  "nombre": "Tres Plumas | Tres plumas FRUTILLA | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "6afe1ff9-440f-41b0-8996-54f01910d889",
+  "nombre": "Havana Club | Havana club ESPECIAL | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "6c93da23-68a9-4852-9c11-adfc7fcd73be",
+  "nombre": "Abrasado | Abrasado blend malbec | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "6f030738-df6f-4f14-9c5a-2827e2e412fc",
+  "nombre": "Sol Fa Soul | Sol Fa Soul ROSÉ | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "701d4612-b8c3-490b-906d-a87d9b6cdbd4",
+  "nombre": "Santa Julia | Santa Julia TORRONTES | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "705acd0e-fb79-4175-88a2-cfc0c70a0e3e",
+  "nombre": "Absolut | Absolut Peach Durazno | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7258bfbc-02b5-4b85-b961-43f8a15d7f59",
+  "nombre": "Sprite | Sprite LATA 354 | 354ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7279a972-4894-451d-b986-85a38275e387",
+  "nombre": "Nampe | Nampe blanco dulce | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7423192a-7f48-4ea8-8c2f-e0b5a437f1f6",
+  "nombre": "Hippie | Hippie Love LIVIANO BLANCO | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "74c241ef-cfa1-48ec-8666-a592963e35d7",
+  "nombre": "Jameson | Jameson 1Lts | 1000ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "764c2990-f952-4f69-af5c-c4ee980a92ef",
+  "nombre": "Pringles | Pringles Original | 104g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7887fe7a-bf3a-43e9-bf86-2d05f0ea31aa",
+  "nombre": "Sayri | Tabaco Sayri Mezcla | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "79306c0b-ec74-4471-a61b-28a80be9671b",
+  "nombre": "Callia | Callia MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "79ed64f7-7b6d-4196-9f6e-f9a842666ade",
+  "nombre": "Santa Julia | Santa Julia CUVEE | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "79f0e76e-5fb1-4b49-9327-9134b35b243c",
+  "nombre": "Mosquita Muerta | Mosquita Muerta Black MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7a31f466-019d-425b-b22e-a1ba8bd7aeb4",
+  "nombre": "Bodegas Bianchi | Boca 1905 MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7a61fe49-91ad-413f-9dfd-fab9e4a696ef",
+  "nombre": "Zaha | Zaha CABERNET FRANC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7a6f1e9b-917e-439c-acc1-dc71e2e20a7a",
+  "nombre": "Dr. Lemon | Dr lemon 1L | 1l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7b9b0502-f25c-4316-a574-8b68df2c3386",
+  "nombre": "Mac Barren | Tabaco Mac Barren Original Virginia | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "7f3241f7-2300-4796-a9e6-ad10ba174fad",
+  "nombre": "Quilmes | Quilmes Clásica RETORNABLE | 1000ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "804a3dc8-6844-44bb-b166-cfc45a07edbe",
+  "nombre": "Las Perdices | Ala Colorada TANNAT | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8330162b-ad21-465e-b242-8af734df04f0",
+  "nombre": "Merle | Aperitif Merle Pistacho | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "83d7eab1-509c-464c-ac75-42661172133d",
+  "nombre": "ALARIS | Alaris CHARDONNAY | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8433a18d-b193-40e5-b320-d810056643b6",
+  "nombre": "Las Perdices | Estuche las perdices Malbec cartón x1 | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8576a2ea-4880-45dd-b522-59c42506c388",
+  "nombre": "Acetaia milan | Aceto milan AHUMADO | 250ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "87c79f00-9017-4628-a09a-90a44508febd",
+  "nombre": "Cordero | Cordero Chardonnay 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8a476a7e-eda7-40a4-8e81-8112ce477087",
+  "nombre": "Fuego Negro | Fuego Negro PETIT VERDOT MALBEC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8a5364d0-d2b8-408d-9984-276e6c96c6a9",
+  "nombre": "Beefeater | Beefeater Orange 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8c4bde12-afeb-4b76-ac01-858a2ab84eec",
+  "nombre": "Civit 757 | Civit 757 CABERNET SAUVIGNON | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "8e31f789-bcfc-4574-9d43-a9a8c8890d75",
+  "nombre": "Tinto Negro | Tinto Negro CABERNET FRANC | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "905fd324-3c39-4239-9853-5ec019db1d59",
+  "nombre": "Argento | Pipa Madera GRANDE | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "926067a1-aa87-4131-85b7-765011778192",
+  "nombre": "Baggio | Baggio naranja premium | 1l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "96dcf708-f9a9-4b14-a785-2fb1e3a7ec80",
+  "nombre": "Johnnie Walker | Johnnie Walker Red Label Litro | 1000ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "970841e9-a94b-465b-9937-62233dce94c2",
+  "nombre": "Patagonia | Patagonia Lager del Sur | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "978b5afa-a822-4ae8-ad82-526ad52d804a",
+  "nombre": "Las Perdices | Partridge RED BLEND | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "9d3c5642-a849-4c80-9cc9-1a6d4ac09534",
+  "nombre": "Absolut | Absolut PERA | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a1951c88-0402-45c3-a170-7e96c332d438",
+  "nombre": "Lay's | Lays CAPRESE | 85g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a1e77618-a72f-42b7-85fc-b7ec631daab0",
+  "nombre": "José Cuervo | Jose cuervo silver azul | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a2aaa2a5-fae2-4eb8-bd24-0c265b782f58",
+  "nombre": "Las Perdices | Las perdices extra brut | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a4d9bdf8-a8ca-43bd-bbc4-483427bc8f37",
+  "nombre": "Johnnie Walker | Johnnie Walker Blue Label CERAMIC | 1l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a5d3d947-e06e-4b4a-b475-82b955fe4fb9",
+  "nombre": "Los intocables | Los intocables RED BLEND | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a5f2bf4d-5b81-41ab-9813-485d7bc12523",
+  "nombre": "Golden Drak | Golden Draak Brewmaster | 330ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a629338d-ccc2-4b1d-bc1d-bcc70b84445d",
+  "nombre": "Padrillo | Padrillo Malbec 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a63b2e21-a44f-4494-bc6b-5a5aa73db4ec",
+  "nombre": "Schweppes | Schweppes GINGER ALE | 310ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a73cffb0-90d4-45c4-9e31-da15a47229c9",
+  "nombre": "José Cuervo | Jose cuervo especial | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "a96b9064-9d4f-4679-9156-9897b0008b71",
+  "nombre": "Pastizal | ESTUCHE Regalo gin PASTIZAL | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ac3de1f6-b244-4fa2-ae9b-f7a30782e36e",
+  "nombre": "Cusenier | Cusenier DULCE DE LECHE | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ad0ac8e3-8096-440e-8d13-f09a9d437f1d",
+  "nombre": "Holdmoser | Holdmoser | 710ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "adc907b7-bb8a-472e-b326-1bc6531652b6",
+  "nombre": "Chateau subsonico | Estuche CHATEAU 4 VINOS TINTOS | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "af0399fd-fb90-4ad2-9877-fb726e8ebd68",
+  "nombre": "Captain Morgan | Captain Morgan SPICED GOLD | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "b074bbba-dfed-4273-8855-e45952bdf537",
+  "nombre": "Argento | Tabaco Argento Pipa Layakia N°6 | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "b5a4de65-4128-4d8f-888b-d47435ac050c",
+  "nombre": "Las Perdices | Ala colorada ANCELLOTTA | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "b7ae290d-dce8-4238-bfc6-8ea3534af523",
+  "nombre": "El Juncalito | Tension La Ribera MALBEC PETIT VERDOT | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "bb6ec53f-efc0-46d6-b0e8-1242ca88f8fe",
+  "nombre": "Clos de los siete | ESTUCHE REGALO Clos de los siete | 1l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "bb8d5993-deac-4f7c-b90e-41b5f9119664",
+  "nombre": "Cuatro mil | 4000 MALBEC ETIQUETA DORADA | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "bc530326-33ad-4a04-8dea-7f1387b2507a",
+  "nombre": "Llave | Llave ginebra | 200ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "bc8a8019-3df2-433f-8969-c9d71d098e34",
+  "nombre": "Portillo | Portillo CABERNET SAUVIGNON | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "c1578322-c56c-4c4b-ab97-cc1e759a804c",
+  "nombre": "Aconcagua | Aconcagua Naranja (Pomelo Rosado) 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "c2720883-2b4d-4e8d-b072-358f125ee437",
+  "nombre": "Merle | ESTUCHE MERLE AFA HERBAL VASO | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "c39affc7-1c09-47e7-8a77-22d9252ecf10",
+  "nombre": "Alma Negra | Alma Negra 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "cbb67514-b1ed-449a-8c73-79be53b67c9d",
+  "nombre": "Nieto Senetiner | Nieto Senetiner Nature | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "cbf16a31-432c-477b-8714-9bc32ed4d673",
+  "nombre": "Dr. Lemon | Dr Lemon Clasic Limon | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ccf90e95-7aaf-4ba3-b215-50056b77ecb7",
+  "nombre": "Coca-Cola | Coca Cola ZERO LATA 473 | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ce2e9569-956e-49fa-9adf-f9ce81234ac1",
+  "nombre": "Cordero | Cordero BLANCO DULCE | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d07061fa-0ef3-4bbb-af96-714bae6bd7cd",
+  "nombre": "Tanqueray | Tanqueray LONDON DRY | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d23e7553-647f-4816-abea-44b9c000a734",
+  "nombre": "Mac Barren | Tabaco Mac Barren #12 Manzana | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d2d6d504-d15f-471c-bcc6-89511f7d410e",
+  "nombre": "Aconcagua | Aconcagua Blanco (Cardamomo) 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d3fe6e21-aca5-47a2-8e0e-93c570618ca6",
+  "nombre": "Gordon's | Gordons PINK | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d4ffd28b-5e83-479f-a66a-f5c0f30b60eb",
+  "nombre": "Acetaia milan | Aceto Millan PICANTE | 250ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d5c5c529-27d3-40a2-b916-04aee0057939",
+  "nombre": "Lay's | Lay's Ketchup | 77g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "d7334e78-3783-42a0-9125-b5847655212a",
+  "nombre": "Cardu | Cardhu 12 years | 700ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "dd8fe666-9f29-48eb-9183-fd0104a0f10a",
+  "nombre": "Rutini | Rutini MERLOT | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "dfd79e4f-2be4-4753-ae47-2b0aa6f00d46",
+  "nombre": "Benjamín | Benjamín Sauvignon 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "e197d708-ad5c-4069-83b9-91690e5a6254",
+  "nombre": "Fuego Blanco | Fuego Blanco MALBEC SYRAH | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "e2a7f762-e8ff-4ed1-bc3a-3ce178685eea",
+  "nombre": "Pastizal | ESTUCHE Regalo gin pastizal vaso | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "e2f828d2-9ddc-4be5-bfaa-265e4045eea7",
+  "nombre": "Las Perdices | Bag in box las perdices malbec | 3l",
+  "vendidas": 1
+ },
+ {
+  "skuId": "e97f9899-1c39-4ee1-ada6-e8cb784bb4ca",
+  "nombre": "Aceite de Oliva | Aceite de Oliva LAUR | 2000ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "e9e9f048-49b7-41a9-810f-2789ffa36e24",
+  "nombre": "Aceituna | Aceituna Naranja | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ec2ffa47-2e5b-473e-a43a-e104ac7809d2",
+  "nombre": "Pringles | Pringles QUESO | 109g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ecbddade-24d0-451a-b0ac-1ec5cd155fb1",
+  "nombre": "Encendedor | Encendedor Animados | 1un",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ed7e487e-4907-461e-b404-4dd5f14fa827",
+  "nombre": "Laur | Aceite de oliva laur LATA | 500ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "edb1e315-21bb-4829-86d3-9911bb247772",
+  "nombre": "Salentein | Salentein MALBEC ORGÁNICO | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ee0c0e79-9d2a-4ae5-b9ab-c579410c883a",
+  "nombre": "Stones | Stones Limón Lata 473cc | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "efbeecfa-0da6-47f6-814c-87dcb26ba6d0",
+  "nombre": "New Age | New Age blanco dulce | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "efee1b5b-b5c5-4d1f-b185-2ef02891d34d",
+  "nombre": "La casona | Salamin Picado Fino LA CASONA | 180g",
+  "vendidas": 1
+ },
+ {
+  "skuId": "f11704f9-e84f-426c-bc82-eb0d3cbfd12b",
+  "nombre": "Killka | Killka CABERNET SAUVIGNON | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "f3faa4ca-b43b-40d1-bcfd-a8d8c8e2beea",
+  "nombre": "Sheridans | Sheridans | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "f5975dae-dcb6-4007-ac29-8a4fce019033",
+  "nombre": "Gancia | Dr Lemon POMELO VODKA LATA | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "f8ff032e-9510-41ce-a868-fa8a594dfa5c",
+  "nombre": "Malibú | Malibú 750cc | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "f904604f-5080-4297-9409-0f817fe4e788",
+  "nombre": "Peñón Águila | Peñón Águila Mexican Lata 473cc | 473ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "fa86c48a-7137-47bb-841a-ff0d51f1709b",
+  "nombre": "Chateau subsonico | Chateau Subsonico NARANJO | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "fbe3e3e6-f03c-47e8-9543-f70a37ed218a",
+  "nombre": "Chandon | Chandon | 750ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "ffc53178-881f-4108-91a8-36766788d3f2",
+  "nombre": "Coca-Cola | Coca Cola Zero | 500ml",
+  "vendidas": 1
+ },
+ {
+  "skuId": "00c7ef9a-cb0e-49da-8b83-d0b5a715b68e",
+  "nombre": "Campari | Campari LITRO | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "010358dc-bb07-470a-84ae-f674c15fa176",
+  "nombre": "Moe | Estuche Beercraft 630cc x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0112ec2f-0658-447a-b151-8504ba1a2be9",
+  "nombre": "Abrasado | Abrsado Historic Blends MAL BONAR | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "01300d45-bdae-4a48-8bae-f3ae95315e7e",
+  "nombre": "Monkey | Monkey | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "02a635b8-c270-4e17-b2bd-b100f119044a",
+  "nombre": "LUI | Lui BRUT NATURE PINOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0312799a-8c63-41b1-b3d8-76de17caa7c1",
+  "nombre": "Brahma | Lona playera BRAHMA + 6 latas | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0334c152-d3a8-40eb-b552-58603887fcbd",
+  "nombre": "Alma telteca | Alma Telteca CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "03929d38-9e73-4d35-8e8f-dcd1bd72f3a4",
+  "nombre": "Heredero | Heredero Boysenberry 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "039fc4f1-dd4b-4cc3-b0b8-b018e9e1c652",
+  "nombre": "Bombay | Bombay BRAMBLE | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "04768b0a-b730-4dca-b50e-1e8fb176ed9f",
+  "nombre": "Santa Julia | ESTUCHE Santa Julia MALBEC | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "06266e6f-654c-4275-954a-85307e11c154",
+  "nombre": "Siempre tengo un plan B | Siempre tengo un plan B DULCE NATURAL TORRONTES | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "06b157e2-1f88-4189-b6b4-6705a0c14b33",
+  "nombre": "Doña Paula | Doña Paula MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "06d05895-ada4-4710-9da3-43141cc98fb2",
+  "nombre": "Dilema | Dilema MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "07f68340-01c0-4170-b1cb-e5e710613e86",
+  "nombre": "Pyros | Pyros MALBEC B N4 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0802ebed-9452-4176-93e6-968370d1eea9",
+  "nombre": "La tou turne | La tou turne VERDE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "08575152-ab3f-4130-ab46-aa6144cb0b74",
+  "nombre": "Cinzano | Cinzano To Spritz DEMI-SEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0897a838-b4cc-44d1-9789-6176445c4b44",
+  "nombre": "Altos Las Hormigas | Altos Las Hormigas MALBEC ORGANIC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "08d023a4-d8f0-4e10-93b1-2d1182e180bf",
+  "nombre": "Cuesta del Madero | Cuesta del Madero CLASICO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "09576d26-cf4c-4cba-a7f1-7ff2b568153b",
+  "nombre": "De Previa | Beer Pong Previa | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0977c0ed-0b01-4a0a-9f66-bf8f520b6587",
+  "nombre": "Alma telteca | Alma Telteca MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0981e285-9078-4ab2-a899-980ccdff7c2d",
+  "nombre": "pietro marini | Pietro Marini MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0b46ca5f-3987-4583-b53f-9a6c88218664",
+  "nombre": "Lilac | Lilac VODKA TUTTI FRUTTI | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0d2658bb-d9bd-4f87-bc77-26c2c0607707",
+  "nombre": "Moe | Estuche Fernet Blanco x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0d5f12dd-801f-4c07-b960-cc014e175517",
+  "nombre": "Margarita | Margarita Malbec Rosé 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0ebfdb65-302c-48a0-ab89-25992139c04b",
+  "nombre": "Toneles | Tonel 46 Malbec private selection 2021 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0f8fd636-a274-4349-bd00-0e6372938e39",
+  "nombre": "Milvientos | Milvientos malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "0fb48fea-afaa-4035-a761-94db3add1835",
+  "nombre": "Whyte y Mackay | Whyte y Mackay 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "10d1ba0e-00f3-4754-ae1e-e50e01acacb9",
+  "nombre": "Dalmore | Dalmore 12 years | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "10ef8e41-6208-49ac-a10c-68ab5d2cbf97",
+  "nombre": "zunzun | Zunzun MALBEC BONARDA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "128b22b1-2289-4576-a2dd-3084305cf34f",
+  "nombre": "Havana Club | Havana Club 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "12d8c884-531e-4aa3-a72a-27c6a8ab6bba",
+  "nombre": "Merle | Merle River Herbal | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1349411c-f5c4-4c93-9445-bb537a5f584f",
+  "nombre": "Rona | Copa RONA | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "13825409-ff69-4156-b268-afd97c81a1e4",
+  "nombre": "Jameson | Jameson IPA | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "13d6a1fc-a5e5-4075-a753-ad7afb3e5932",
+  "nombre": "Blu Spirito | ESTUCHE GIN BLU LONDON DRY | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "13e57a2f-1f2f-403d-85bd-476a9769f2c2",
+  "nombre": "Argento | Argento Lata Virginia Burley | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "14537c1b-12e0-4582-ab24-ef03621c42e0",
+  "nombre": "Amstel | Amstel Cajon | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1669134d-2b0e-4c04-9404-ccc29770f1d1",
+  "nombre": "Chakana | Chakana Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "16cafe2e-2e40-4b70-9e76-097896487de8",
+  "nombre": "Phillies | Honey phillies x5 cigarros | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "171d4316-1cb8-4b9e-8ef8-fd46be01c95d",
+  "nombre": "Tonel 46 | Tonel 46 CABERNET SAUVIGNON RESERVA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "17375911-605f-4ced-a946-58726a07c9b3",
+  "nombre": "Branca | Branca menta 450 | 450ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "174b7191-1720-4ae4-a8d6-0aa8dfe7f839",
+  "nombre": "Moe | Frapera Acero Inoxidable | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "175fc124-ed8e-4d29-9295-6d44bc0c8edb",
+  "nombre": "Gancia | Gancia Hibiscus | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "17877683-7bc4-4991-8dad-43350a79cbb8",
+  "nombre": "Sapo de otro pozo | Sapo de otro pozo BLEND DE TINTAS | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "17b6a865-4add-44cb-a97f-158ab79ca7cf",
+  "nombre": "Singleton | The Singleton 15 YEARS | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "181cbf03-38e2-4d75-9257-c0e9cc7b8349",
+  "nombre": "Aime | Aime BLANCO DULCE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "184d5724-4882-4e48-82f6-10ffe121aac7",
+  "nombre": "Moe | Estuche Beercraft 680cc x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "188ba750-87da-4a90-9131-2446ac121cb3",
+  "nombre": "Encendedor | Encendedor Bencina Clásico | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "192eb390-4e4b-4757-a4ff-116c714fccbe",
+  "nombre": "Bosque | Bosque 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1af020ca-9d8e-4101-864b-4010eec8e9c5",
+  "nombre": "Dada | Dada MALBEC SANGIOVESE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1b1baa55-5c7d-4ba6-bad8-f1a0728e3d7e",
+  "nombre": "Moe | Juego Asador 20cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1b256a7d-9fdf-44c9-b859-e0f52e56f86f",
+  "nombre": "Strega | Strega Limoncello 700cc | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1b81e7f6-893d-40ca-99a7-bb527816d36b",
+  "nombre": "Moe | Estuche Gin x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1c725b29-581e-497c-b3f4-b9087026b589",
+  "nombre": "Lagarde | Lagarde MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1cd2f94b-dc62-489c-aa4e-65076446a89b",
+  "nombre": "Cordillera | Cordillera London Dry 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1e90b6f0-9431-4d4a-a28a-7bf43b4f0acd",
+  "nombre": "Dada | Dada MALBEC TEMPRANILLO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1f74b7ca-f926-4074-978a-10c18d70b8a7",
+  "nombre": "Sol Fa Soul | Sol fa soul malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1f7a538d-8419-4cbc-bfbf-cb375f490260",
+  "nombre": "Branca | ESTUCHE Fernet Branca MENTA x2 u 750ml | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "1fbd8136-10d9-4b63-9b89-39b625190102",
+  "nombre": "Marcelo Pelleriti | Marcelo Pellereti BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "209cad82-631c-42c4-9c30-b0a732e835fd",
+  "nombre": "Barceló | Barceló blanco añejado | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "209eba12-295e-4858-a4f4-18dbb3b014ed",
+  "nombre": "Moe | Estuche Fernet Transparente x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "21248c9c-ef2f-436d-84b2-fb05c8f5a4b9",
+  "nombre": "Runa | Runa Tirado Arándanos 1L + botella descartable | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "21935920-50db-4ea7-aeea-5d2153030442",
+  "nombre": "Trumpeter | Trumpeter Malbec 1.5lts BOTELLA | 1.5l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "222d2530-6195-435d-9080-2801c809d9b7",
+  "nombre": "MAKE | Encendedor Make LOBO | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "235e3e32-4d66-42e8-b66f-71a43b360e59",
+  "nombre": "Dr. Lemon | Dr lemon blackcherry | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "238be195-619b-4cca-8137-ae7a4bde2ea2",
+  "nombre": "Aldebaran | Aldebaran malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2569f649-a42b-4d94-be41-21a1ebce745f",
+  "nombre": "Mariposa | Mariposa 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2606f361-6a93-4d9d-98d7-38a471b83b7d",
+  "nombre": "Pastizal | Pastizal London Dry 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "270c4781-9fa0-477b-97b1-c36e72b49bb8",
+  "nombre": "Abside | Abside RESERVA MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "27f1b9d8-0fa0-4ed8-988d-f150358f700a",
+  "nombre": "Moe | Estuche Champagne Transparente x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2817f6ff-eb57-402d-91e7-a95e815fbff0",
+  "nombre": "Jack Daniel's | Jack Daniel's 1.75Lts | 1750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "285095c9-cf7e-42c2-abc6-8f234db180cc",
+  "nombre": "Toneles | Tonel 78 malbec bonarda | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "29b27387-1d3f-4b04-88eb-aac7c5880c80",
+  "nombre": "Monteagrelo | Monteagrelo Bressia SYRAH | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2a184cfa-6f82-46a7-8f5c-fd2a3313041d",
+  "nombre": "Santa Julia | Tensión La Ribera CABERNET SAUVIGNON - FRANC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2a4a6ea2-23e7-4264-aee8-d9efc442758c",
+  "nombre": "Dada | Dada chocolat 8 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2ab8b843-85e8-4f6b-9e12-fdbbdc1c23c3",
+  "nombre": "Johnnie Walker | Johnnie Walker Black Label Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2afef337-05e6-4457-9044-d1f6545638cb",
+  "nombre": "Amarula | Amarula Café 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2b6b603b-fc09-44ca-87a6-6359200d7be5",
+  "nombre": "Felipe Staiti | Vertigo BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2bd8869f-2ee8-49d3-9bc7-45288e184eec",
+  "nombre": "Cusenier | Cusenier CAFE AL COÑAC | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2c9829de-3563-4d02-bc17-4710e1f0c55f",
+  "nombre": "Estelar | Estelar MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2ccdedd4-5643-4542-bfb9-30eb2e51f04a",
+  "nombre": "Los bocheros | Los bocheros red blend | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2d5d89c0-cbd1-4c89-8155-0c2254b81083",
+  "nombre": "FC Barcelona | FC Barcelona CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2d8b6c01-88b9-4735-a4ad-b58b1ae9938a",
+  "nombre": "Tres Plumas | Tres plumas DULCE DE LECHE | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2da0dd1a-392c-4dce-88cf-d53ce0a43874",
+  "nombre": "Terrier | Terrier SPÍCY | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2dd956a4-176b-4470-9b71-75f403b0c880",
+  "nombre": "Santa Julia | Santa Julia RESERVA MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2e1e3d86-3b65-4e96-9053-bafcc63737ae",
+  "nombre": "Bar pubs | Bar pubs durazno | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2e41c325-e8de-4f74-b3b6-de91cf4eaf6c",
+  "nombre": "Gran Enemigo | Gran enemigo RED BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2e5091c3-d30e-4de8-8838-a42ff3fc1fae",
+  "nombre": "Lilac | Lilac VODKA NATURALLY | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2e638929-9146-42f7-808e-82d232022285",
+  "nombre": "Sur | Sur gin botellin 500ml | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2e819c5c-25ce-462f-aabb-8287a2389269",
+  "nombre": "Pyros | Pyros CABERNET FRANC B N2 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2ee0d9d2-5ecc-436b-921d-eeaebea1aa1e",
+  "nombre": "Las viudas | Las viudas black edittion | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2ee38c5a-2fb8-4953-a07f-a3eeb304688f",
+  "nombre": "Gancia | Gancia RED BITTER | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2f0e139f-5a35-410a-8629-bf1337ec84ec",
+  "nombre": "Guantanamera | Guantanamera x1 cristal | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2f29c7e6-5c66-4812-bb9d-7e17ca22b99f",
+  "nombre": "Moe | Cuchillo Aspa de Ciervo 18cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "2fd86014-ad24-46dd-b269-d2d1ab9cfd8a",
+  "nombre": "Ballantines | Ballantines | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "307725d8-cbb9-414c-8a20-72bd3cb91d7a",
+  "nombre": "El Bautismo | El bautismo MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "31b8c5d8-eb68-4a82-aa26-afaa37327a35",
+  "nombre": "Callia | Callia SYRAH MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "31ec1f2a-f731-4cb1-9648-d6496553f44a",
+  "nombre": "Del Valle | Fresa Fizz del Valle 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3218e095-b60f-49ef-8df6-324fe3760ee0",
+  "nombre": "Tambo | Tambo DDL | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "32eb8a50-d107-4606-8933-1c56fb63a6c2",
+  "nombre": "Branca | ESTUCHE Fernet Branca 750 2 vasos | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3319a1d9-e3cd-4e03-8cfd-f022a00d249e",
+  "nombre": "Aguijón de Abeja | Aguijón de Abeja CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "350136de-deaf-46cc-9b20-9607675cafb3",
+  "nombre": "Portillo | Portillo MERLOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "35a87533-f085-4eae-91b9-1ed9376084ff",
+  "nombre": "Moe | Estuche Gin x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "35ac8b35-41bc-46b4-870e-901460468330",
+  "nombre": "Norton | Marcelo Gallardo blend | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "360b9e6e-0625-4e31-8340-a5fc446a9b79",
+  "nombre": "Moe | Lorca Poético Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3693b0d7-0c04-483b-a1b9-bd5a39f3c516",
+  "nombre": "Moe | Estuche Fernet Transparente x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3746d3f5-d4ac-4770-b99a-e53d7ff58840",
+  "nombre": "Golden Drak | Golden draak clasic | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "37640e5e-3053-4db3-9e1a-496f3bd740d9",
+  "nombre": "Moe | Fernet Mundial | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "37922133-ba2c-46ce-aa9d-074e35a0c3a9",
+  "nombre": "Aristides | Estuche REGALO ARISTIDES 3 Vinos | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "37f94275-ba89-4c76-b6b0-a02de9cf7ae7",
+  "nombre": "Trapiche | Trapiche PURO ROSÉ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3859bee8-a043-42dd-856e-b8728df5bc6e",
+  "nombre": "Jameson | Jameson whiskey | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "38dd80cb-c349-438a-be35-4ab9f949d428",
+  "nombre": "Dante robino | Nave Robino BLEND DE BLANCAS | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "38f1dc12-7df4-41f1-b07a-4ce066593297",
+  "nombre": "Finca Gabriel | Finca gabriel tinto dulce | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3910c729-b401-4500-94d5-2c0ca845293d",
+  "nombre": "Falasco | Fausto MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "394a6710-8e8c-4504-8c13-065de4d3362a",
+  "nombre": "Abrasado | Abrasado GRAN CABERNET FRANC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "395abd28-f802-4005-9ecf-8927a614dcdb",
+  "nombre": "Johnnie Walker | Johnnie Walker Swing 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "39e97d50-2495-4ddf-91a7-eebd0178575d",
+  "nombre": "Restinga | Restinga London Dry | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3b0a396d-cd8a-4717-9769-8166faf99ac2",
+  "nombre": "Cosecha Tardía | Cosecha Tardía Blanco 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3b98c120-5d88-4e9e-85d0-d533fe6f7d5f",
+  "nombre": "Argento | Tabaco Argento Negro #53 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3ba84e7e-e0c6-442d-8555-dd4ac52dff58",
+  "nombre": "Tanqueray | Tanqueray SEVILLA | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3bdf64cc-917c-454d-bf68-ca621ead444d",
+  "nombre": "Nieto Senetiner | Nieto Senetiner BRUT NATURE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3cc8810a-efe6-4f8a-b02b-dcca498f12e9",
+  "nombre": "Salentein | Alyda BRUT NATURE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3e3f3aaa-1b1e-460b-b7b2-4d38b81d3545",
+  "nombre": "Hitos | Hitos Malbec 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3f37e1d5-2cd6-4f23-842c-00e9a3d3b1f4",
+  "nombre": "Alexander | Alex Grappa Bianca | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3f3fb4e6-a2a2-49f7-a704-ac7422d1ded3",
+  "nombre": "Chacabuco | Chacabuco Chenin Dulce | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "3fa55ad5-2767-4149-ad8e-876c90a527c4",
+  "nombre": "Falasco | Antonieta ROSE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "401d2bc2-5be0-4364-b063-6e0f36ecd1fc",
+  "nombre": "LUI | Lui Reserva CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "41b5a005-c2b0-4c67-861c-2a6e25d4e625",
+  "nombre": "Anisette | Anisette 8 HERMANOS | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "41dbfe00-8b8f-4075-899d-2fe5d227541f",
+  "nombre": "Bombay | Bombay SAPHIRE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4227d9ef-30f4-40df-b7e9-1eda6736b5ec",
+  "nombre": "Johnnie Walker | Johnnie walker black 200 años | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "424f8c72-2bbf-47d0-8290-8cd98f05073b",
+  "nombre": "Moe | Escabeche Tatu Berenjena | 300g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "43a2d5f5-c3ef-4364-996b-be1fdea036c9",
+  "nombre": "Finca Gabriel | Finca gabriel CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "440a5126-dee8-4ee7-9f5c-d016c1c78429",
+  "nombre": "Las Perdices | BAG IN BOX Las perdices malbec cabernet | 3l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "44792fd0-be74-422c-90ab-fe0996cae34d",
+  "nombre": "VAT 69 | VAT 69 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "447d85a4-3602-47ae-ab12-daea1e3aac90",
+  "nombre": "Candlelight | Candlelight Corona | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "44b015dd-81a3-4c85-b15c-3d94b8cd7d8f",
+  "nombre": "Pitu | Pitu CACHACA | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "45e6f22c-b688-4a2e-b340-1cbfb9457c6e",
+  "nombre": "Mosquita Muerta | Mosquita Muerta 3L | 3000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "460af2c3-82bf-41b0-b1fb-eba1868f9ed9",
+  "nombre": "Argento | Tabaco Argento Chocolate #55 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "465d5e42-1354-41a0-be5c-925a94020af6",
+  "nombre": "Desterrado | Desterrado BLEND N2 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "46f0aadc-c786-459e-8c3c-68702e5b65a0",
+  "nombre": "Jim Beam | Jim Beam Vainilla 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "47759967-96a5-4528-b858-cb97227c8e58",
+  "nombre": "Skyy | Skyy apricot durazno | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "47d87b0f-4b80-47ef-97dc-b23286582cb7",
+  "nombre": "The Mula | The Mula Porrón Cocina 330cc | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "49967e3a-03f6-41f0-8e65-66d2bcc4310c",
+  "nombre": "Terrier | BAG IN BOX Terrier Citric | 2l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4a082c90-c923-496c-b652-ec88042c4677",
+  "nombre": "Dellepiane | Granadina Dellepiane | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4b3fc094-57be-4bf8-910e-58d95773494d",
+  "nombre": "Golden Drak | Golden drak smoked | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4bd28362-ba9f-4d2d-a8ee-9f5917c72524",
+  "nombre": "Tres Plumas | Tres plumas DURAZNO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4bf5df4c-2c3f-4a90-bc1d-3c446ac7cb04",
+  "nombre": "King Edward | King Edward Chocolate | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4bfb922c-3288-40b2-9210-c478f4c12c2e",
+  "nombre": "Guantanamera | Guantanamera 5 decimos | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4c1569c8-94d2-4a2f-8600-820ebe7e8b3b",
+  "nombre": "Johnnie Walker | Johnnie Walker BLACK L 3 LITROS | 3l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4c5138f4-4bca-4d09-8e1d-2b60855692d5",
+  "nombre": "Baggio | Baggio Naranja 1Lts | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4c706338-54e4-4c89-9179-56bcc665094c",
+  "nombre": "Cusenier | Cusenier blue | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4cb41307-ad79-4ebf-b304-4d949f6ed4cc",
+  "nombre": "Bodeguer | ESTUCHE BODEGUER X2 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4d6d23fd-9fea-4167-b6fe-e1b3150ca0a1",
+  "nombre": "Danzka | DANZKA Vodka | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4da465d0-33a1-4de5-a5c1-547d8ac771cf",
+  "nombre": "Achaval Ferrer | Achaval ferrer MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "4ef3105d-a467-422f-abd5-305319786c1c",
+  "nombre": "Uva Sweet | Uva Sweet 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "508e51d9-df50-4e43-a0b4-89c9cba6357c",
+  "nombre": "Jägermeister | Jagermeister MANIFEST | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "50d70d48-b9db-4da4-be07-e5321d411c46",
+  "nombre": "Joplin | Joplin 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "512a39f7-a244-4165-a3dc-4ad208230b4b",
+  "nombre": "Johnnie Walker | Johnnie Walker Blue Label 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "51831013-3c5d-42d3-b793-6f417caec810",
+  "nombre": "Villiger | Villiger DURAZNO | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "51bef913-fc65-4e07-8ff1-f74a629e14e6",
+  "nombre": "Beefeater | Beefeater 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "51d86eb7-15de-4136-bf99-760a27ae7662",
+  "nombre": "Skyy | Skyy passion fruit | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "52113fa0-ffce-46d9-9548-9f7b146474b8",
+  "nombre": "La Fuerza | La Fuerza 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5292bcac-4933-4609-a1ce-399a12151944",
+  "nombre": "Malbecaster | Malbecaster MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "52cb6754-0989-41f6-afa1-db1e66f2dc00",
+  "nombre": "Argento | Tabaco Argento Pipa Vainilla N°1 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "548ebfe7-cc93-4f83-9002-c7d2bf93ae2a",
+  "nombre": "Fuego Blanco | Fuego Blanco CABERNET FRANC MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "54a5aff2-a9f4-4747-a8c4-09d63c4bb26e",
+  "nombre": "Aguijón de Abeja | Aguijon de Abeja Reina CABERNET FRANC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "54da9eac-10c8-4070-8df1-762209286d03",
+  "nombre": "Terrier | Terrier PINK | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "54e4ff82-ada6-489f-8adc-ec1f8b1d7ce6",
+  "nombre": "Coco Bongo | Coco bongo MARACUYA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "552114ff-a332-4289-8616-f5395dd7e351",
+  "nombre": "Punte mes | Punte mes | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "55451eec-5d88-4138-8819-77e8b3cb0d6d",
+  "nombre": "Argento | Argento Lata Virginia Burley Criollo | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "56061f42-6c0f-4f98-922f-f7928edd8dd8",
+  "nombre": "Saint Felicien | Sain Felicien SYRAH | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5649e63b-d405-472c-8a3a-6586e656081f",
+  "nombre": "Pasaron Cosas | Pasaron cosas DOUBLE COLOR 750 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "564c677a-7e65-4bcf-8678-9761b4a99dcc",
+  "nombre": "Johnnie Walker | Johnie Walker gold label | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "569ec0c0-e0b1-4a79-b283-d79002395bb6",
+  "nombre": "Merle | Estuche Merle boca herbal | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "576a3c24-c92d-4c64-b5c2-bc478b892210",
+  "nombre": "La Scala | VIN BRULÉ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "57d57d2e-a038-412f-8ade-ec3253c10116",
+  "nombre": "Moe | Cuchillo Criollo 20cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "580775d5-d0a5-4345-8f2c-204cdca0278a",
+  "nombre": "Pasaron Cosas | Pasaron cosas LONDON DRY | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "585b8c42-38be-40b9-8758-134c6d1b932d",
+  "nombre": "Sur | Sur Clásico 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "58d64bbc-97d2-4741-905c-013fa7f0db4e",
+  "nombre": "Indómito | Indómito SYRAH ROSÉ DULCE NATURAL | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5920cce7-69ef-40bd-958d-5e803b4ea000",
+  "nombre": "Estelar | Estelar Domiciano | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "594fb864-dcd7-4f03-bbe1-98b127480572",
+  "nombre": "Argento | Tabaco Argento Uva #59 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "59878217-8df3-45c1-9bf2-80568089c283",
+  "nombre": "DF | DF GOLD | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "598c3bbf-226d-4e71-a22c-b2782907310d",
+  "nombre": "Pasaron Cosas | Pasaron cosas PINK STRAWBERRY | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5a159d42-4250-4e8d-b3f5-c816ada6009f",
+  "nombre": "Los intocables | Los intocables white chardonnay | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5a198aa8-6b90-4ece-862f-8699997dc69a",
+  "nombre": "Aguijón de Abeja | Aguijon de Abeja REINA MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5a8af8a2-652a-428e-9577-bd0c33511eed",
+  "nombre": "Colón | Colon EXTRA BRUT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5acb3395-a8a9-497c-94c8-bc887a5e2a41",
+  "nombre": "Chateau subsonico | Chateau Subsonico BLANCO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5af21c89-0042-48f9-8a4d-d84e6997cdde",
+  "nombre": "Clae | Gas Clae 90g | 90g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5c1f1c11-c9ce-4aa3-b1d3-26de56c81015",
+  "nombre": "Moe | Estuche Strix Transparente x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5c57500a-0b1d-4732-8794-3d4dabc72c1d",
+  "nombre": "El que rie ultimo rie mejor | El que rie ultimo rie mejor CORDISCO TANNAT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5d197901-0f2f-4cc6-b768-5fa8195afdd7",
+  "nombre": "Branca | Fernet branca MENTA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "5ec07e60-3b16-4e34-b8ac-f32c562e6732",
+  "nombre": "Sayri | Tabaco Sayri Amasado Nativo | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "603143e0-741c-44c0-af61-97efc6c2b830",
+  "nombre": "Moe | Cuchillo Criollo 16cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "604cf5ad-4acc-4f18-b670-4a4e8c2f6c91",
+  "nombre": "Beefeater | Beefeater Pink 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "60d6f633-25e0-4eaf-9be3-908f2b9202b2",
+  "nombre": "Herencia | Herencia Clasico | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "60d8b1a2-deea-4c23-bf17-d5d4745ecc8a",
+  "nombre": "Hippie | Hippie love blanco | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "60e9a848-f16a-404b-93b0-34b88c082a7f",
+  "nombre": "Aquarius | Aquarius POMELO 500 | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "60fa9eeb-2952-47e5-ad99-28016b69830f",
+  "nombre": "Moe | Lorca Poético Cabernet Sauvignon | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6193253a-1e5b-49ae-b489-e01c0c3ed3e0",
+  "nombre": "Coca-Cola | Coca Cola 220 | 220ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "61d92c76-407a-4e2e-ac61-2a2d3094698e",
+  "nombre": "Templum | Templum CLARETE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "626c92e3-c895-4e25-87e1-ae2bb9fb7a67",
+  "nombre": "La Scala | La Scala Licor Choco 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6297d135-ab91-4f61-84dc-856428bb25be",
+  "nombre": "Desterrado | Desterrado BLEND N1 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "62d0da2d-8c0e-46e6-9301-15746ab9da1e",
+  "nombre": "Campari | Campari 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "62ed4470-a81c-4c63-9663-f4fee1fed5c6",
+  "nombre": "Smirnoff | Smirnoff Citric ruby | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6367e728-eebc-4e48-a58a-262a6f83b6ca",
+  "nombre": "Skyy | Skyy COCONUT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "638813a0-1555-49e6-8478-79d231e2a2b6",
+  "nombre": "Aquarius | Aquarius 500cc | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "64accba8-447c-46aa-a12d-02c2dc701081",
+  "nombre": "Sol Fa Soul | Sol fa soul torrontes | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "65107e4c-b6fd-4078-88a1-dc5d6b3d9c9f",
+  "nombre": "Aguijón de Abeja | Aguijon de Abeja Obrera MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "65182776-bc55-431b-b49d-e9ede96d234e",
+  "nombre": "Absolut | Absolut 700cc | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6523160c-5250-4920-a8ff-b3d1cd7e6d34",
+  "nombre": "Johnnie Walker | Johnnie Walker Gold Label 200 Años 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6555ae84-dc11-4d1b-a1f1-7a0dbe408f89",
+  "nombre": "Pastizal | Pastizal Contemporáneo 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "65be6fef-bd6e-46ce-ae61-001cb2b058bf",
+  "nombre": "Tikal | Tikal Patriota MALBEC BONARDA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "65d156c7-909f-41ef-b4c5-7bf4e38ed104",
+  "nombre": "auge | Auge MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "66305580-e61e-4cb5-afa4-8e523738df63",
+  "nombre": "Finca Las Moras | Finca Las Moras MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "66771b83-0873-4c1a-97bc-3fe2b22c1af0",
+  "nombre": "Cafayate | Martin Bruno MALBEC CALADOC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "669536de-8ca7-46d4-831a-4a8db98fb3aa",
+  "nombre": "Moe | Wild Africa Cream | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "680e2bf5-0951-43fb-bce2-5f3cc3befb00",
+  "nombre": "old | OLD friends | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "68cc584f-fc1e-418b-a9f6-b0ff333c24b9",
+  "nombre": "Evan William | Evan William 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "69e56de5-3bcf-41ee-b020-f58b748dae36",
+  "nombre": "Heredero | Heredero Lemon & Ginger 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "69ea308d-c986-4b17-8469-990df4ea9309",
+  "nombre": "Nieto Senetiner | Nieto senetiner extra brut | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6a12f134-e139-4441-8616-56f3e0b2a762",
+  "nombre": "Le Tribute | Le Tribute | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6a4f3b84-69fb-4175-a524-bf17f0c2823c",
+  "nombre": "Buchanan's | Buchanan's Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6b5bdd01-3030-449f-819a-96aad9d76503",
+  "nombre": "Las Perdices | Las perdices BLANCO RESERVA SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6b5ccaa8-5f09-4320-b12e-e12e91dd18f6",
+  "nombre": "Moe | Juego Asador 16cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6b9f98a1-7dbd-45ca-9fee-0828562fb815",
+  "nombre": "Merle | ESTUCHE MERLE BOCA CITRIC VASO GOUR | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6c2d21fc-9071-4d16-beb9-66fbb690946c",
+  "nombre": "Jägermeister | Jäger Cold Brew 700cc | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6c642c25-8a74-4fb4-aa29-c2f46337896b",
+  "nombre": "Velho Barreiro | Velho Barreiro 910cc | 910ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6c8ddd1f-afc2-4fa5-bc8b-1211426232c2",
+  "nombre": "White Horse | White Horse 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6d6d6312-bae2-4398-8918-dc7fce078984",
+  "nombre": "Moe | Tridente para Asado | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6deb9175-18d0-4e88-ae6d-1514af954ef9",
+  "nombre": "Sinergia | Sinergia 3L | 3000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6e111e1d-9c2b-452f-be19-be73927c4bfb",
+  "nombre": "Dr. Lemon | Dr Lemon TROPICAL GIN | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6e1bd63b-4e29-47b7-a20f-9b020d44a07f",
+  "nombre": "Moe | Estuche Colibri Transparente x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6efc3cf4-9bf3-4714-9a65-2591f86bfc3a",
+  "nombre": "La Scala | La Scala LIMONCELLO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6f06dc9f-8183-466e-8be1-d5e1a377bfff",
+  "nombre": "Portillo | Portillo Rosé 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "6f0ac0f3-69e7-405b-96a5-3b0f1d223ae8",
+  "nombre": "Beefeater | Beefeater Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7070b251-76b1-4d13-95d3-440ddbcd69b7",
+  "nombre": "Argento | Tabaco Argento Pipa Nougat N°5 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "709ed87a-b1a8-4ca5-9b86-6a036398956c",
+  "nombre": "4000 | 4000 BLUE BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "70bfba1c-4f68-4d8f-9c27-dba4f9a71fd9",
+  "nombre": "Jura | Jura Superstition | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "711a5061-919b-491b-bc5a-acb00320d0f8",
+  "nombre": "La Scala | La Scala Licor DULCE DE LECHE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "715a3946-9dd6-4121-9124-b107778832d9",
+  "nombre": "Beepure | Beepure ORGANICO MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7182baf9-061c-4eaf-9510-4b056e1be74f",
+  "nombre": "Pasaron Cosas | Pasaron cosas LONDON DRY 750 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "729c2829-5009-4948-b719-ba7378d91df2",
+  "nombre": "Argentina Wild | Vaso Argentina Wild Gin | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "736649e5-9fa7-4ce7-9af7-fa1bd633e2d6",
+  "nombre": "Bailey's | Bailey's Classic 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "73d5d1bf-0545-4245-b553-2156b42b70e2",
+  "nombre": "Lilac | Lilac Grape Blast | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7402dd45-0769-4eb3-bad7-61f0c4064450",
+  "nombre": "Fabre Montmayor | Fabre M Reserva merlot 2019 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "74b52015-dbb8-49f0-bf56-44e21b7c1e6e",
+  "nombre": "Civit 757 | Civit 757 malbec 2017 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "75c307a7-7666-4e51-90e4-3adf3c83ce7b",
+  "nombre": "Bar pubs | Bar pubs MENTA | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "75d6ef79-0fed-41d5-878c-b4590fae38a8",
+  "nombre": "Fika | ESTUCHE Botanicos cocteleria | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "75de1855-7722-4fbe-9207-95a0ad36c705",
+  "nombre": "Alma Mora | Alma Mora BLANCO DULCE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "761d72c6-0ac0-47e4-87b7-22fb22b3564d",
+  "nombre": "Dr. Lemon | Dr Lemon RED BERRIES | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "765ed381-43aa-4ca3-8354-5e48a5f887da",
+  "nombre": "Esperado | Esperado DULCE TARDIO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7666c9ae-c781-445f-b10c-1e3b37a79b02",
+  "nombre": "Cynar | Cynar proof negro | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "76b1cb94-3396-479c-bbb5-0e0a120a05ac",
+  "nombre": "Celador | Celador MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "76c3d1ad-72f7-4756-ae6e-0315b83a0915",
+  "nombre": "Adobe | Gran Siesta ADOBE | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "777a642f-bcb2-41e1-aa6b-ae51d980af6c",
+  "nombre": "Bar pubs | Bar pubs GRANADINA | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "77ddf939-b5e2-45ee-a812-30ddaa9d9c62",
+  "nombre": "El Juncalito | Vinos de Parajes CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "787e0670-8295-4ead-b7fa-f5df1c249ecb",
+  "nombre": "Chilangos | Chilangos 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "789ffd61-0fc2-410e-b5eb-37b5f665ea1c",
+  "nombre": "Moe | Estuche Beercraft 630cc x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "79036a41-e9b7-4803-8349-ed4f735e51ee",
+  "nombre": "Pata i lana | Pata i Lana TORRONTES DULCE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "792a2f14-29d4-4f02-8ac4-9332193d54fb",
+  "nombre": "Salentein | Salentein BRUT NATURE | 375ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "795aa3c3-a431-40fc-8bbc-d38f365c59a2",
+  "nombre": "Conquistador MX | Conquistador de mexico | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "798448f2-4395-4b63-a3f1-63d7cf8ba1d3",
+  "nombre": "Phillies | Phillies Cognac | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7a30376b-d902-4a94-9771-153431dcc8b3",
+  "nombre": "Lion Rolling Circus | Papelillos Lion Rolling Circus Sayri | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7a4972eb-b3b2-488b-a858-5321bd2ba63b",
+  "nombre": "Bailey's | Bailey's Caramelo 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7c05d67c-21a6-43cc-8a72-704a7d1e018c",
+  "nombre": "Aguijón de Abeja | Aguijos de Abeja BONARDA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7cbbb6a7-7388-4788-84e5-e2e2bfa579ef",
+  "nombre": "Stella Artois | Frapera Stella | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7d7dc2e7-29e8-462e-a531-09e234e46a90",
+  "nombre": "Moe | Estuche Fernet Negro x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7e9ed59a-30e2-496a-aff6-2e5cd9916996",
+  "nombre": "Sayri | Tabaco Sayri Mezcla Fuerte | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7eb004a2-f0e3-4285-9330-7ec16ce3284d",
+  "nombre": "Los Haroldos | Los Haroldos MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7ed9997d-352e-485d-bf38-80e663a83b96",
+  "nombre": "59 Aniversario | 59 Aniversario GRAN CORTE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7eef9c78-bc1f-4a16-9f95-d3a42ff4698e",
+  "nombre": "Dr. Lemon | Dr lemon mojito | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7f1b44b6-3239-48f5-a6ee-9cbfdbaf2f77",
+  "nombre": "Casa Tapaus | Tapaus PISCO | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7f7d17d8-26c5-4df6-8df9-43a7353472ad",
+  "nombre": "Jack Daniel's | Jack Daniel´s Honey 1Lts | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "7f9f4ad4-b265-4e3b-ba0a-d879a12d2666",
+  "nombre": "Schweppes | Schweppes Pomelo 1.5L Pack x6 | 1150ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8000d3d6-5942-4312-ad8a-73c62a6e1c9b",
+  "nombre": "Santa Julia | ESTUCHE Santa Julia con 2 vasos | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8048ede8-98a0-469c-b31c-071ef9be0501",
+  "nombre": "La Puerta | La Puerta VINO ORGANICO MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "804916c8-aa16-4b49-b20e-8e4211fe44ea",
+  "nombre": "Jack Daniel's | Jack Daniel's 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "806d83af-8ebf-4b98-91d7-8dff97dbcb36",
+  "nombre": "Moe | Estuche Champagne Transparente x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "813646a5-4f55-4674-a93c-7c41d80c1990",
+  "nombre": "Moe | Estuche Champagne Negro x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "81eb4c75-b03a-41e2-b835-40d554c42c0b",
+  "nombre": "pietro marini | Pietro Marini MALBEC ROSADO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "83455911-7afe-4cfc-ab8b-4adc71c25f6d",
+  "nombre": "Ron Rico | Ron Rico PLATA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "83772615-dede-4b43-9c1b-8f9e9d00257f",
+  "nombre": "Johnnie Walker | Johnnie Walker 18 Años 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "84d6b28c-862c-4d73-bf76-b09e585ad958",
+  "nombre": "Cuatro mil | 4000 MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "84f56933-382d-452b-a639-06d49e3dc5b7",
+  "nombre": "Tanqueray | Tanqueray ROYALE | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "852df0cd-d317-45c9-8bbd-bfd0cf730b2a",
+  "nombre": "Sernova | Sernova tropical | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "856949f1-830d-4265-bbfd-65c0d58e4519",
+  "nombre": "Moe | Hacha de Cocina | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8572802e-f700-4ab2-8c0c-5a4295b4e32c",
+  "nombre": "Fabre Montmayor | H.J Fabre MALBEC MERLOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "860b8c0c-4c0a-4538-adee-561db62a6148",
+  "nombre": "Tres Plumas | Tres plumas LIMONCELLO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8686782a-ceab-471f-90b3-b95f135c1ca4",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC PETIT VERDOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "86c9ba85-0f33-453c-af5b-4ce6d9445d0a",
+  "nombre": "Encendedor | Encendedor Bencina Labrado | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "86fb5455-223f-4d5c-873a-a2bd0a9356ab",
+  "nombre": "Tonel 22 | Tonel 22 MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "874f84a3-07e5-45b9-b619-6b9a257f7e3b",
+  "nombre": "Sayri | Tabaco Sayri Clásico | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "88cbc3d1-9573-4ba8-8633-76bad3fca816",
+  "nombre": "Andes | Andes RUBIA RETORNABLE | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "895255af-1a8e-4878-8217-d626652b1a45",
+  "nombre": "Los bocheros | Los bocheros CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "89628f3a-77b3-402d-92ae-0680942f045e",
+  "nombre": "Jack Daniel's | Jack Daniel's Fire Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8a7ec57e-ec33-4bec-9c99-fe9c8e3499cf",
+  "nombre": "Ejes | Ejes MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8b148ac9-af50-4304-a777-0a43d9d6a786",
+  "nombre": "Moe | Simonassi Cabernet Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8b79dbd1-1d67-4fbe-b894-f6f6fe846226",
+  "nombre": "Palermo | Set 4 Vasos Palermo | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8b7ddec6-2bdb-4c93-8bef-d2f49487589b",
+  "nombre": "San Felipe | San Felipe Caja 3L | 3000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8bc4c1e5-d9a2-4fd6-84b9-3e887a73d951",
+  "nombre": "Chacabuco | Chacabuco ROSÉ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8c0d348d-8983-4e60-b59e-91954d6b7823",
+  "nombre": "Civit 757 | Civit 757 cabernet franc 2020 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8c317aa5-953c-4d39-af43-599921f01309",
+  "nombre": "Tres Plumas | Tres plumas cafe al coñac | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8c3f13ed-0e7e-44a8-ba34-dfca7b842f5b",
+  "nombre": "Andes | Andes Roja cajon | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8cd55074-4afc-4039-8172-1957c2e32ec6",
+  "nombre": "DF | DF SILVER | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8d5564e4-8236-4b67-a704-90cf9c50b38c",
+  "nombre": "Fireball | Fireball 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8d96905f-f794-4d83-bf61-616e5d0bfa42",
+  "nombre": "Moe | Estuche Champagne Negro x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8de34803-909d-4a51-b803-b023f0532d57",
+  "nombre": "Conejo Verde | Conejo Verde Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8ea5ea5c-5429-4a62-bced-28630e5a3109",
+  "nombre": "Tía María | Tía María Café 750cc | 690ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8f230048-0c42-4ce8-8173-b1668f2799b6",
+  "nombre": "Fuego Blanco | Fuego Blanco NATURE CHARDONNAY | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8f6120c5-07c3-432a-ad05-e94ac9a4b445",
+  "nombre": "Heraclito | Heraclito 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "8fab3866-2aa6-4f37-b8b1-4f0f32327c2b",
+  "nombre": "Monteagrelo | Monteagrelo Bressia CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "90d25ec5-eae6-4c81-baf6-805094d8b81e",
+  "nombre": "Familia Gascon | ESTUCHE Familia Gascon Roble Malbec | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9269839c-208a-4a3a-8295-de925a068809",
+  "nombre": "Las Perdices | BAG IN BOX partridge malbec | 3l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "927aa31c-5f4d-476f-bc51-757dbe633ea6",
+  "nombre": "1 de Agosto | 1 de Agosto Caña 930cc | 930ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9281f6bb-c153-45ee-8e84-4eebf8fdf4bc",
+  "nombre": "Moe | Estuche Colibri Negro x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "92fc3cc2-91e3-4b7e-809f-61c58616177d",
+  "nombre": "Privado | Privado Oasis Sur MALBEC TANNAT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "93086dbd-72ec-4e53-b6fa-fe56ccc6f81e",
+  "nombre": "Cuatro mil | 4000 PETIT VERDOT etiqueta dorada | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9332350d-7d3a-4a78-8cb0-28bb654bdc52",
+  "nombre": "Aguijón de Abeja | Aguijón de Abeja CABERNET FRANC 2023 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "934966b5-cd32-45ba-9533-6bf3dcf358cd",
+  "nombre": "Restinga | Restinga Edición Limitada 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "93e4822b-b514-49dd-9868-0b199dabaeb6",
+  "nombre": "Heraclito | Heraclito botanic dry gin | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "949700a8-cfdc-43be-b419-265c4923c032",
+  "nombre": "Vittone | Fernet vittone | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "957e48dd-6e7e-4215-86c3-3415c539e91f",
+  "nombre": "Don David | Don David Caja 3L | 3000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "959bd34b-0678-482c-a341-368926276bc2",
+  "nombre": "Moe | Cuchillo Santoku 17cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "95a87065-6f21-46c9-bf7f-7c28e8fa3f7b",
+  "nombre": "Sumaj tika | Sumaj tika malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "962a1de6-43a7-4f94-b36c-67ddef17156b",
+  "nombre": "Singleton | The Singleton 18 YEARS | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "96c01dd6-0b18-466a-bc28-0a47b828f5b6",
+  "nombre": "Nuvo | Nuvo 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9768e829-8b40-495e-8a3c-81bc23d4ca5e",
+  "nombre": "J&B | J&B 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "979ca375-6dee-4d27-945a-4ce41832f800",
+  "nombre": "Salentein | ESTUCHE Salentein Extra Brut | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "97cc1350-8977-41df-bb5a-e743061b6c92",
+  "nombre": "Jack Daniel's | Jack Daniels 700ml | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "97d42ba9-6a9b-4529-8749-7fc5e2944712",
+  "nombre": "Amansado | Amansado CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "985f6cff-0071-481d-8b17-ebbe96ae3daa",
+  "nombre": "Jim Beam | Jim Beam Honey 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "98603503-e6ff-4890-a91f-d335fcfa9b64",
+  "nombre": "Dante robino | Nave Robino BLEND DE TINTAS | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "99030877-7153-46aa-9de1-07426d2b685c",
+  "nombre": "Lay's | Lays SAL MARINA | 85g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "990bae3a-8bf9-4a39-8d5f-291d482ce08a",
+  "nombre": "Patagonia | Patagonia Isidra | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9979d621-dd1a-4959-809e-f26042158389",
+  "nombre": "Cestari | Fernet Cestari 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "99c9258b-9810-4bf8-a792-6d12d4efd730",
+  "nombre": "Mix | Mix Caribe sin Maní | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9a25ce0d-e838-45ab-9608-1c0157b97d4c",
+  "nombre": "American Club | American Club | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9a7777f2-7f1d-4d99-8b79-6f558dd4f3ce",
+  "nombre": "Tres Plumas | Tres plumas triple sec | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9ad543b4-27c8-4b61-a712-27f74ffcd973",
+  "nombre": "Patagonia Exq | Pate de trucha c/ alpacarras | 90g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9ae5ac1f-49a5-46e5-91cf-b889f66cc29f",
+  "nombre": "Manitou | Tabaco Manitou Virginia Gold | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9b2de25f-bf11-4b90-9b19-5fa0c0365a27",
+  "nombre": "Moe | Cuchillo Aspa de Ciervo 14cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9b9492d5-b760-44bb-a65f-9e9a05fdd499",
+  "nombre": "Peñón Águila | Peñón Águila Wald Bierd Lata 473cc | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9c05c61c-57bf-4d68-a454-aa706d211487",
+  "nombre": "Mac Barren | Tabaco Mac Barren #01 Original | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9c91c6b5-398f-491b-b354-8a2cda148131",
+  "nombre": "Los Lube | Provoleta | 100g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9cc7542f-3aec-4bcc-85fb-da293ced0745",
+  "nombre": "Aristides | ESTUCHE Aristides PARTIDA UNICA | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9d259e7e-4480-4f98-9524-24205eb273b9",
+  "nombre": "Absolut | Absolut watermelon | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9dbfd388-0b83-4eef-8bb6-778116480f49",
+  "nombre": "San Vicente | San Vicente 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9f304bc6-78ed-4c7d-ae11-5f88b5ee34cb",
+  "nombre": "Moe | Cuchillo Santoku 20cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9f9b3654-500b-4731-a72a-3cac19f7cc46",
+  "nombre": "Moe | Juego Asador 14cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9fa41ee3-a0be-4f3c-a7c2-06c8126d4d57",
+  "nombre": "Ampakama | Ampakama CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "9fed395c-e344-442e-bdd3-7cbdcc430c64",
+  "nombre": "Moe | Cuchillo Filetero 12cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a05c0bbc-9b3a-4a9c-86ff-a8ffce00c3e7",
+  "nombre": "Chivas Regal | Chivas Regal 12 Años Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a0942270-4f23-45a9-a62b-3725ad086d42",
+  "nombre": "Bacardí | Bacardi carta oro | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a0c6f86b-94de-49ab-bbc9-71acf598e7c1",
+  "nombre": "Pasaron Cosas | Pasaron cosas DOUBLE COLOR | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a14d0d27-c8cd-4597-b439-b289b29a29c0",
+  "nombre": "Black dog | Black dog MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a266e5e7-07ae-447f-91fc-c53c91181cc9",
+  "nombre": "yuyeta | Vermut yuyeta | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a288cca3-e5ec-4ffb-911d-b453d3d80b5e",
+  "nombre": "Moe | Pasas de Uva Morenas | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a2c5dc18-d7e5-4ac9-a078-62332f45fd03",
+  "nombre": "Saint Felicien | Saint Felicien Pinot 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a313d307-b7ae-41b7-bdf3-3cd4e246bbd0",
+  "nombre": "Falasco | Fausto MALBEC CABERNET FRANC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a3b847f7-485e-463b-8458-03f4e30b3ebf",
+  "nombre": "Buhero Negro | Buhero negro MANDARINA Y POMELO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a4bcf2b5-a241-4f9e-a14e-456c4477b4b8",
+  "nombre": "Merle | Merle Orange 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a4cc11b0-34c3-4ae9-aa2b-842f2a4ec404",
+  "nombre": "Sayri | Tabaco Sayri Negro | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a5002326-c083-43ae-9bab-76c3c5d52aa8",
+  "nombre": "Bacardí | Bacardi gold | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a5c6253b-32e1-487d-999c-74d2f8a29c76",
+  "nombre": "Familia Martinez Croce | Familia Martinez MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a7029b2f-ff92-4fc7-b91a-f713ab6e485e",
+  "nombre": "La Scala | La Scala ROSA MOSQUETA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a703b4b0-4b8f-45ee-9b09-3b045f754b39",
+  "nombre": "Moe | Estuche Whisky x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a72e7171-0a47-4c6f-9be7-8f06471f9c99",
+  "nombre": "Aristides | ESTUCHE Aristides MALBEC | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a81136ce-4141-453a-af1f-3f7c9e26a9ae",
+  "nombre": "Flor de caña | Flor de caña añejo oro | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a87311f5-3da9-4b95-819b-345dbe45545a",
+  "nombre": "Moe | Caja Madera para Vino | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a8c6b7f6-6baa-439a-ab99-713f7823bb89",
+  "nombre": "Moe | Estuche Beercraft 680cc x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a93ee0ed-de93-47f8-aaf3-e798de21395a",
+  "nombre": "A contramano | A contramano NARANJO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a94bc52b-df7e-4c10-ab4c-b1c6ad153873",
+  "nombre": "Chivas Regal | Miniatura Chivas Regal | 50ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a99c61e1-df04-42cb-bada-508402133735",
+  "nombre": "Patridge | Partridge rosado | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "a9da1ced-bbba-4924-abb3-bfd5fede5aa5",
+  "nombre": "Jack Daniel's | Jack Daniel's Clásico 3L | 3000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "aa38a54e-9791-4f7b-be54-634e5baedc77",
+  "nombre": "Kalmar | Kalmar Negroni GIN | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "abcec0cd-163f-46fd-a5b0-c6c28be7aa56",
+  "nombre": "Argento | Pipa Madera chica | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ac68fffd-d879-4a57-b25f-958b1648a5d9",
+  "nombre": "Aconcagua | Aconcagua Lata 500cc | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ad62c7f3-ea89-4f7c-80cf-7cd321c4bd3a",
+  "nombre": "Moe | Pasas de Uva Rubias | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "adc4ca46-a668-4805-abdb-a5a50f9ab419",
+  "nombre": "Aceituna | Aceituna Rosa | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ae101757-c761-4f79-b3b8-331057de4eea",
+  "nombre": "Conejo Verde | Conejo Verde Chenin Dulce | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ae4ccc9d-0d7e-4c35-9c8c-5ba9ee3456e4",
+  "nombre": "Cuatro mil | 4000 BLACK BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "af4e62ed-94f2-4004-86d4-297d44e2dedf",
+  "nombre": "Covent | Covent 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "af95225a-b86a-40e0-809b-bc02aed9ebce",
+  "nombre": "Finca Leternitat | Leternitat CABERNET SAUVIGNON RESERVA 2021 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b012676f-aa1b-4a8e-bec6-aa484ad49324",
+  "nombre": "Callejón de Brujas | Callejón de Brujas CANARÍ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b01bb4e9-b671-4bbb-ad56-06395b5f95dc",
+  "nombre": "Stella Artois | Stella Artois Sin Alcohol Porrón 330cc | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b067ca23-5cde-435b-a767-95e4796ae06c",
+  "nombre": "Reserva de los Andes | Reserva de los Andes MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b0697685-62e8-451d-b027-0438336fd695",
+  "nombre": "MG | MG ORIGINAL | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b0a455c4-bf85-46f9-a2af-a5b4c6407515",
+  "nombre": "Trumpeter | ESTUCHE Trumpeter Malbec 1.5lts | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b1f6d4a5-ea77-43d8-b9da-8347c1ffa154",
+  "nombre": "Sur de los Andes | SUR DE LOS ANDES CANASTA | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b21a9ec3-9681-43f3-9922-e3632ec79efd",
+  "nombre": "Pioneer | Pioneer Petaca ETIQUETA NEGRA | 200ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b26e9a9d-98d4-4ead-9cf4-4d3966e15700",
+  "nombre": "Zaha | Zaha MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b32b361d-a8ce-46d4-b0cb-71dff719493e",
+  "nombre": "Salentein | Salentein Blanc de Blancs BRUT NATURE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b360e7b2-e265-4c27-a945-7903f5307192",
+  "nombre": "Indómito | Indomito MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b3a0b43b-7732-4d1a-8ded-40808cb147cc",
+  "nombre": "CAZALIS | Cazalis leger | 950ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b3df2ab7-ae5a-41e9-8de0-efd369f684c7",
+  "nombre": "Fuego Negro | Fuego negro Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b480fefb-57be-418f-808d-c95a4d7dc766",
+  "nombre": "Encendedor | Encendedor Lata Plateada | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b4a1147e-274b-40d7-8168-7a02b3233fef",
+  "nombre": "Cordillera | Cordillera blueberry | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b662929c-9d28-4f4e-a902-3d462212c26b",
+  "nombre": "Amarula | Amarula Raspberry 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b66c5cf8-fc65-4e57-969c-b21d9b46b71f",
+  "nombre": "Fuego Blanco | Fuego Blanco MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b69d159d-360a-49e7-afd8-1e35ad8af058",
+  "nombre": "Monster | Monster MANGO LOCO | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b6f1c699-573e-4bd6-ac9e-e64591b2fc09",
+  "nombre": "Damonjag | Damonjag | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b6f525cf-32d9-4571-aab3-6e7c63659f13",
+  "nombre": "Saccani | Sidra 1930 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b7b3d59a-864b-4eba-b48a-4d27b766b6c9",
+  "nombre": "Monster | Monster Ultra Watermelon | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b8b3859c-6380-426d-925e-d38aa872e285",
+  "nombre": "Phillies | Phillies Original | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b8c24b0c-21fe-4f3c-938c-6235169eb2b1",
+  "nombre": "Karamel cream | Karamel cream | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b93ff5ab-ec9e-4850-a794-9e5592a6b4d0",
+  "nombre": "Amansado | Amansado pedro ximenez | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b95043fb-a33a-43b1-b364-6855d09b674b",
+  "nombre": "Moe | Decantador | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b9884b2a-253f-494d-837e-d34854ce3f19",
+  "nombre": "Carpano | Carpano bianco | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b9c778cc-5e90-458f-8ba5-ba1f3385c357",
+  "nombre": "Chivas Regal | Chivas Regal Extra 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "b9d1845c-78f6-486e-a8bf-dfaf94917a43",
+  "nombre": "Martini | Martini ROSSO | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "badfe506-74d3-4b9b-93c5-de1005a992e4",
+  "nombre": "Le Tribute | Le tribute DURANGO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "bba1c987-73fa-4d6f-bb96-5580392c281c",
+  "nombre": "Heredero | Heredero London Dry 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "be1043f2-377d-474c-a36e-12cea22fa569",
+  "nombre": "Chivas Regal | Chivas Regal 12 Años 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "bec66e86-acbd-430f-b9b7-161e7108c495",
+  "nombre": "pietro marini | Pietro Marini CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "bec6b28c-8461-493f-866b-9cb35689d0c8",
+  "nombre": "Absolut | Absolut Mango | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "bf08e845-7aec-447f-b286-a2fcbf11bd3a",
+  "nombre": "Villiger | Villiger DULCES | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "bfe330c0-0af5-418f-aee9-e1d11d25c254",
+  "nombre": "Sur de los Andes | Sur de los Andes ROSÉ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c0fbe899-2e96-4df2-befb-6f69300f5b7c",
+  "nombre": "Altos Las Hormigas | Alto Las Hormigas TINTO 750 ML | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c16575c9-7bfe-4290-94bc-f80f2989c6fe",
+  "nombre": "Finca Leternitat | Leternitat CABERNET FRANC RESERVA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c21059a2-1c99-4f9a-b936-589e5f573d59",
+  "nombre": "DF | DF CHILANGOS blanco | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c222bb31-8169-4959-af8a-e4485bd8230f",
+  "nombre": "Coco Bongo | Coco bongo MELON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c27d5c86-15f1-407c-bdc3-18378e92e3aa",
+  "nombre": "Moe | Estuche Chops x4 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c297b441-0774-4588-a7af-472a3e7c94cb",
+  "nombre": "Antonia Ginard | Antonia Ginard MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c342fb66-8580-4791-a113-1747ce41992c",
+  "nombre": "La Scala | La Scala CHOCOLATE BLANCO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c3836856-d561-4947-b67e-e8f9ec91c4e4",
+  "nombre": "Cuatro mil | 4000 BLANCO BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c3a136f9-c206-437d-8cbf-6b589bf07a9b",
+  "nombre": "Etchart Privado | Etchart Privado TORRONTES | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c4515bb4-4850-4d2f-8d8b-fd588c853357",
+  "nombre": "Gaukler | Vaso Gaukler | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c45bdfc3-b4f9-42f4-8f15-3c41c7eb507f",
+  "nombre": "Don David | Don David MALBEC ESTUCHE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c4642c21-3e32-4971-94dd-d8f819908b33",
+  "nombre": "Domiciano | Mistela Domiciano MOSCATEL TORRONTÉS | 500ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c4cdf6ff-c024-4fb5-9657-2a684afcd27b",
+  "nombre": "Moe | Estuche Fernet Blanco x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c503c11e-2fb7-4d2e-b1d9-71c688db5dc1",
+  "nombre": "Branca | Miniatura Fernet Branca | 5ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c533cbcb-f110-4c9a-bb42-464d525a3fbb",
+  "nombre": "Red Field | Tabaco Red Field 12 Virginia | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c6fee47d-1855-41ac-aeb7-a0127957a88d",
+  "nombre": "Alma telteca | Alma telteca RED BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c7564321-fc3c-49a9-b9f2-95f5031604fc",
+  "nombre": "Aceituna | Aceitunas en rodajas BORDI | 330g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c7c7e17a-aac3-41cd-8752-70272acf1f7f",
+  "nombre": "Moe | Punto ar Soleil Malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c7eb0251-b095-4196-85cf-155d98b66f6a",
+  "nombre": "4000 | 4000 CABERNET SAUVIGNON etiqueta dorada | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c83c1698-b108-4b87-902e-bd0a88022c9d",
+  "nombre": "Ciroc | Ciroc 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c868f222-c43c-4366-9368-763bb9e188c6",
+  "nombre": "Cosecha Tardía | Cosecha Tardía Dulce 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c8dcd9b0-594f-49e8-8d86-a200727de6ad",
+  "nombre": "Aconcagua | Aconcagua Verde (Lima) 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c997ec75-0626-4a6c-8cb8-639d174b90ad",
+  "nombre": "Coti sorokin | Vanthra BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c9a1099e-05c6-4f5e-884b-44088adc31d2",
+  "nombre": "The Mula | The Mula Clásica Wheat 1L | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "c9c4ddb7-0a6e-4c98-b747-f0f54f6bd658",
+  "nombre": "Johnnie Walker | Johnnie Walker Green Label 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ca299ed3-5112-4059-aec3-18672edfde30",
+  "nombre": "Tres Plumas | Tres plumas chocolate | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cac32b44-c5ae-421a-b796-ea4697ff0ab9",
+  "nombre": "Faxe | Faxe Premium Lata 1L | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb01d3c1-ec8e-4444-8a59-310ee332df80",
+  "nombre": "Grey Goose | Grey Goose 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb453afc-7f3f-49f7-8427-9fca3ed94301",
+  "nombre": "Toneles | Tonel 14 chardonnay 2018 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb48e94e-0af7-4c8b-a230-c52d2284912e",
+  "nombre": "Sur | Sur NARANJA | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb5d2b5b-2d5e-469f-bb41-b03bae754dc6",
+  "nombre": "Santa Julia | Santa Julia Lata 269cc | 269ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb68b561-47fc-4a84-bdce-d9682bae60d5",
+  "nombre": "Moe | Estuche Fernet Negro x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cb728576-9e7a-47e1-b367-b7c4ea436632",
+  "nombre": "Moe | Estuche Colibri Negro x1 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cbbe8bf8-ed72-43d7-b1ef-c255453f48dd",
+  "nombre": "Moe | Set Asador cuchillo y tenedor | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cca550e7-27ff-42d2-8d50-4563211e5b48",
+  "nombre": "Moe | Petaca 7oz | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ccb0a68f-a359-4705-8ba9-c789bd357503",
+  "nombre": "Amado | Amado SYRAH ROSÉ DULCE NATURAL | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ccee791b-a402-4b5e-bdc3-9bcd9c913216",
+  "nombre": "Clae | Gas Clae 246g | 246g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cd81d1ef-e51e-4d5e-8f77-9c023e2cbb00",
+  "nombre": "Jack Daniel's | Jack Daniel's Honey 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cde360d8-b7da-46ad-97b4-cf459941d570",
+  "nombre": "Moe | Cuchillo Filetero 20cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ce43e38e-01d6-41d0-a828-75a4f15eb217",
+  "nombre": "Sernova | Sernova Caribbean Blend | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ce4d34a6-7809-4960-992a-73660222130e",
+  "nombre": "Corona | Estuche Corona Frapera+Destapador+Tabla | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "cfa1c926-d0a5-46f7-bb93-71f371aab5ad",
+  "nombre": "Finca Gabriel | Finca Gabriel MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d049c09a-a337-418d-a57e-cb012489d0c0",
+  "nombre": "Sinergia | Sinergia ROSADO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d0590211-1e82-4473-9f35-1a3ed328d359",
+  "nombre": "Borghetti | Borghetti cafe | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d0a69671-0459-4dad-9caa-3ed90f336793",
+  "nombre": "Rona | Vaso Licor RONA | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d0c1cf88-8553-4f44-8adf-537a9831eee3",
+  "nombre": "Callia | Callia CRIOLLA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d1544af6-71d8-43ff-8537-cca0414ec66b",
+  "nombre": "Fabre Montmayor | Fabre M Reserva CABERNET S 2019 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d15d183e-df40-4e66-8823-df9d1a46545a",
+  "nombre": "Bulldog | ESTUCHE Bull Dog Copa | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d2232039-fcc4-4ba8-ad47-73562d4b2e09",
+  "nombre": "Los bocheros | Los bocheros malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d286abae-cbc4-4160-be96-e32fb2d26c46",
+  "nombre": "A contramano | A Contramano BLANCO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d442ea4f-7461-4c12-b828-13cc678f71a6",
+  "nombre": "Bondades | Bondades CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d53c347e-2edf-417b-b0e9-c5b79e3509f3",
+  "nombre": "Fabre Montmayor | H.J Fabre MALBEC CABERNET FRANC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d55a7150-848c-4d44-bdc4-dc422a74a8c2",
+  "nombre": "Pastizal | Pastizal London Dry 375cc | 375ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d55ed69f-65ec-4540-be6e-226e8b6fb878",
+  "nombre": "Marcelo Pelleriti | Pink Flood ROSÉ | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d5af795b-dcb4-4b08-a9d0-5feca57b6e1b",
+  "nombre": "Argentina Wild | Argentina Wild 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d61e8371-fa25-487f-9fb1-1a6e7f3c227e",
+  "nombre": "Moe | Estuche Mengus x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d62383b9-d3b9-4741-9b51-f3dbb45b0d3e",
+  "nombre": "Jack Daniel's | Jack Daniel's Apple Litro | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d66bcd19-e249-4346-85a5-bbb979f20ab1",
+  "nombre": "Fabre Montmayor | Fabre M RESERVA MALBEC 2019 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d6d6307d-d23b-44fe-b829-a1afa64e7b32",
+  "nombre": "Chateau subsonico | Chateau subsonico MALBEC CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d78512d0-143b-4923-bffc-c56af12a3310",
+  "nombre": "Merken | Picante Ahumado MERKEN | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d8359fe7-1f1e-4666-b6f6-7bc83e156e2a",
+  "nombre": "Bulleit | Bulleit Bourbon 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d85e4c27-7cfd-4da5-944c-20641aab2225",
+  "nombre": "Grant's | Grant's 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d911320f-a400-4804-90af-fff3658e06eb",
+  "nombre": "Desterrado | Desterrado BLEND N3 | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d99e20c7-e356-40cd-af06-fc1483ee9460",
+  "nombre": "Legui | Legui | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "d9ea7c43-ddd5-4640-aa9c-0744534bc0ac",
+  "nombre": "Moe | Estuche Strix Negro x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "da683bb1-3e4d-42e7-927a-c18e1377da29",
+  "nombre": "Moe | Cuchillo Aspa de Cievo 20cm | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dad98141-541e-4114-ab44-396b681c51a1",
+  "nombre": "Aceite de Oliva | Aceite de Oliva 1L | 1000ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "db5546d1-3ce1-48df-89b9-44111e622aa0",
+  "nombre": "Red Field | Tabaco Red Field 4 American | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dbfb3007-7b62-44f4-a933-f0889385ebe2",
+  "nombre": "Phillies | Phillies TITAN COGNAC | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dc31cf93-652b-4589-b34f-a718a0ce4b4c",
+  "nombre": "Aristides | Aristides AMISTELADO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dd383518-6825-425d-a14f-df0880980c2f",
+  "nombre": "Moe | Petaca 8oz | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dd906f01-488f-434f-bf86-4de4da40d693",
+  "nombre": "Alzamora | Alzamora Malbec 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ddb8fe77-560c-4250-8c10-81f29c7dcf4a",
+  "nombre": "Velho Barreiro | Velho barreiro gold | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dde236b4-d553-4a28-8129-fb82731397af",
+  "nombre": "King Edward | King Edward | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ddf67ed5-1bd2-4590-bf5e-ff480eaa2b35",
+  "nombre": "Plan B | Siempre Tengo un Plan B ROSÉ MALBEC PINOT NOIRE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "de1bd9a7-5e10-4d79-b7a4-9151e2520111",
+  "nombre": "Blu Spirito | Blu SPIRITO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "de274447-815a-41b2-9bfe-1cc6adf4c8db",
+  "nombre": "Argento | Tabaco Argento Pipa Duo N°7 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "de7f96fa-e16a-4233-805f-17830aba5a5d",
+  "nombre": "Moe | Estuche Colibri Transparente x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "df0da25c-d69f-43b9-9660-0e3bfcd15613",
+  "nombre": "La Puerta | La Puerta MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "dfd68a69-d17e-4a07-8485-c96eb6092cb3",
+  "nombre": "Label 5 | Label 5 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e04b5f68-6b25-486a-b29d-8807a13d8c68",
+  "nombre": "Argento | Tabaco Argento Pipa Natural N°3 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e0b0033b-7387-483b-8f24-c4b691717173",
+  "nombre": "Macallan | Macallan 12 years | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e2040999-8f1b-428a-9cae-51f93bd60bec",
+  "nombre": "Argento | Tabaco Argento Manzana #52 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e252b046-8d1a-42b4-8492-33fae1cd98d1",
+  "nombre": "Corona | Conservadora Corona | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e3698f0d-000c-4f55-9f46-ce73ef394f59",
+  "nombre": "Fabre Montmayor | Fabre montmayor GRAN RESERVA MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e3e36915-4cc0-49ee-b99c-7f2e159fd646",
+  "nombre": "4 Gatos locos | 4 Gatos locos MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e53c0711-c67e-4c3f-9418-6764beeeaea0",
+  "nombre": "La tou turne | La tour turne ROJO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e5826f16-957f-4538-b655-f977d1db7ad4",
+  "nombre": "Bar pubs | Bar pus FRUTILLA | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e5ca5c61-e45c-4d13-9075-8928892af4e1",
+  "nombre": "Dada | Dada malbec cabernet | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e6589dc1-e9d3-4474-9bb9-73a5be247d1c",
+  "nombre": "Los Lube | Queso Reggianito | 100g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e71cac89-ff56-485f-9650-18012ac7032c",
+  "nombre": "Corona | Corona 0.0 caja x24 | 330ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e77571f0-d855-4632-8bd2-6fc7afc49cc4",
+  "nombre": "Vanthra | Vanthra BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e8e7c342-a3f0-4426-a5dd-e43469eac366",
+  "nombre": "Cocoliche | Cocoliche Cabernet Sauvignon 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e8ededa3-40ce-451f-beee-3102e3cbdf7d",
+  "nombre": "Salentein | Salentein primus MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e91c834a-990c-4e03-a0f5-de1593aad468",
+  "nombre": "Jorge Rubio | Marginal JR | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "e9487ab8-c3b5-44f4-93e6-32c74db38ac8",
+  "nombre": "renaissance | Renaissance extra brut | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ea9c2ea8-5b5f-421a-adaa-c9e67823bcda",
+  "nombre": "Penitente | Penitente MALBEC CABERNET FRAN | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eaa148c7-0ce9-47e6-a322-2f7a0872b2d0",
+  "nombre": "Achaval Ferrer | Achaval ferrer CABERNET SAUVIGNON | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ead8f903-ed3e-4bb7-a8ab-2d96c8480864",
+  "nombre": "Finca Gabriel | Finca Gabriel CHARDONNAY | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eafe3bdb-8a97-460c-b41e-ed563f4362c5",
+  "nombre": "Cagnoli | Mortadela Cagnoli | 200g",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eb1dc5d2-3b25-4720-8732-117663b7df81",
+  "nombre": "Argentina Wild | Argentina Wild Flores Salvajes 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eb38ba95-d1dd-4870-baee-7cc8a5bf000d",
+  "nombre": "Tres Plumas | Tres plumas manzana | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eb5aa628-f2c5-457b-b5f4-f2fe1b7497ef",
+  "nombre": "Aristides | Aristides MERLOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eb7b9520-e96e-4e83-b7e0-06c446fed815",
+  "nombre": "Encendedor | Encendedor Soplete | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ec424c4e-441a-48ff-964f-23133fa6f07f",
+  "nombre": "La Scala | La Scala CORAZON NEGRO | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "eca0006b-7a34-47fb-b691-7e39422dabb8",
+  "nombre": "Phillies | Phillies ORIGINAL | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ed0a6f6e-ef6c-4afd-9af6-31d23136f874",
+  "nombre": "DF | DF CHILLANGOS dorado | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ed129b79-239c-466c-90ff-f8fa37c0459c",
+  "nombre": "Tres Plumas | Tres plumas BANANA | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ed6edf9f-0227-465b-b51a-9813c90289f0",
+  "nombre": "Old Parr | Old Parr 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "edc41b42-d34a-4d8b-835b-8efac0185290",
+  "nombre": "Pokhara | Pokhara CABERNET MERLOT | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ee28f3ae-cf6e-410c-ae2f-353e3ff7ed34",
+  "nombre": "Santa Julia | Tintillo MALBEC BONARDA | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "ef093087-1ef1-44aa-8658-90bd09e27cc3",
+  "nombre": "Ron Rico | Ron Rico Dorado | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f0994b1a-0372-4257-a2b3-5557614ff60c",
+  "nombre": "The Mula | Set 3 vasos THE MULA | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f0b8cec2-40d3-49f2-9d15-840f25659995",
+  "nombre": "Argento | Tabaco Argento Café a la Crema #56 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f23fbfe9-318e-43c0-9731-8ae3bfb59f17",
+  "nombre": "Red Bull | Red Bull GREEN Fruta Dragon | 250ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f2712ee1-b940-4328-a2c5-ceffb4488ce1",
+  "nombre": "Coca-Cola | Fanta LATA 354 | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f2cdebbf-a229-4e68-9285-0c3c70343f27",
+  "nombre": "Uma | Uma BLEND | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f3572b16-a757-4806-ac23-985f6658a6e5",
+  "nombre": "Aguijón de Abeja | ESTUCHE Aguijon de Abeja | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f3ab7deb-7b90-43a2-a029-ba2632cb5044",
+  "nombre": "Herencia | Herencia Malbec perfumado | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f466a2ec-dee7-4a21-b621-8060c9a48017",
+  "nombre": "Cafayate | Cafayate MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f5821995-ca82-4dfb-beac-f2d071326dce",
+  "nombre": "Nieto Senetiner | Nieto senetiner BRUT NATURE GRAND CUVEE | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f61cce58-7347-47e7-8ad5-4f6d69b78212",
+  "nombre": "Peñón Águila | Peñón Águila October Lata 473cc | 473ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f6bf8d49-d604-4de4-a5fe-c4558dea21a7",
+  "nombre": "Moe | Estuche Chops x2 | 100ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f6e74727-2bd5-463b-9f93-e06fe645c439",
+  "nombre": "Mosquita Muerta | Mosquita Muerta Black BLEND DE CABERNET | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f76d3387-584a-4008-b8ed-6e79fdc104c4",
+  "nombre": "Bar pubs | Bar pubs BLUE CURACAO | 1l",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f795d1f5-37b2-4469-8ebe-87d6f30c81ac",
+  "nombre": "Cafayate | Cafayate RESERVA MALBEC | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f7a7eea3-e742-4167-b057-24bd62a78340",
+  "nombre": "Toneles | Tonel 14 malbec | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f8eb406f-87df-4bde-9d63-095a19345d0c",
+  "nombre": "Merle | Merle River Citric | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f923a77a-ade0-4bc1-b896-448c872b17c1",
+  "nombre": "Villiger | Villiger Black Fuertes | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f98c0c02-26c9-4253-bc9f-e7d3c4c38e85",
+  "nombre": "Heraclito | Heraclito 40 Botánicos 750cc | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "f9eb584f-f8cd-4966-afd4-064f3fb83a9e",
+  "nombre": "Sin marca | Botella Cristal 1L | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fab06ba5-93e2-4985-b3ba-a754e3ea2983",
+  "nombre": "Hendrick's | Hendricks | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fb87720f-8020-4d07-96f2-42ba9224ebf2",
+  "nombre": "Encendedor | Encendedor Bencina Color | 1un",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fc68162a-c9fe-4b60-919b-9c1ee40b5177",
+  "nombre": "Tres Plumas | Tres Plumas BLUE CURACAO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fc831373-69c5-47cf-b522-4d2f5a593f8d",
+  "nombre": "Cusenier | Cusenier HUEVO | 700ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fcb78682-b199-4e82-9656-e47fc1f25c42",
+  "nombre": "Terrier | Terrier WILD | 750ml",
+  "vendidas": 0
+ },
+ {
+  "skuId": "fda6bde6-a154-4a71-ab59-f767fe2c6ebb",
+  "nombre": "Tute | Tute MALBEC | 750ml",
+  "vendidas": 0
+ }
+]
