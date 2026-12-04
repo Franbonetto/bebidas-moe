@@ -39,7 +39,7 @@ Dos ideas diferenciales elegidas por el dueño: **"Fría en tu puerta"** (envío
 - Retornables (envases con depósito) quedan fuera de la web hasta decidir cómo se venden.
 - Lo que figura sin stock no se puede pedir. No se muestran cantidades exactas de stock.
 - Español rioplatense en toda la interfaz ("vos", "pedí", "tenés").
-- La tienda tiene `robots: noindex` hasta el lanzamiento.
+- La tienda es indexable (desde 2026-12-04). Checkout y seguimiento de pedido llevan `robots: noindex`: tienen datos personales.
 
 ## Brand Commitments
 

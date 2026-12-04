@@ -10,7 +10,7 @@ import { SeguimientoRefresco } from "../../../_components/seguimiento-refresco";
 // El estado cambia desde el POS: esta página nunca se cachea.
 export const dynamic = "force-dynamic";
 
-export const metadata = { title: "Seguimiento de tu pedido" };
+export const metadata = { title: "Seguimiento de tu pedido", robots: { index: false, follow: false } };
 
 const PASOS = {
   envio: [

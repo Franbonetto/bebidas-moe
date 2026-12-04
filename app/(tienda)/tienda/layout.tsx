@@ -23,9 +23,8 @@ const ui = Geist({
 // Tienda online pública de Bebidas Moe. Vive en /tienda dentro del mismo
 // proyecto que el sistema interno pero no comparte nada de su pantalla: ni
 // sidebar, ni login (proxy.ts la deja pasar sin sesión).
-//
-// Mientras la tienda no esté lanzada, que ningún buscador la indexe. Al
-// lanzarla se saca el `robots`.
+// Las páginas con datos personales del cliente (checkout, seguimiento del
+// pedido) llevan su propio `robots: noindex`.
 export const metadata: Metadata = {
   metadataBase: urlSitio(),
   title: { default: "Bebidas Moe", template: "%s · Bebidas Moe" },
@@ -37,7 +36,6 @@ export const metadata: Metadata = {
     title: "Bebidas Moe",
     description: "Bebidas en Olavarría y Laprida. Pedí online y te lo llevamos en el momento.",
   },
-  robots: { index: false, follow: false },
 };
 
 // El color de la barra del navegador en el celular acompaña a la marca.
