@@ -15,8 +15,8 @@ const GARANTIAS = [
   },
   {
     icono: IconoBilletes,
-    corto: "Pagás al recibir",
-    largo: "En efectivo, al recibir o en el local",
+    corto: "Efectivo o transferencia",
+    largo: "En efectivo al recibir, o transferís",
   },
   {
     icono: IconoSinRegistro,

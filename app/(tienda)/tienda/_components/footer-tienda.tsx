@@ -29,7 +29,8 @@ export function FooterTienda({ sucursal }: { sucursal: SucursalTienda }) {
           <h2 className="font-semibold">Cómo pedís</h2>
           <p className="mt-2 leading-relaxed text-text-2">
             Armás el pedido, lo confirmás y te lo llevamos en el momento, dentro del horario comercial. Pagás en
-            efectivo al recibir o en el local. El envío lo pagás al recibir el pedido.
+            efectivo al recibir o en el local, o por transferencia (te escribimos antes para confirmar el pedido). El
+            envío lo pagás siempre en efectivo al recibir el pedido.
           </p>
           {contacto && (
             <p className="mt-3">

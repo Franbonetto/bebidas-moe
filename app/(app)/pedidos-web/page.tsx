@@ -5,7 +5,13 @@ import { esDueno, operaSucursal } from "@/lib/permisos";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import { AutoRefresh } from "../_components/auto-refresh";
 import { PedidosWebLista } from "./_components/pedidos-web-lista";
-import type { EstadoPedidoWeb, PedidoWebFila } from "./_lib/tipos";
+import {
+  VISTAS_ACTIVAS,
+  vistaDePedido,
+  type EstadoPedidoWeb,
+  type PedidoWebFila,
+  type VistaPedidosWeb,
+} from "./_lib/tipos";
 
 const ACTIVOS: EstadoPedidoWeb[] = ["nuevo", "aceptado", "en_camino", "listo_para_retirar"];
 const TERMINADOS: EstadoPedidoWeb[] = ["entregado", "cancelado"];
@@ -25,6 +31,11 @@ type FilaDb = {
   costo_envio: number | null;
   cancelado_motivo: string | null;
   sucursal_id: string;
+  medio_pago_previsto: "efectivo" | "transferencia";
+  pago_estado: "no_aplica" | "pendiente" | "solicitado" | "recibido";
+  monto_transferencia: number | null;
+  pago_solicitado_en: string | null;
+  paga_con: number | null;
   pedidos_web_items: {
     cantidad: number;
     promocion_nombre: string | null;
@@ -71,7 +82,7 @@ export default async function PedidosWebPage({
   }
 
   const sucursal = operables.find((s) => s.id === sucursalParam) ?? operables[0];
-  const mostrando: "activos" | "terminados" = ver === "terminados" ? "terminados" : "activos";
+  const verTerminados = ver === "terminados";
 
   const desde7Dias = new Date();
   desde7Dias.setDate(desde7Dias.getDate() - 7);
@@ -82,6 +93,7 @@ export default async function PedidosWebPage({
     .select(
       `id, numero, estado, modalidad, creado_en, programado_para, nombre, telefono,
        direccion, notas, subtotal, costo_envio, cancelado_motivo, sucursal_id,
+       medio_pago_previsto, pago_estado, monto_transferencia, pago_solicitado_en, paga_con,
        pedidos_web_items (
          cantidad, promocion_nombre,
          sku:skus ( nombre, tipo_presentacion, volumen, unidad_volumen, unidades_contenidas,
@@ -90,10 +102,11 @@ export default async function PedidosWebPage({
     )
     .eq("sucursal_id", sucursal.id);
 
-  consulta =
-    mostrando === "activos"
-      ? consulta.in("estado", ACTIVOS).order("creado_en", { ascending: true })
-      : consulta.in("estado", TERMINADOS).gte("creado_en", hace7Dias).order("creado_en", { ascending: false });
+  // Siempre se traen los activos (los contadores de las pestañas los
+  // necesitan); los terminados solo cuando se los pide.
+  consulta = verTerminados
+    ? consulta.in("estado", TERMINADOS).gte("creado_en", hace7Dias).order("creado_en", { ascending: false })
+    : consulta.in("estado", ACTIVOS).order("creado_en", { ascending: true });
 
   const { data: filas } = await consulta;
 
@@ -112,6 +125,11 @@ export default async function PedidosWebPage({
     costoEnvio: p.costo_envio == null ? null : Number(p.costo_envio),
     canceladoMotivo: p.cancelado_motivo,
     sucursalId: p.sucursal_id,
+    medioPago: p.medio_pago_previsto,
+    pagoEstado: p.pago_estado,
+    montoTransferencia: p.monto_transferencia == null ? null : Number(p.monto_transferencia),
+    pagoSolicitadoEn: p.pago_solicitado_en,
+    pagaCon: p.paga_con == null ? null : Number(p.paga_con),
     items: (p.pedidos_web_items ?? []).map((i) => ({
       cantidad: i.cantidad,
       nombre: i.sku?.producto?.nombre ?? i.sku?.nombre ?? "Producto",
@@ -120,8 +138,35 @@ export default async function PedidosWebPage({
     })),
   }));
 
-  const enlace = (s: string, v: "activos" | "terminados") =>
-    `/pedidos-web?sucursal=${s}${v === "terminados" ? "&ver=terminados" : ""}`;
+  // Contadores de las pestañas. Mirando los terminados no se trajeron los
+  // activos, así que se cuentan aparte (solo dos columnas, sin items).
+  let paraContar: { estado: EstadoPedidoWeb; pagoEstado: PedidoWebFila["pagoEstado"] }[] = pedidos;
+  if (verTerminados) {
+    const { data: activos } = await supabase
+      .from("pedidos_web")
+      .select("estado, pago_estado")
+      .eq("sucursal_id", sucursal.id)
+      .in("estado", ACTIVOS);
+    paraContar = (activos ?? []).map((a) => ({
+      estado: a.estado as EstadoPedidoWeb,
+      pagoEstado: a.pago_estado as PedidoWebFila["pagoEstado"],
+    }));
+  }
+  const contadores: Record<string, number> = {};
+  for (const p of paraContar) {
+    const v = vistaDePedido(p);
+    if (v) contadores[v] = (contadores[v] ?? 0) + 1;
+  }
+
+  // Pestaña pedida; si no pidió ninguna, la primera que tenga trabajo (así la
+  // empleada abre y ve lo que le toca, no una lista vacía).
+  const pedida = VISTAS_ACTIVAS.find((v) => v.valor === ver)?.valor;
+  const vista: VistaPedidosWeb = verTerminados
+    ? "terminados"
+    : (pedida ?? VISTAS_ACTIVAS.find((v) => (contadores[v.valor] ?? 0) > 0)?.valor ?? "por_contactar");
+  const pedidosVista = verTerminados ? pedidos : pedidos.filter((p) => vistaDePedido(p) === vista);
+
+  const enlace = (s: string, v?: VistaPedidosWeb) => `/pedidos-web?sucursal=${s}${v ? `&ver=${v}` : ""}`;
 
   return (
     <div>
@@ -142,7 +187,7 @@ export default async function PedidosWebPage({
             {operables.map((s) => (
               <Link
                 key={s.id}
-                href={enlace(s.id, mostrando)}
+                href={enlace(s.id, vista)}
                 className={`rounded-[6px] border px-[10px] py-[4px] text-[12px] font-medium ${
                   s.id === sucursal.id
                     ? "border-moe bg-moe-soft text-moe"
@@ -156,31 +201,40 @@ export default async function PedidosWebPage({
         )}
       </div>
 
-      <div className="mb-3 flex gap-1 border-b border-border">
-        {(
-          [
-            ["activos", "Activos"],
-            ["terminados", "Terminados (7 días)"],
-          ] as const
-        ).map(([valor, etiqueta]) => (
-          <Link
-            key={valor}
-            href={enlace(sucursal.id, valor)}
-            className={`-mb-px border-b-2 px-3 py-2 text-[13px] font-medium ${
-              mostrando === valor ? "border-moe text-moe" : "border-transparent text-text-2 hover:text-text"
-            }`}
-          >
-            {etiqueta}
-          </Link>
-        ))}
+      {/* Pestañas con contador: cada una es "lo que me toca hacer ahora".
+          En el celular se deslizan de costado. */}
+      <div className="-mx-1 mb-3 flex gap-1 overflow-x-auto border-b border-border px-1">
+        {[...VISTAS_ACTIVAS, { valor: "terminados" as const, etiqueta: "Terminados" }].map(({ valor, etiqueta }) => {
+          const cuantos = valor === "terminados" ? 0 : (contadores[valor] ?? 0);
+          return (
+            <Link
+              key={valor}
+              href={enlace(sucursal.id, valor)}
+              className={`-mb-px flex min-h-11 shrink-0 items-center gap-1.5 border-b-2 px-3 text-[14px] font-medium ${
+                vista === valor ? "border-moe text-moe" : "border-transparent text-text-2 hover:text-text"
+              }`}
+            >
+              {etiqueta}
+              {cuantos > 0 && (
+                <span
+                  className={`rounded-full px-1.5 py-px text-[11.5px] font-semibold tabular-nums ${
+                    vista === valor ? "bg-moe text-white" : "bg-bg-2 text-text-2"
+                  }`}
+                >
+                  {cuantos}
+                </span>
+              )}
+            </Link>
+          );
+        })}
       </div>
 
       <PedidosWebLista
-        pedidos={pedidos}
+        pedidos={pedidosVista}
         sucursalNombre={sucursal.nombre}
         // El dueño mira, no opera el mostrador (mismo criterio que el POS).
         puedeOperar={!dueno}
-        mostrando={mostrando}
+        vista={vista}
       />
     </div>
   );

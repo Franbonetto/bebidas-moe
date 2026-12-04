@@ -1,5 +1,30 @@
 // Tipos de la bandeja de pedidos web (tienda online, fase 2).
 
+import type { MedioPagoWeb, PagoEstadoWeb } from "@/lib/tienda/transferencia";
+
+export type { MedioPagoWeb, PagoEstadoWeb };
+
+// Pestañas de la bandeja (2026-12-05): cada una es "lo que me toca hacer ahora".
+export type VistaPedidosWeb = "por_contactar" | "esperando_pago" | "a_preparar" | "en_camino" | "terminados";
+
+export const VISTAS_ACTIVAS: { valor: Exclude<VistaPedidosWeb, "terminados">; etiqueta: string }[] = [
+  { valor: "por_contactar", etiqueta: "Por contactar" },
+  { valor: "esperando_pago", etiqueta: "Esperando pago" },
+  { valor: "a_preparar", etiqueta: "A preparar" },
+  { valor: "en_camino", etiqueta: "En camino" },
+];
+
+// En qué pestaña vive un pedido activo.
+export function vistaDePedido(p: {
+  estado: EstadoPedidoWeb;
+  pagoEstado: PagoEstadoWeb;
+}): Exclude<VistaPedidosWeb, "terminados"> | null {
+  if (p.estado === "nuevo") return p.pagoEstado === "solicitado" ? "esperando_pago" : "por_contactar";
+  if (p.estado === "aceptado" || p.estado === "listo_para_retirar") return "a_preparar";
+  if (p.estado === "en_camino") return "en_camino";
+  return null;
+}
+
 export type EstadoPedidoWeb =
   | "nuevo"
   | "aceptado"
@@ -44,6 +69,13 @@ export type PedidoWebFila = {
   costoEnvio: number | null;
   canceladoMotivo: string | null;
   sucursalId: string;
+  medioPago: MedioPagoWeb;
+  pagoEstado: PagoEstadoWeb;
+  // Lo que se le pidió transferir (null hasta que se pide).
+  montoTransferencia: number | null;
+  pagoSolicitadoEn: string | null;
+  // Solo efectivo: con cuánto va a pagar (para llevar vuelto). Opcional.
+  pagaCon: number | null;
   items: { cantidad: number; nombre: string; presentacion: string | null; promocionNombre: string | null }[];
 };
 
@@ -60,5 +92,8 @@ export type PedidoWebPos = {
   modalidad: "envio" | "retiro";
   // Lo que vio el cliente en la web (productos, sin envío).
   totalWeb: number;
+  medioPago: MedioPagoWeb;
+  // Solo efectivo: con cuánto va a pagar. Se muestra para llevar el vuelto.
+  pagaCon: number | null;
   lineas: { skuId: string; cantidad: number }[];
 };

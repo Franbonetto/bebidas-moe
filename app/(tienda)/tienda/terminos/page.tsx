@@ -63,12 +63,18 @@ export default async function TerminosPage() {
           precios.
         </p>
         <p>
-          Se paga <strong>al recibir el pedido o en el local</strong>; por ahora no se paga online. El precio que ves
-          como &ldquo;efectivo&rdquo; y las promociones valen <strong>pagando en efectivo</strong>, con billete en mano.
-          Si pagás con otro medio (débito, crédito, transferencia o QR) se cobra el precio de lista.
+          Podés pagar en <strong>efectivo</strong>, al recibir el pedido o en el local, o por{" "}
+          <strong>transferencia</strong>; no se paga online dentro de la página. El precio que ves como
+          &ldquo;efectivo&rdquo; y las promociones valen <strong>pagando en efectivo</strong>, con billete en mano. Con
+          transferencia se cobra el precio de lista.
         </p>
         <p>
-          El <strong>envío lo pagás vos al recibir</strong>, directamente al repartidor. No tiene un monto fijo: depende
+          Si elegís transferencia, <strong>no transferís al hacer el pedido</strong>: primero te escribimos por WhatsApp
+          para confirmar que tenemos todo lo que pediste y recién ahí te pasamos los datos y el monto. El pedido se
+          prepara cuando verificamos que entró el pago.
+        </p>
+        <p>
+          El <strong>envío lo pagás vos al recibir</strong>, en efectivo y directamente al repartidor (nunca entra en la transferencia). No tiene un monto fijo: depende
           de la entrega y te lo confirmamos antes de despachar.
         </p>
       </Seccion>

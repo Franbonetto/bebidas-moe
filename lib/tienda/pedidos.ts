@@ -18,6 +18,7 @@ import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import { cargarCatalogoTienda, cargarSucursalPorSlug } from "./catalogo";
 import { cotizarCarrito, type LineaCarrito } from "./carrito";
 import { estadoHorario } from "./horarios";
+import type { MedioPagoWeb, PagoEstadoWeb } from "./transferencia";
 
 export type EntradaPedido = {
   sucursalSlug: string;
@@ -29,6 +30,13 @@ export type EntradaPedido = {
   mayorDeEdad: boolean;
   clave: string;
   lineas: LineaCarrito[];
+  // Cómo va a pagar (2026-12-05). Con transferencia los productos van a
+  // precio de lista (las promos son solo para efectivo) y el envío nunca entra:
+  // se paga en efectivo al repartidor.
+  medioPago: MedioPagoWeb;
+  // Solo efectivo, opcional: con cuánto va a pagar, para que el repartidor
+  // lleve vuelto.
+  pagaCon: number | null;
   // Lo que vio el cliente en pantalla (sin envío), para detectar cambios de precio.
   totalEsperado: number;
   // Campo trampa: un humano no lo ve, un bot lo completa.
@@ -59,6 +67,12 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
   const direccion = limpiar(entrada.direccion, 250);
   const notas = limpiar(entrada.notas, 500);
   const clave = limpiar(entrada.clave, 80);
+  const medioPago: MedioPagoWeb = entrada.medioPago === "transferencia" ? "transferencia" : "efectivo";
+  const pagaConCrudo = Number(entrada.pagaCon);
+  const pagaCon =
+    medioPago === "efectivo" && Number.isFinite(pagaConCrudo) && pagaConCrudo > 0 && pagaConCrudo < 100_000_000
+      ? Math.round(pagaConCrudo * 100) / 100
+      : null;
 
   if (!nombre) return { ok: false, error: "Falta tu nombre." };
   if (telefono.replace(/\D/g, "").length < 8) {
@@ -108,7 +122,11 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
     };
   }
 
-  if (Math.abs(cotizacion.totalEfectivo - Number(entrada.totalEsperado)) > 0.5) {
+  // El total que vio el cliente depende del medio que eligió.
+  const totalDelMedio = medioPago === "transferencia" ? cotizacion.totalLista : cotizacion.totalEfectivo;
+  const itemsDelMedio = medioPago === "transferencia" ? cotizacion.itemsLista : cotizacion.items;
+
+  if (Math.abs(totalDelMedio - Number(entrada.totalEsperado)) > 0.5) {
     return {
       ok: false,
       error: "Cambió el precio de algún producto. Revisá el total del carrito y volvé a confirmar.",
@@ -131,13 +149,15 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
     p_programado_para: programadoPara,
     p_mayor_de_edad: true,
     p_clave: clave,
-    p_items: cotizacion.items.map((i) => ({
+    p_items: itemsDelMedio.map((i) => ({
       sku_id: i.skuId,
       cantidad: i.cantidad,
       precio_unitario: i.precioUnitario,
       promocion_id: i.promocionId,
       promocion_nombre: i.promocionNombre,
     })),
+    p_medio_pago: medioPago,
+    p_paga_con: pagaCon,
   });
 
   if (error) {
@@ -167,6 +187,10 @@ export type PedidoWebVista = {
   costoEnvio: number | null;
   creadoEn: string;
   sucursalNombre: string;
+  medioPago: MedioPagoWeb;
+  pagoEstado: PagoEstadoWeb;
+  // Lo que la empleada pidió transferir (null hasta que lo pide).
+  montoTransferencia: number | null;
   items: {
     cantidad: number;
     precioUnitario: number;
@@ -186,7 +210,8 @@ export async function cargarPedidoPorCodigo(codigo: string): Promise<PedidoWebVi
     .from("pedidos_web")
     .select(
       `id, numero, codigo, estado, modalidad, programado_para, nombre, direccion,
-       subtotal, costo_envio, creado_en, sucursal:sucursales ( nombre )`,
+       subtotal, costo_envio, creado_en, medio_pago_previsto, pago_estado,
+       monto_transferencia, sucursal:sucursales ( nombre )`,
     )
     .eq("codigo", codigo)
     .maybeSingle();
@@ -229,6 +254,9 @@ export async function cargarPedidoPorCodigo(codigo: string): Promise<PedidoWebVi
     costoEnvio: pedido.costo_envio == null ? null : Number(pedido.costo_envio),
     creadoEn: pedido.creado_en,
     sucursalNombre: sucursal?.nombre ?? "",
+    medioPago: pedido.medio_pago_previsto,
+    pagoEstado: pedido.pago_estado,
+    montoTransferencia: pedido.monto_transferencia == null ? null : Number(pedido.monto_transferencia),
     items: ((items ?? []) as unknown as ItemFila[]).map((i) => ({
       cantidad: i.cantidad,
       precioUnitario: Number(i.precio_unitario),

@@ -64,6 +64,12 @@ export const IconoBilletes = (p: P) => (
   </Base>
 );
 
+export const IconoTransferencia = (p: P) => (
+  <Base {...p}>
+    <path d="M4 9h14l-3.5-3.5M20 15H6l3.5 3.5" />
+  </Base>
+);
+
 export const IconoSinRegistro = (p: P) => (
   <Base {...p}>
     <path d="M8 12.5 11 15.5 16.5 9" />

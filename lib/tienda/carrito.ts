@@ -30,6 +30,9 @@ export type Cotizacion = {
   totalEfectivo: number;
   // Total con cualquier otro medio: todo a precio de lista, sin promos.
   totalLista: number;
+  // Las mismas líneas a precio de lista, sin promos: lo que se graba en un
+  // pedido por transferencia (2026-12-05).
+  itemsLista: ItemCotizado[];
   // Cuánto se ahorra pagando en efectivo.
   ahorroEfectivo: number;
   // Cantidad de productos (suma de unidades).
@@ -80,9 +83,18 @@ export function cotizarCarrito(lineas: LineaCarrito[], catalogo: CatalogoTienda)
 
   let totalLista = 0;
   let unidades = 0;
+  const itemsLista: ItemCotizado[] = [];
   for (const l of validas) {
+    const precioLista = redondear2(skuPorId.get(l.skuId)?.precioLista ?? 0);
     totalLista += l.cantidad * (skuPorId.get(l.skuId)?.precioLista ?? 0);
     unidades += l.cantidad;
+    itemsLista.push({
+      skuId: l.skuId,
+      cantidad: l.cantidad,
+      precioUnitario: precioLista,
+      promocionId: null,
+      promocionNombre: null,
+    });
   }
 
   totalEfectivo = redondear2(totalEfectivo);
@@ -92,6 +104,7 @@ export function cotizarCarrito(lineas: LineaCarrito[], catalogo: CatalogoTienda)
     items,
     totalEfectivo,
     totalLista,
+    itemsLista,
     // Nunca negativo: una excepción de lista puede dejar el efectivo igual.
     ahorroEfectivo: Math.max(0, redondear2(totalLista - totalEfectivo)),
     unidades,

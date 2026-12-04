@@ -20,7 +20,7 @@ export async function cargarPedidoWebParaPos(
     .from("pedidos_web")
     .select(
       `id, numero, estado, modalidad, sucursal_id, venta_id, nombre, telefono,
-       direccion, notas, subtotal,
+       direccion, notas, subtotal, medio_pago_previsto, pago_estado, paga_con,
        pedidos_web_items ( sku_id, cantidad )`,
     )
     .eq("id", pedidoId)
@@ -47,6 +47,14 @@ export async function cargarPedidoWebParaPos(
     };
   }
 
+  // Una transferencia no se carga hasta que se confirmó que la plata entró.
+  if (p.pago_estado !== "no_aplica" && p.pago_estado !== "recibido") {
+    return {
+      pedido: null,
+      aviso: `El pedido #${p.numero} es por transferencia y todavía no se confirmó el pago.`,
+    };
+  }
+
   // Una línea por producto: el POS vuelve a aplicar las promociones solo.
   const cantidades = new Map<string, number>();
   for (const it of (p.pedidos_web_items ?? []) as { sku_id: string; cantidad: number }[]) {
@@ -63,6 +71,8 @@ export async function cargarPedidoWebParaPos(
       notas: p.notas,
       modalidad: p.modalidad,
       totalWeb: Number(p.subtotal),
+      medioPago: p.medio_pago_previsto,
+      pagaCon: p.paga_con == null ? null : Number(p.paga_con),
       lineas: [...cantidades].map(([skuId, cantidad]) => ({ skuId, cantidad })),
     },
     aviso: null,

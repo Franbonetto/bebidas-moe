@@ -361,7 +361,7 @@ function PosClientInner({
 }) {
   const router = useRouter();
   const pedirPin = usePinOperaciones();
-  const medios = useMemo(() => mediosPago(esCentral), [esCentral]);
+  const mediosBase = useMemo(() => mediosPago(esCentral), [esCentral]);
   const [tickets, setTickets] = useState<Ticket[]>(() => [ticketVacio("1")]);
   const [ticketActivoId, setTicketActivoId] = useState("1");
   const contadorTicketRef = useRef(1);
@@ -514,6 +514,16 @@ function PosClientInner({
     facturaARazonSocial,
     facturaACondicionIvaId,
   } = ticketActivo;
+
+  // Un pedido web pagado por transferencia (2026-12-05) se cobra con ese medio
+  // en las dos sucursales, aunque el mostrador de Laprida no lo ofrezca: el
+  // cliente ya transfirió al alias de la empresa. Solo para ese ticket.
+  const transferenciaWeb = ticketActivo.pedidoWeb?.medioPago === "transferencia";
+  const medios = useMemo(() => {
+    if (!transferenciaWeb || mediosBase.some((m) => m.id === "transferencia")) return mediosBase;
+    const transferencia = MEDIOS_BASE.find((m) => m.id === "transferencia");
+    return transferencia ? [...mediosBase, { ...transferencia, tecla: undefined }] : mediosBase;
+  }, [mediosBase, transferenciaWeb]);
 
   function actualizarTicketActivo(fn: (t: Ticket) => Ticket) {
     setTickets((prev) => prev.map((t) => (t.id === ticketActivoId ? fn(t) : t)));
@@ -862,7 +872,18 @@ function PosClientInner({
     const datos: Partial<Ticket> = {
       lineas: lineasIniciales,
       pedidoWeb: pedido,
-      ...(modoEnvio ? { direccionEnvio: pedido.direccion ?? "", envioPagado: false } : {}),
+      // Transferencia: el cliente ya pagó los productos (la empleada confirmó
+      // que entró la plata antes de aceptar el pedido), así que el medio viene
+      // elegido y el monto se acomoda solo al total en cuanto hay líneas. El
+      // envío NO entra en la transferencia: lo cobra el repartidor en efectivo
+      // y no pasa por el POS (decisión del 2026-12-05).
+      ...(pedido.medioPago === "transferencia" ? { pagos: [{ medioPago: "transferencia" as const, monto: 0 }] } : {}),
+      ...(modoEnvio
+        ? {
+            direccionEnvio: pedido.direccion ?? "",
+            envioPagado: pedido.medioPago === "transferencia" ? true : false,
+          }
+        : {}),
     };
 
     const ticketLibre =
@@ -897,6 +918,7 @@ function PosClientInner({
       pedidoWeb: null,
       lineas: [],
       particulares: [],
+      pagos: [],
       direccionEnvio: "",
       envioPagado: null,
     }));
@@ -1853,7 +1875,19 @@ function PosClientInner({
                 <strong>{ticketActivo.pedidoWeb.nombre}</strong> · {ticketActivo.pedidoWeb.telefono}
               </p>
               <p className="mt-0.5 text-[12.5px]">
-                En la web vio {formatoMoneda.format(ticketActivo.pedidoWeb.totalWeb)} en efectivo, sin envío.
+                {ticketActivo.pedidoWeb.medioPago === "transferencia" ? (
+                  <>
+                    Ya transfirió {formatoMoneda.format(ticketActivo.pedidoWeb.totalWeb)} por los productos (precio de lista).
+                    {modoEnvio ? " El envío se lo cobra el repartidor en efectivo." : ""}
+                  </>
+                ) : (
+                  <>
+                    En la web vio {formatoMoneda.format(ticketActivo.pedidoWeb.totalWeb)} en efectivo, sin envío.
+                    {ticketActivo.pedidoWeb.pagaCon
+                      ? ` Paga con ${formatoMoneda.format(ticketActivo.pedidoWeb.pagaCon)}: que el repartidor lleve vuelto.`
+                      : ""}
+                  </>
+                )}
                 {modoEnvio ? " Completá el motomandado para cobrar." : ""}
               </p>
               {ticketActivo.pedidoWeb.notas && (
