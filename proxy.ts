@@ -5,6 +5,23 @@ import { createServerClient } from "@supabase/ssr";
 // autenticadas. La validación de que el usuario exista y esté activo en
 // `usuarios` (más allá de tener sesión de Auth) se hace en
 // app/(app)/layout.tsx, que sí puede consultar la tabla con RLS.
+// ¿La visita entró por el dominio público de la tienda? Se compara con el host
+// de NEXT_PUBLIC_SITE_URL (con y sin "www"). Sin esa variable, nunca: ante la
+// duda se muestra el login, no la tienda.
+function esDominioPublico(request: NextRequest): boolean {
+  const sitio = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (!sitio) return false;
+  let hostSitio: string;
+  try {
+    hostSitio = new URL(sitio).hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  const sinWww = (h: string) => h.replace(/^www\./, "");
+  const host = (request.headers.get("host") ?? "").split(":")[0].toLowerCase();
+  return sinWww(host) === sinWww(hostSitio);
+}
+
 export async function proxy(request: NextRequest) {
   // La tienda online (app/(tienda)) es pública: la ve cualquiera, sin
   // sesión. No pasa por el control de login ni por el refresco de la
@@ -49,10 +66,11 @@ export async function proxy(request: NextRequest) {
 
   if (!user && !isLoginPage) {
     const url = request.nextUrl.clone();
-    // La raíz del dominio es la puerta de entrada del público: sin sesión va a
-    // la tienda. El personal entra al sistema por /login (o ya con sesión
-    // abierta, que sigue viendo su panel en "/").
-    url.pathname = pathname === "/" ? "/tienda" : "/login";
+    // La raíz del DOMINIO PÚBLICO de la tienda (bebidasmoe.com) es la puerta
+    // de entrada del público: sin sesión va a la tienda. En cualquier otro
+    // host (el link de Vercel con el que entra el personal) la raíz va
+    // siempre al login del sistema interno.
+    url.pathname = pathname === "/" && esDominioPublico(request) ? "/tienda" : "/login";
     return NextResponse.redirect(url);
   }
 
