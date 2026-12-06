@@ -1,0 +1,127 @@
+[
+ {
+  "skuId": "3cc64075-c3f0-4960-ac56-7d57c723db21",
+  "rank": 17,
+  "nombre": "Antonia Ginard | Antonia Girard NARANJO",
+  "urls": [
+   "https://ballesterwineco.com/wp-content/uploads/2026/03/ANTONIA-GINARD-NARANJO.webp",
+   "https://ginardballester.com.ar/wp-content/uploads/2021/10/Antonia-Naranjo-1.png",
+   "https://segundacopa.com.ar/wp-content/uploads/2023/07/0010.png"
+  ]
+ },
+ {
+  "skuId": "039fc4f1-dd4b-4cc3-b0b8-b018e9e1c652",
+  "rank": 26,
+  "nombre": "Bombay | Bombay BRAMBLE",
+  "urls": [
+   "https://bestbuyliquors.com/media/catalog/product/cache/ae951d999521a598e95129c0582cc30f/b/o/bombay-bramble-gin_1.jpg",
+   "https://emipajsw7gt.exactdn.com/wp-content/uploads/product-images-store/bombay-bramble-blackberry-rasberry-flavored-gin-750ml.png"
+  ]
+ },
+ {
+  "skuId": "1cd2f94b-dc62-489c-aa4e-65076446a89b",
+  "rank": 40,
+  "nombre": "Cordillera | Cordillera London Dry 750cc",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/756/126/products/cordillera-london-dry-gin-750-cc-50b8e7a5036af1c60d17152184727634-640-0.webp"
+  ],
+  "recorte": {
+   "izq": 0.1,
+   "ancho": 0.62,
+   "arriba": 0,
+   "alto": 0.88
+  }
+ },
+ {
+  "skuId": "21b7fc8a-3577-4cc9-acce-9839b6c713cc",
+  "rank": 41,
+  "nombre": "Cordillera | Cordillera Pink 750cc",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/756/126/products/cordillera-pink-750-cc-736aad4bfea926e54017080950059781-640-0.webp"
+  ],
+  "recorte": {
+   "izq": 0.1,
+   "ancho": 0.62,
+   "arriba": 0,
+   "alto": 0.88
+  }
+ },
+ {
+  "skuId": "1e90b6f0-9431-4d4a-a28a-7bf43b4f0acd",
+  "rank": 48,
+  "nombre": "Dada | Dada MALBEC TEMPRANILLO",
+  "urls": [
+   "https://www.espaciovino.com.ar/media/default/0001/68/thumb_67481_default_big.jpeg",
+   "https://images.vivino.com/thumbs/xb17kvFeQbiXLYFrbv0c6g_pb_x960.png"
+  ]
+ },
+ {
+  "skuId": "235e3e32-4d66-42e8-b66f-71a43b360e59",
+  "rank": 53,
+  "nombre": "Dr. Lemon | Dr lemon blackcherry",
+  "urls": [
+   "https://commensalandguest.com/wp-content/uploads/2024/10/Dr.-Lemon.webp"
+  ]
+ },
+ {
+  "skuId": "083e5294-6041-4d5e-84bf-18ff120608a2",
+  "rank": 56,
+  "nombre": "Emilia | Emilia DULCE Senetiner",
+  "urls": [
+   "http://mycava.com/cdn/shop/files/Emilia1_a63d7b3e-1a3c-4b04-9965-b4c04555c8d1.jpg?v=1739972511",
+   "https://www.nietosenetiner.com.ar/wp-content/uploads/2019/11/Emilia_Dulce-Blanco_2023.png"
+  ]
+ },
+ {
+  "skuId": "1153a833-0213-413e-9be9-29eff1fd8c1e",
+  "rank": 64,
+  "nombre": "Finca Gabriel | Finca gabriel malbec edicion especial",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/001/133/349/products/fg-ee-malbec-f38e0ee7ee99589b2517367937644246-1024-1024.webp",
+   "https://www.autorjorgerubio.com.ar/images/Botellas/finca-gabriel-edicion-especial-malbec-2025.jpg"
+  ]
+ },
+ {
+  "skuId": "0b46ca5f-3987-4583-b53f-9a6c88218664",
+  "rank": 90,
+  "nombre": "Lilac | Lilac VODKA TUTTI FRUTTI",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/001/161/190/products/fruttiboom-fa192f980897e24aa817653989884437-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "41881085-f3b2-43d9-b4e7-a3f64e1ecdea",
+  "rank": 93,
+  "nombre": "Merle | Merle Contemporary clasico",
+  "urls": [
+   "https://skumbebidas.com.ar/wp-content/uploads/2025/07/Merle-Contemporary-Dry-Gin-Botella-750-ml.jpg",
+   "https://acdn-us.mitiendanube.com/stores/001/408/416/products/img_5753-cd344ac8ec2bb05d6a17523392730983-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "3bdf64cc-917c-454d-bf68-ca621ead444d",
+  "rank": 100,
+  "nombre": "Nieto Senetiner | Nieto Senetiner BRUT NATURE",
+  "urls": [
+   "http://argewine.com/cdn/shop/files/NietoSenetinerBrutNature.webp?v=1779988345",
+   "https://cepadevinos.com/wp-content/uploads/2016/09/7793440700939.png"
+  ]
+ },
+ {
+  "skuId": "a64d9f70-7195-42c6-9e0f-005218c6a579",
+  "rank": 116,
+  "nombre": "Salentein | Salentein numina cabernet sau",
+  "urls": [
+   "https://cepadevinos.com/wp-content/uploads/2025/04/Numina-cs.jpg",
+   "https://www.espaciovino.com.ar/media/default/0001/71/thumb_70597_default_big.jpeg"
+  ]
+ },
+ {
+  "skuId": "ef67a85a-63ad-4bfd-8ffe-eb385fe1d63a",
+  "rank": 122,
+  "nombre": "Sinergia | Sinergia MALBEC",
+  "urls": [
+   "https://reservadelosandes.com/reservadelosandes.com/es/img/productos/Synergy-Malbec.png"
+  ]
+ }
+]
