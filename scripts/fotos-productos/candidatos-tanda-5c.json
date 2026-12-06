@@ -1,0 +1,52 @@
+[
+ {
+  "skuId": "8572802e-f700-4ab2-8c0c-5a4295b4e32c",
+  "rank": 41,
+  "nombre": "Fabre Montmayor | H.J Fabre MALBEC MERLOT | 750ml",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/006/757/969/products/146-6e9940325725c6790117754959452579-640-0.webp",
+   "https://lgr.vinotecaligier.com/productos/BE72404.jpg?v=1786791012"
+  ],
+  "recorte": {
+   "izq": 0,
+   "ancho": 0.65
+  }
+ },
+ {
+  "skuId": "d53c347e-2edf-417b-b0e9-c5b79e3509f3",
+  "rank": 110,
+  "nombre": "Fabre Montmayor | H.J Fabre MALBEC CABERNET FRANC | 750ml",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/006/757/969/products/144-3da65cd23790c8ff1917754955499775-1024-1024.webp",
+   "http://acdn-us.mitiendanube.com/stores/006/757/969/products/hero-image_hj_malbec-cabf-01-4e4603365379c1fa7117913994768019-640-0.webp"
+  ],
+  "recorte": {
+   "izq": 0,
+   "ancho": 0.65
+  }
+ },
+ {
+  "skuId": "b4a1147e-274b-40d7-8168-7a02b3233fef",
+  "rank": 81,
+  "nombre": "Cordillera | Cordillera blueberry | 750ml",
+  "urls": [
+   "https://http2.mlstatic.com/D_NQ_NP_769355-MLA81452012540_122024-O.webp"
+  ]
+ },
+ {
+  "skuId": "c4642c21-3e32-4971-94dd-d8f819908b33",
+  "rank": 94,
+  "nombre": "Domiciano | Mistela Domiciano MOSCATEL TORRONTÉS | 500ml",
+  "urls": [
+   "https://d22fxaf9t8d39k.cloudfront.net/94f809f4b3be17b9ba934cf57f0a85157599898a3e4ffb0d3126c9a8aa0a0e14199449.jpg"
+  ]
+ },
+ {
+  "skuId": "ccb0a68f-a359-4705-8ba9-c789bd357503",
+  "rank": 102,
+  "nombre": "Amado | Amado SYRAH ROSÉ DULCE NATURAL | 750ml",
+  "urls": [
+   "https://http2.mlstatic.com/D_NQ_NP_645834-MLA74343747175_022024-O.webp"
+  ]
+ }
+]
