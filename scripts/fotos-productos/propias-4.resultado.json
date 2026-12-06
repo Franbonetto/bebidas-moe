@@ -1,0 +1,20 @@
+[
+ {
+  "skuId": "7f9f4ad4-b265-4e3b-ba0a-d879a12d2666",
+  "nombre": "Schweppes | Schweppes Pomelo 1.5L Pack x6 | 1150ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "e71cac89-ff56-485f-9650-18012ac7032c",
+  "nombre": "Corona | Corona 0.0 caja x24 | 330ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "f23fbfe9-318e-43c0-9731-8ae3bfb59f17",
+  "nombre": "Red Bull | Red Bull GREEN Fruta Dragon | 250ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ }
+]

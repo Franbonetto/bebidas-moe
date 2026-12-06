@@ -1,0 +1,32 @@
+[
+ {
+  "skuId": "6efc3cf4-9bf3-4714-9a65-2591f86bfc3a",
+  "nombre": "La Scala | La Scala LIMONCELLO | 750ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "7f1b44b6-3239-48f5-a6ee-9cbfdbaf2f77",
+  "nombre": "Casa Tapaus | Tapaus PISCO | 500ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "a4bcf2b5-a241-4f9e-a14e-456c4477b4b8",
+  "nombre": "Merle | Merle Orange 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "b4a1147e-274b-40d7-8168-7a02b3233fef",
+  "nombre": "Cordillera | Cordillera blueberry | 750ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ },
+ {
+  "skuId": "d5af795b-dcb4-4b08-a9d0-5feca57b6e1b",
+  "nombre": "Argentina Wild | Argentina Wild 750cc | 750ml",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ }
+]
