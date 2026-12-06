@@ -1,6 +1,6 @@
 -- Fotos de producto para la tienda online: tanda 6 (bebidas con stock que todavia no tenian foto).
 --
--- 112 SKUs. Las imagenes ya estan en public/productos/<sku_id>.webp, dentro del
+-- 111 SKUs. Las imagenes ya estan en public/productos/<sku_id>.webp, dentro del
 -- repo: este UPDATE solo le dice a cada SKU cual es la suya. Correr DESPUES de
 -- desplegar la web con las imagenes (si no, la tienda mostraria un cuadro roto
 -- hasta el deploy).
@@ -66,7 +66,6 @@ from (values
   ('cdda0a53-c7ea-4cca-8046-5893e581b357', '/productos/cdda0a53-c7ea-4cca-8046-5893e581b357.webp'), -- Esmeralda | Esmeralda MALBEC
   ('2c9829de-3563-4d02-bc17-4710e1f0c55f', '/productos/2c9829de-3563-4d02-bc17-4710e1f0c55f.webp'), -- Estelar | Estelar MALBEC
   ('2b6b603b-fc09-44ca-87a6-6359200d7be5', '/productos/2b6b603b-fc09-44ca-87a6-6359200d7be5.webp'), -- Felipe Staiti | Vertigo BLEND
-  ('4d750cec-264e-4fdb-bb66-f62b115ad29d', '/productos/4d750cec-264e-4fdb-bb66-f62b115ad29d.webp'), -- Finca Ayres | Finca Ayres BONARDA
   ('2ec682da-c153-4c35-a385-0121587dd5d9', '/productos/2ec682da-c153-4c35-a385-0121587dd5d9.webp'), -- Finca Gabriel | Finca Gabriel Cabernet Sauvignon Roble
   ('38f1dc12-7df4-41f1-b07a-4ce066593297', '/productos/38f1dc12-7df4-41f1-b07a-4ce066593297.webp'), -- Finca Gabriel | Finca gabriel tinto dulce
   ('a81136ce-4141-453a-af1f-3f7c9e26a9ae', '/productos/a81136ce-4141-453a-af1f-3f7c9e26a9ae.webp'), -- Flor de caña | Flor de caña añejo oro
