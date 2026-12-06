@@ -1,0 +1,298 @@
+[
+ {
+  "skuId": "809cfea4-9eb9-4171-894f-5aafa3348055",
+  "rank": 1,
+  "nombre": "Argento | Tabaco Argento Natural #51",
+  "urls": [
+   "https://distripulpo.ar/wp-content/uploads/2026/06/NEW-ARGENTO-NATURAL-51-X30GR_20260713_014448_0018.jpg",
+   "http://acdn-us.mitiendanube.com/stores/001/363/876/products/tabaco-argento-natural-51-dc9ffb20d1761e677b17817240115811-640-0.webp",
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2023/03/Argento-Natural.jpg"
+  ]
+ },
+ {
+  "skuId": "264915f1-b7e3-4cbd-af5c-cd6953fcad39",
+  "rank": 2,
+  "nombre": "Argento | Tabaco Argento Vainilla #54",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/004/550/966/products/tabaco-argento-vainilla-venta21-4ed280b7f24997d5c516014147311861-480-0-7dc348d72166c6dd9d17424061090905-640-0.webp",
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2026/06/Argento-54-Vainilla.jpg"
+  ]
+ },
+ {
+  "skuId": "460af2c3-82bf-41b0-b1fb-eba1868f9ed9",
+  "rank": 3,
+  "nombre": "Argento | Tabaco Argento Chocolate #55",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/argento-chocolate-8dbcee8f9e6c833b9c17091540527828-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/004/550/966/products/chocolateargento-be2c45a2ddbbe094fc17391907558771-1024-1024.webp",
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2023/03/Argento-Chocolate.jpg"
+  ]
+ },
+ {
+  "skuId": "e2040999-8f1b-428a-9cae-51f93bd60bec",
+  "rank": 4,
+  "nombre": "Argento | Tabaco Argento Manzana #52",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/argento-manzana-4f6aaebd0ee0bba24117091680790659-1024-1024.webp",
+   "https://purocigarro.com.ar/shop/5946-large_default/argento-52-manzana.jpg",
+   "https://acdn-us.mitiendanube.com/stores/004/550/966/products/manzanaargento-5f830efee460b9d78017391907085505-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "df21c630-f44c-4dd0-81c1-40239a771c40",
+  "rank": 5,
+  "nombre": "Argento | Tabaco Argento Menta #58",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/argento-menta-dabb32ad7b3c184bcc17091539208004-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/004/550/966/products/mentaargento-1f8df35a40513a7d3817391904660544-1024-1024.webp",
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2026/06/argento-menta.jpg"
+  ]
+ },
+ {
+  "skuId": "3b98c120-5d88-4e9e-85d0-d533fe6f7d5f",
+  "rank": 6,
+  "nombre": "Argento | Tabaco Argento Negro #53",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/argento-negro-b656a8c1308aa17d8e17091540098922-640-0.webp",
+   "http://acdn-us.mitiendanube.com/stores/004/550/966/products/tabaco-argento-negro-venta-1-be6791ae1dbbbb7f6617425716566280-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "594fb864-dcd7-4f03-bbe1-98b127480572",
+  "rank": 7,
+  "nombre": "Argento | Tabaco Argento Uva #59",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/001/363/876/products/tabaco-argento-uva-59-75b3344668ffc8067617817240264028-480-0.webp",
+   "http://acdn-us.mitiendanube.com/stores/004/550/966/products/uvaargento-68ad8e86a5f0e2138817391904294662-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "f0b8cec2-40d3-49f2-9d15-840f25659995",
+  "rank": 8,
+  "nombre": "Argento | Tabaco Argento Café a la Crema #56",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/argento-cafe-a-la-crema-294103c119d0e2b0d517091541504045-640-0.webp",
+   "http://acdn-us.mitiendanube.com/stores/001/363/876/products/tabaco-argento-cafe-crema-venta1-34bc10c3c51447140e16014144878793-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "52cb6754-0989-41f6-afa1-db1e66f2dc00",
+  "rank": 9,
+  "nombre": "Argento | Tabaco Argento Pipa Vainilla N°1",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/408/416/products/img_5480-ace222d0cd5c07a92517519212452010-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/001/218/535/products/argenpipa1-6059a97e3992df6a4a17798925073700-480-0.webp",
+   "https://oroverdegrow.ar/wp-content/uploads/2023/11/TABACO370-jpg.webp"
+  ]
+ },
+ {
+  "skuId": "de274447-815a-41b2-9bfe-1cc6adf4c8db",
+  "rank": 10,
+  "nombre": "Argento | Tabaco Argento Pipa Duo N°7",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/363/876/products/tabaco-argento-duo-pipa-precios1-7de431a317cb54f3d616014075114333-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/tabaco-pipa-argento-duo-7-cienfuegos-66320e2aac12b7fc3617592667360662-480-0.webp"
+  ]
+ },
+ {
+  "skuId": "b074bbba-dfed-4273-8855-e45952bdf537",
+  "rank": 11,
+  "nombre": "Argento | Tabaco Argento Pipa Layakia N°6",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/363/876/products/argento-latakia1-2807433c09d88db45416014075397470-640-0.webp",
+   "https://www.tabacosdelsur.com.ar/image/cache/catalog/argento%20latakia-500x500.jpg"
+  ]
+ },
+ {
+  "skuId": "e04b5f68-6b25-486a-b29d-8807a13d8c68",
+  "rank": 12,
+  "nombre": "Argento | Tabaco Argento Pipa Natural N°3",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/001/363/876/products/argento_natural11-90169374eaa16be44716014076201916-480-0.webp",
+   "http://acdn-us.mitiendanube.com/stores/001/218/535/products/arpipa3-4db21bab1b0fba5f0917734383288014-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "7070b251-76b1-4d13-95d3-440ddbcd69b7",
+  "rank": 13,
+  "nombre": "Argento | Tabaco Argento Pipa Nougat N°5",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/001/363/876/products/argento-nougat-600x6001-60d2977d180994770816014077059932-480-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/tabaco-pipa-argento-nougat-5-cienfuegos-aaee9cb71ad3c2181417592664954580-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "55451eec-5d88-4138-8819-77e8b3cb0d6d",
+  "rank": 14,
+  "nombre": "Argento | Argento Lata Virginia Burley Criollo",
+  "urls": [
+   "https://parainfernalia.com.ar/wp-content/uploads/2025/08/TABACO-ARGENTO-PIPA-BURLEY-Y-CRIOLLO-50GR-PI-ARGENTINA.png",
+   "https://www.tabacosdelsur.com.ar/image/cache/catalog/C%20D/IMG_5798-500x500.jpeg"
+  ]
+ },
+ {
+  "skuId": "13e57a2f-1f2f-403d-85bd-476a9769f2c2",
+  "rank": 15,
+  "nombre": "Argento | Argento Lata Virginia Burley",
+  "urls": [
+   "https://www.distribuidorapop.com.ar/wp-content/uploads/2025/07/TABACO-ARGENTO-PIPA-50GR-POP-ARGENTINA.jpg.webp",
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/argento-tabaco-pipa-blend-de-virginia-burley-y-perique-92da6ff7da7fc65a2517513090068351-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "096bd06b-41aa-4c09-ba34-ead9b1ad9fce",
+  "rank": 16,
+  "nombre": "Mac Barren | Tabaco Mac Barren #02 Vainilla",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/choice-02-vainilla-e7bf0e35f98abed9eb17216817495092-640-0.webp",
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2023/03/mac-baren-choice-vainilla.jpg"
+  ]
+ },
+ {
+  "skuId": "6636320d-08e4-44aa-82c4-174869071cef",
+  "rank": 17,
+  "nombre": "Mac Barren | Tabaco Mac Barren #05 Aromatic",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/choice-05-aromatic-8bc84911ddef81d41e17141760636128-480-0.webp"
+  ]
+ },
+ {
+  "skuId": "d23e7553-647f-4816-abea-44b9c000a734",
+  "rank": 18,
+  "nombre": "Mac Barren | Tabaco Mac Barren #12 Manzana",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/choice-12-apple-4f1e522219856298a717141761574440-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "55bad6ce-ee0d-4eed-a937-db466cd032ce",
+  "rank": 19,
+  "nombre": "Mac Barren | Tabaco Mac Barren #16 Chocolate",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/choice-16-dark-chocolate-98d1283947fda151ed17141762562166-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "103adaed-d0ed-490b-acc5-c681b0348f32",
+  "rank": 20,
+  "nombre": "Mac Barren | Tabaco Mac Barren #225 Doble Vainilla",
+  "urls": [
+   "https://conexdistribuidora.store/385-large_default/mac-baren-doble-vainilla-x30grs.jpg",
+   "http://acdn-us.mitiendanube.com/stores/004/550/966/products/ta470-414994ab71bafeb56017343707372829-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "7b9b0502-f25c-4316-a574-8b68df2c3386",
+  "rank": 21,
+  "nombre": "Mac Barren | Tabaco Mac Barren Original Virginia",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/004/550/966/products/tabaco-mac-baren-original-virgina-30g-pi-argentina-png-95d034f2c12521223017389392006334-1024-1024.webp",
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/macbaren-original-virginia-8d1cf06834e5fde4b917406101134437-480-0.webp"
+  ]
+ },
+ {
+  "skuId": "9c05c61c-57bf-4d68-a454-aa706d211487",
+  "rank": 22,
+  "nombre": "Mac Barren | Tabaco Mac Barren #01 Original",
+  "urls": [
+   "https://tabakmd.com/images/detailed/128/MB010_01.jpg"
+  ]
+ },
+ {
+  "skuId": "11fe3095-729a-42fa-8f1f-6dc5d4bc0ed9",
+  "rank": 23,
+  "nombre": "Red Field | Tabaco Red Field 1 Natural",
+  "urls": [
+   "https://parainfernalia.com.ar/wp-content/uploads/2017/08/Tabaco-Redfield-1-Natural-30grs-PI-SMOKESHOP.png",
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/redfield-natural-1-fb43f48b50c861f8ba17131969777314-480-0.webp"
+  ]
+ },
+ {
+  "skuId": "9738a652-976d-4a8d-ae01-c6950c0ed7ed",
+  "rank": 24,
+  "nombre": "Red Field | Tabaco Red Field 2 Vainilla",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/redfield-vainilla-2-e0145f64575836ec1417131968853831-640-0.webp",
+   "https://karmapositivo.com.ar/wp-content/uploads/2025/03/Redfield-Vainilla-nro-2.png"
+  ]
+ },
+ {
+  "skuId": "c533cbcb-f110-4c9a-bb42-464d525a3fbb",
+  "rank": 25,
+  "nombre": "Red Field | Tabaco Red Field 12 Virginia",
+  "urls": [
+   "https://parainfernalia.com.ar/wp-content/uploads/2017/08/Tabaco-Red-Field-12-Virginia-30gr.-PI-ARGENTINA.png",
+   "https://acdn-us.mitiendanube.com/stores/918/467/products/red-field-virginia1-ecdbf8ed4fcad0c38315676172344772-480-0.webp"
+  ]
+ },
+ {
+  "skuId": "19cd9591-3e71-49f2-9016-e97f4c2e530c",
+  "rank": 26,
+  "nombre": "Red Field | Tabaco Red Field 14 Premium Natural",
+  "urls": [
+   "https://parainfernalia.com.ar/wp-content/uploads/2024/05/Tabaco-Red-Field-14-Premium-Natural-30gr-PI-ARGENTINA.png",
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/redfield-14-natural-premium-2daa71d77b8a5169c117131966394044-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "db5546d1-3ce1-48df-89b9-44111e622aa0",
+  "rank": 27,
+  "nombre": "Red Field | Tabaco Red Field 4 American",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/004/550/966/products/american-blend-e6ced6340d0f7c1d8317391896079692-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "5ec07e60-3b16-4e34-b8ac-f32c562e6732",
+  "rank": 28,
+  "nombre": "Sayri | Tabaco Sayri Amasado Nativo",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/sayri-amasado-nativo-30gr1-e20d8d88705a744d6616845302642960-640-0.webp",
+   "http://acdn-us.mitiendanube.com/stores/001/363/876/products/sayri-tabaco-amasado-nativo-50gr-venta1-a839c7cf8bdd96b78716014242754220-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "7e9ed59a-30e2-496a-aff6-2e5cd9916996",
+  "rank": 29,
+  "nombre": "Sayri | Tabaco Sayri Mezcla Fuerte",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/sayri-mezcla-fuerte-30gr1-4ca603b8502fb329ea16845336933508-640-0.webp",
+   "https://www.distribuidorapop.com.ar/wp-content/uploads/2026/08/tabaco-sayri-arumi-mezcla-fuerte-30gr.webp"
+  ]
+ },
+ {
+  "skuId": "7887fe7a-bf3a-43e9-bf86-2d05f0ea31aa",
+  "rank": 30,
+  "nombre": "Sayri | Tabaco Sayri Mezcla",
+  "urls": [
+   "https://donjuandistribuidor.com.ar/wp-content/uploads/2024/03/sayri-mezcla-30gr.jpg",
+   "https://distrioks.com.ar/wp-content/uploads/2024/10/773-tabaco-sayri-mezcla-oscuro.jpg"
+  ]
+ },
+ {
+  "skuId": "a4cc11b0-34c3-4ae9-aa2b-842f2a4ec404",
+  "rank": 31,
+  "nombre": "Sayri | Tabaco Sayri Negro",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/918/467/products/sayri-negro-30gr1-f0a87b93ebac70f30416845326352173-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/001/554/958/products/imagen-de-whatsapp-2024-08-01-a-las-15-11-49_44146d90-a7a6b67afa5522982a17225363589271-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "11a93b88-b278-43c8-a5ef-33b6f238fdc4",
+  "rank": 32,
+  "nombre": "Gizeh | Gizen Extra Fine",
+  "urls": [
+   "https://ronscigarstore.com/cdn/shop/files/BB86D3E8-AC54-401A-82B7-25742ED7E261.png?v=1731117747"
+  ]
+ },
+ {
+  "skuId": "ffc53178-881f-4108-91a8-36766788d3f2",
+  "rank": 99,
+  "nombre": "Coca-Cola | Coca Cola Zero 500ml",
+  "urls": [
+   "https://www.pidecolanta.com/images/thumbs/0001067_coca-cola-zero-pet-x-500-ml_550.jpeg",
+   "https://http2.mlstatic.com/D_NQ_NP_720590-MLA111624302064_062026-O.webp"
+  ]
+ }
+]

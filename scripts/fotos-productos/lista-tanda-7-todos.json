@@ -1,0 +1,777 @@
+[
+ {
+  "skuId": "638813a0-1555-49e6-8478-79d231e2a2b6",
+  "nombre": "Aquarius | Aquarius 500cc",
+  "stock": 3
+ },
+ {
+  "skuId": "192eb390-4e4b-4757-a4ff-116c714fccbe",
+  "nombre": "Bosque | Bosque 750cc",
+  "stock": 3
+ },
+ {
+  "skuId": "8d583218-68a4-411e-b653-d57432d103c0",
+  "nombre": "Cheverry | Cheverry AAA",
+  "stock": 2
+ },
+ {
+  "skuId": "bb8d5993-deac-4f7c-b90e-41b5f9119664",
+  "nombre": "Cuatro mil | 4000 MALBEC ETIQUETA DORADA",
+  "stock": 18
+ },
+ {
+  "skuId": "59878217-8df3-45c1-9bf2-80568089c283",
+  "nombre": "DF | DF GOLD",
+  "stock": 2
+ },
+ {
+  "skuId": "8cd55074-4afc-4039-8172-1957c2e32ec6",
+  "nombre": "DF | DF SILVER",
+  "stock": 2
+ },
+ {
+  "skuId": "a33af269-9d29-4bba-9743-dcb37eba201a",
+  "nombre": "fenchel | Fenchel Dorada",
+  "stock": 13
+ },
+ {
+  "skuId": "a11d5ee0-4963-4c1c-af89-8ee31533209d",
+  "nombre": "fenchel | Fenchel Ipa Arg",
+  "stock": 12
+ },
+ {
+  "skuId": "4d750cec-264e-4fdb-bb66-f62b115ad29d",
+  "nombre": "Finca Ayres | Finca Ayres BONARDA",
+  "stock": 6
+ },
+ {
+  "skuId": "1153a833-0213-413e-9be9-29eff1fd8c1e",
+  "nombre": "Finca Gabriel | Finca gabriel malbec edicion especial",
+  "stock": 60
+ },
+ {
+  "skuId": "02c395c6-a6b8-40c4-ab1e-b56969789d9c",
+  "nombre": "Finca Leternitat | Leternitat BLEND DE BLANCAS",
+  "stock": 2
+ },
+ {
+  "skuId": "af95225a-b86a-40e0-809b-bc02aed9ebce",
+  "nombre": "Finca Leternitat | Leternitat CABERNET SAUVIGNON RESERVA 2021",
+  "stock": 18
+ },
+ {
+  "skuId": "4aff05fd-212c-435e-b161-3b2ad971b72a",
+  "nombre": "Finca Leternitat | Leternitat MALBEC",
+  "stock": 7
+ },
+ {
+  "skuId": "31161a37-ac28-43dc-99ba-11e9f12385a9",
+  "nombre": "La Scala | La Scala Limoncello CREMA",
+  "stock": 36
+ },
+ {
+  "skuId": "576a3c24-c92d-4c64-b5c2-bc478b892210",
+  "nombre": "La Scala | VIN BRULÉ",
+  "stock": 6
+ },
+ {
+  "skuId": "0b46ca5f-3987-4583-b53f-9a6c88218664",
+  "nombre": "Lilac | Lilac VODKA TUTTI FRUTTI",
+  "stock": 6
+ },
+ {
+  "skuId": "2569f649-a42b-4d94-be41-21a1ebce745f",
+  "nombre": "Mariposa | Mariposa 750cc",
+  "stock": 29
+ },
+ {
+  "skuId": "3bdf64cc-917c-454d-bf68-ca621ead444d",
+  "nombre": "Nieto Senetiner | Nieto Senetiner BRUT NATURE",
+  "stock": 15
+ },
+ {
+  "skuId": "9dbfd388-0b83-4eef-8bb6-778116480f49",
+  "nombre": "San Vicente | San Vicente 750cc",
+  "stock": 5
+ },
+ {
+  "skuId": "ef67a85a-63ad-4bfd-8ffe-eb385fe1d63a",
+  "nombre": "Sinergia | Sinergia MALBEC",
+  "stock": 5
+ },
+ {
+  "skuId": "582cf40a-6fb0-4b65-a767-23f91493214a",
+  "nombre": "The Mula | The Mula Apa 1L",
+  "stock": 27
+ },
+ {
+  "skuId": "96b7b3e5-bd5a-414c-b9b6-ab8ca9ce976b",
+  "nombre": "The Mula | The Mula Clásica Scotch 1L",
+  "stock": 4
+ },
+ {
+  "skuId": "8f63d792-5c74-40f2-bb87-2d30f59b3ea5",
+  "nombre": "The Mula | The Mula Clásica Stout 1L",
+  "stock": 20
+ },
+ {
+  "skuId": "c9a1099e-05c6-4f5e-884b-44088adc31d2",
+  "nombre": "The Mula | The Mula Clásica Wheat 1L",
+  "stock": 9
+ },
+ {
+  "skuId": "4ef3105d-a467-422f-abd5-305319786c1c",
+  "nombre": "Uva Sweet | Uva Sweet 750cc",
+  "stock": 1
+ },
+ {
+  "skuId": "8cd1f9ad-6137-437d-aaed-6d9f7653f22a",
+  "nombre": "Aceite de Oliva | Aceite de Oliva 1/2L",
+  "stock": 24
+ },
+ {
+  "skuId": "e97f9899-1c39-4ee1-ada6-e8cb784bb4ca",
+  "nombre": "Aceite de Oliva | Aceite de Oliva LAUR",
+  "stock": 2
+ },
+ {
+  "skuId": "e9e9f048-49b7-41a9-810f-2789ffa36e24",
+  "nombre": "Aceituna | Aceituna Naranja",
+  "stock": 5
+ },
+ {
+  "skuId": "c7564321-fc3c-49a9-b9f2-95f5031604fc",
+  "nombre": "Aceituna | Aceitunas en rodajas BORDI",
+  "stock": 2
+ },
+ {
+  "skuId": "8576a2ea-4880-45dd-b522-59c42506c388",
+  "nombre": "Acetaia milan | Aceto milan AHUMADO",
+  "stock": 2
+ },
+ {
+  "skuId": "dc906b3b-ec33-40b0-8dba-c81d6244370d",
+  "nombre": "Acetaia milan | Aceto Milan Espeso Cremoso",
+  "stock": 1
+ },
+ {
+  "skuId": "d4ffd28b-5e83-479f-a66a-f5c0f30b60eb",
+  "nombre": "Acetaia milan | Aceto Millan PICANTE",
+  "stock": 3
+ },
+ {
+  "skuId": "7237693b-ee76-4807-a2af-05364a768843",
+  "nombre": "Acetaia milan | Aceto Millan TREBBIANO",
+  "stock": 3
+ },
+ {
+  "skuId": "13e57a2f-1f2f-403d-85bd-476a9769f2c2",
+  "nombre": "Argento | Argento Lata Virginia Burley",
+  "stock": 8
+ },
+ {
+  "skuId": "55451eec-5d88-4138-8819-77e8b3cb0d6d",
+  "nombre": "Argento | Argento Lata Virginia Burley Criollo",
+  "stock": 8
+ },
+ {
+  "skuId": "f0b8cec2-40d3-49f2-9d15-840f25659995",
+  "nombre": "Argento | Tabaco Argento Café a la Crema #56",
+  "stock": 9
+ },
+ {
+  "skuId": "460af2c3-82bf-41b0-b1fb-eba1868f9ed9",
+  "nombre": "Argento | Tabaco Argento Chocolate #55",
+  "stock": 17
+ },
+ {
+  "skuId": "e2040999-8f1b-428a-9cae-51f93bd60bec",
+  "nombre": "Argento | Tabaco Argento Manzana #52",
+  "stock": 10
+ },
+ {
+  "skuId": "df21c630-f44c-4dd0-81c1-40239a771c40",
+  "nombre": "Argento | Tabaco Argento Menta #58",
+  "stock": 3
+ },
+ {
+  "skuId": "809cfea4-9eb9-4171-894f-5aafa3348055",
+  "nombre": "Argento | Tabaco Argento Natural #51",
+  "stock": 23
+ },
+ {
+  "skuId": "3b98c120-5d88-4e9e-85d0-d533fe6f7d5f",
+  "nombre": "Argento | Tabaco Argento Negro #53",
+  "stock": 8
+ },
+ {
+  "skuId": "de274447-815a-41b2-9bfe-1cc6adf4c8db",
+  "nombre": "Argento | Tabaco Argento Pipa Duo N°7",
+  "stock": 7
+ },
+ {
+  "skuId": "b074bbba-dfed-4273-8855-e45952bdf537",
+  "nombre": "Argento | Tabaco Argento Pipa Layakia N°6",
+  "stock": 7
+ },
+ {
+  "skuId": "e04b5f68-6b25-486a-b29d-8807a13d8c68",
+  "nombre": "Argento | Tabaco Argento Pipa Natural N°3",
+  "stock": 7
+ },
+ {
+  "skuId": "7070b251-76b1-4d13-95d3-440ddbcd69b7",
+  "nombre": "Argento | Tabaco Argento Pipa Nougat N°5",
+  "stock": 8
+ },
+ {
+  "skuId": "52cb6754-0989-41f6-afa1-db1e66f2dc00",
+  "nombre": "Argento | Tabaco Argento Pipa Vainilla N°1",
+  "stock": 8
+ },
+ {
+  "skuId": "594fb864-dcd7-4f03-bbe1-98b127480572",
+  "nombre": "Argento | Tabaco Argento Uva #59",
+  "stock": 10
+ },
+ {
+  "skuId": "264915f1-b7e3-4cbd-af5c-cd6953fcad39",
+  "nombre": "Argento | Tabaco Argento Vainilla #54",
+  "stock": 14
+ },
+ {
+  "skuId": "c614a81d-5b1a-4b17-89d9-578d12f4999b",
+  "nombre": "Branca | ESTUCHE Branca 750 2 vasos 1 mazo",
+  "stock": 2
+ },
+ {
+  "skuId": "c503c11e-2fb7-4d2e-b1d9-71c688db5dc1",
+  "nombre": "Branca | Miniatura Fernet Branca",
+  "stock": 180
+ },
+ {
+  "skuId": "1f29dc88-c3cc-4bfd-9ca1-893d5a847388",
+  "nombre": "Cagnoli | Cagnoli Picado Fino",
+  "stock": 1
+ },
+ {
+  "skuId": "25d276ca-3654-4568-95be-59c5876ee149",
+  "nombre": "Cagnoli | Cagnoli Picado Grueso",
+  "stock": 3
+ },
+ {
+  "skuId": "8e8d9310-fe7e-4604-9a72-1bb3d1c30a7c",
+  "nombre": "Cagnoli | Fuet Cagnoli Punto Justo",
+  "stock": 1
+ },
+ {
+  "skuId": "4ef33989-f917-462a-9691-c8878e485f2e",
+  "nombre": "Chacra | Salamin Picado Grueso CHACRA",
+  "stock": 3
+ },
+ {
+  "skuId": "3d48e9f7-44b9-4f1f-bf4a-edfdad7e1d67",
+  "nombre": "Cheetos | Cheetos ONDULADOS",
+  "stock": 1
+ },
+ {
+  "skuId": "09576d26-cf4c-4cba-a7f1-7ff2b568153b",
+  "nombre": "De Previa | Beer Pong Previa",
+  "stock": 3
+ },
+ {
+  "skuId": "c45bdfc3-b4f9-42f4-8f15-3c41c7eb507f",
+  "nombre": "Don David | Don David MALBEC ESTUCHE",
+  "stock": 4
+ },
+ {
+  "skuId": "75d6ef79-0fed-41d5-878c-b4590fae38a8",
+  "nombre": "Fika | ESTUCHE Botanicos cocteleria",
+  "stock": 1
+ },
+ {
+  "skuId": "5644fa8a-8321-4321-bbda-6b02dbe0d670",
+  "nombre": "Frutos Secos | Almendras",
+  "stock": 7
+ },
+ {
+  "skuId": "5d6558b1-d8d2-45a2-95ac-b658c05eceef",
+  "nombre": "Frutos Secos | Arándanos Frutos secos",
+  "stock": 19
+ },
+ {
+  "skuId": "e5255bb8-d8a4-4ab3-a1f7-9f93da845773",
+  "nombre": "Frutos Secos | Castañas Cajú",
+  "stock": 5
+ },
+ {
+  "skuId": "ca1a81a8-f424-4f4f-aed6-316d84b26fd4",
+  "nombre": "Frutos Secos | Chips de Banana",
+  "stock": 1
+ },
+ {
+  "skuId": "11a93b88-b278-43c8-a5ef-33b6f238fdc4",
+  "nombre": "Gizeh | Gizen Extra Fine",
+  "stock": 43
+ },
+ {
+  "skuId": "4b3fc094-57be-4bf8-910e-58d95773494d",
+  "nombre": "Golden Drak | Golden drak smoked",
+  "stock": 36
+ },
+ {
+  "skuId": "ad0ac8e3-8096-440e-8d13-f09a9d437f1d",
+  "nombre": "Holdmoser | Holdmoser",
+  "stock": 6
+ },
+ {
+  "skuId": "efee1b5b-b5c5-4d1f-b185-2ef02891d34d",
+  "nombre": "La casona | Salamin Picado Fino LA CASONA",
+  "stock": 2
+ },
+ {
+  "skuId": "ed7e487e-4907-461e-b404-4dd5f14fa827",
+  "nombre": "Laur | Aceite de oliva laur LATA",
+  "stock": 7
+ },
+ {
+  "skuId": "71e3da15-950e-400c-86d5-ca311735fda5",
+  "nombre": "Lay's | 3D ORIGINAL",
+  "stock": 1
+ },
+ {
+  "skuId": "4232d1c6-3ccc-4598-92e7-22bf6b0911e8",
+  "nombre": "Lay's | Pep",
+  "stock": 6
+ },
+ {
+  "skuId": "9c91c6b5-398f-491b-b354-8a2cda148131",
+  "nombre": "Los Lube | Provoleta",
+  "stock": 12
+ },
+ {
+  "skuId": "64e0fd79-98d4-4613-acbc-27c08a67481e",
+  "nombre": "Los Lube | Queso Gouda",
+  "stock": 4
+ },
+ {
+  "skuId": "e6589dc1-e9d3-4474-9bb9-73a5be247d1c",
+  "nombre": "Los Lube | Queso Reggianito",
+  "stock": 2
+ },
+ {
+  "skuId": "e0c56c5c-7f8e-4b08-8734-d060bc76dcd6",
+  "nombre": "Los Lube | Queso Saborizado",
+  "stock": 12
+ },
+ {
+  "skuId": "24fceaa1-fba4-453b-8b07-9bfaf362de0c",
+  "nombre": "Los Lube | Queso Sardo",
+  "stock": 4
+ },
+ {
+  "skuId": "9c05c61c-57bf-4d68-a454-aa706d211487",
+  "nombre": "Mac Barren | Tabaco Mac Barren #01 Original",
+  "stock": 29
+ },
+ {
+  "skuId": "096bd06b-41aa-4c09-ba34-ead9b1ad9fce",
+  "nombre": "Mac Barren | Tabaco Mac Barren #02 Vainilla",
+  "stock": 28
+ },
+ {
+  "skuId": "6636320d-08e4-44aa-82c4-174869071cef",
+  "nombre": "Mac Barren | Tabaco Mac Barren #05 Aromatic",
+  "stock": 13
+ },
+ {
+  "skuId": "d23e7553-647f-4816-abea-44b9c000a734",
+  "nombre": "Mac Barren | Tabaco Mac Barren #12 Manzana",
+  "stock": 25
+ },
+ {
+  "skuId": "55bad6ce-ee0d-4eed-a937-db466cd032ce",
+  "nombre": "Mac Barren | Tabaco Mac Barren #16 Chocolate",
+  "stock": 28
+ },
+ {
+  "skuId": "103adaed-d0ed-490b-acc5-c681b0348f32",
+  "nombre": "Mac Barren | Tabaco Mac Barren #225 Doble Vainilla",
+  "stock": 11
+ },
+ {
+  "skuId": "7b9b0502-f25c-4316-a574-8b68df2c3386",
+  "nombre": "Mac Barren | Tabaco Mac Barren Original Virginia",
+  "stock": 29
+ },
+ {
+  "skuId": "9c2e5c3f-caa6-4f43-8cf9-a93d8c322c0c",
+  "nombre": "Maní | Mani Cáscara",
+  "stock": 15
+ },
+ {
+  "skuId": "11bfe996-881c-4e72-ac37-002ad5f67618",
+  "nombre": "Maní | Maní Mix Cervecero",
+  "stock": 31
+ },
+ {
+  "skuId": "9ae5ac1f-49a5-46e5-91cf-b889f66cc29f",
+  "nombre": "Manitou | Tabaco Manitou Virginia Gold",
+  "stock": 14
+ },
+ {
+  "skuId": "d78512d0-143b-4923-bffc-c56af12a3310",
+  "nombre": "Merken | Picante Ahumado MERKEN",
+  "stock": 1
+ },
+ {
+  "skuId": "2c2becf0-92a7-47a9-a289-4b72aa4bd32e",
+  "nombre": "Merle | ESTUCHE MERLE RIVER CITRIV VASO",
+  "stock": 2
+ },
+ {
+  "skuId": "6fda5d04-2beb-483c-acf0-252e7be35452",
+  "nombre": "Mix | Mix Happy",
+  "stock": 3
+ },
+ {
+  "skuId": "b5df7d1c-4324-4a36-aa26-0089af9f96a1",
+  "nombre": "Mix | Mix Premium",
+  "stock": 6
+ },
+ {
+  "skuId": "9b2de25f-bf11-4b90-9b19-5fa0c0365a27",
+  "nombre": "Moe | Cuchillo Aspa de Ciervo 14cm",
+  "stock": 2
+ },
+ {
+  "skuId": "2f29c7e6-5c66-4812-bb9d-7e17ca22b99f",
+  "nombre": "Moe | Cuchillo Aspa de Ciervo 18cm",
+  "stock": 2
+ },
+ {
+  "skuId": "da683bb1-3e4d-42e7-927a-c18e1377da29",
+  "nombre": "Moe | Cuchillo Aspa de Cievo 20cm",
+  "stock": 1
+ },
+ {
+  "skuId": "603143e0-741c-44c0-af61-97efc6c2b830",
+  "nombre": "Moe | Cuchillo Criollo 16cm",
+  "stock": 1
+ },
+ {
+  "skuId": "57d57d2e-a038-412f-8ade-ec3253c10116",
+  "nombre": "Moe | Cuchillo Criollo 20cm",
+  "stock": 2
+ },
+ {
+  "skuId": "9fed395c-e344-442e-bdd3-7cbdcc430c64",
+  "nombre": "Moe | Cuchillo Filetero 12cm",
+  "stock": 2
+ },
+ {
+  "skuId": "cde360d8-b7da-46ad-97b4-cf459941d570",
+  "nombre": "Moe | Cuchillo Filetero 20cm",
+  "stock": 2
+ },
+ {
+  "skuId": "959bd34b-0678-482c-a341-368926276bc2",
+  "nombre": "Moe | Cuchillo Santoku 17cm",
+  "stock": 2
+ },
+ {
+  "skuId": "9f304bc6-78ed-4c7d-ae11-5f88b5ee34cb",
+  "nombre": "Moe | Cuchillo Santoku 20cm",
+  "stock": 2
+ },
+ {
+  "skuId": "95597880-4e3c-4add-8bf3-22d62530954d",
+  "nombre": "Moe | Dátiles",
+  "stock": 19
+ },
+ {
+  "skuId": "424f8c72-2bbf-47d0-8290-8cd98f05073b",
+  "nombre": "Moe | Escabeche Tatu Berenjena",
+  "stock": 2
+ },
+ {
+  "skuId": "5f37d776-8e0b-429a-aa04-fd01ea5bcfa9",
+  "nombre": "Moe | Escabeche Tatu Pollo",
+  "stock": 1
+ },
+ {
+  "skuId": "789ffd61-0fc2-410e-b5eb-37b5f665ea1c",
+  "nombre": "Moe | Estuche Beercraft 630cc x1",
+  "stock": 2
+ },
+ {
+  "skuId": "010358dc-bb07-470a-84ae-f674c15fa176",
+  "nombre": "Moe | Estuche Beercraft 630cc x2",
+  "stock": 2
+ },
+ {
+  "skuId": "a8c6b7f6-6baa-439a-ab99-713f7823bb89",
+  "nombre": "Moe | Estuche Beercraft 680cc x1",
+  "stock": 2
+ },
+ {
+  "skuId": "184d5724-4882-4e48-82f6-10ffe121aac7",
+  "nombre": "Moe | Estuche Beercraft 680cc x2",
+  "stock": 2
+ },
+ {
+  "skuId": "8d96905f-f794-4d83-bf61-616e5d0bfa42",
+  "nombre": "Moe | Estuche Champagne Negro x1",
+  "stock": 1
+ },
+ {
+  "skuId": "813646a5-4f55-4674-a93c-7c41d80c1990",
+  "nombre": "Moe | Estuche Champagne Negro x2",
+  "stock": 1
+ },
+ {
+  "skuId": "806d83af-8ebf-4b98-91d7-8dff97dbcb36",
+  "nombre": "Moe | Estuche Champagne Transparente x1",
+  "stock": 1
+ },
+ {
+  "skuId": "27f1b9d8-0fa0-4ed8-988d-f150358f700a",
+  "nombre": "Moe | Estuche Champagne Transparente x2",
+  "stock": 1
+ },
+ {
+  "skuId": "f6bf8d49-d604-4de4-a5fe-c4558dea21a7",
+  "nombre": "Moe | Estuche Chops x2",
+  "stock": 2
+ },
+ {
+  "skuId": "c27d5c86-15f1-407c-bdc3-18378e92e3aa",
+  "nombre": "Moe | Estuche Chops x4",
+  "stock": 1
+ },
+ {
+  "skuId": "cb728576-9e7a-47e1-b367-b7c4ea436632",
+  "nombre": "Moe | Estuche Colibri Negro x1",
+  "stock": 4
+ },
+ {
+  "skuId": "9281f6bb-c153-45ee-8e84-4eebf8fdf4bc",
+  "nombre": "Moe | Estuche Colibri Negro x2",
+  "stock": 4
+ },
+ {
+  "skuId": "6e1bd63b-4e29-47b7-a20f-9b020d44a07f",
+  "nombre": "Moe | Estuche Colibri Transparente x1",
+  "stock": 4
+ },
+ {
+  "skuId": "de7f96fa-e16a-4233-805f-17830aba5a5d",
+  "nombre": "Moe | Estuche Colibri Transparente x2",
+  "stock": 4
+ },
+ {
+  "skuId": "c4cdf6ff-c024-4fb5-9657-2a684afcd27b",
+  "nombre": "Moe | Estuche Fernet Blanco x1",
+  "stock": 2
+ },
+ {
+  "skuId": "0d2658bb-d9bd-4f87-bc77-26c2c0607707",
+  "nombre": "Moe | Estuche Fernet Blanco x2",
+  "stock": 2
+ },
+ {
+  "skuId": "7d7dc2e7-29e8-462e-a531-09e234e46a90",
+  "nombre": "Moe | Estuche Fernet Negro x1",
+  "stock": 2
+ },
+ {
+  "skuId": "cb68b561-47fc-4a84-bdce-d9682bae60d5",
+  "nombre": "Moe | Estuche Fernet Negro x2",
+  "stock": 2
+ },
+ {
+  "skuId": "209eba12-295e-4858-a4f4-18dbb3b014ed",
+  "nombre": "Moe | Estuche Fernet Transparente x1",
+  "stock": 2
+ },
+ {
+  "skuId": "3693b0d7-0c04-483b-a1b9-bd5a39f3c516",
+  "nombre": "Moe | Estuche Fernet Transparente x2",
+  "stock": 2
+ },
+ {
+  "skuId": "1b81e7f6-893d-40ca-99a7-bb527816d36b",
+  "nombre": "Moe | Estuche Gin x1",
+  "stock": 2
+ },
+ {
+  "skuId": "d61e8371-fa25-487f-9fb1-1a6e7f3c227e",
+  "nombre": "Moe | Estuche Mengus x2",
+  "stock": 2
+ },
+ {
+  "skuId": "d9ea7c43-ddd5-4640-aa9c-0744534bc0ac",
+  "nombre": "Moe | Estuche Strix Negro x2",
+  "stock": 4
+ },
+ {
+  "skuId": "5c1f1c11-c9ce-4aa3-b1d3-26de56c81015",
+  "nombre": "Moe | Estuche Strix Transparente x2",
+  "stock": 4
+ },
+ {
+  "skuId": "a703b4b0-4b8f-45ee-9b09-3b045f754b39",
+  "nombre": "Moe | Estuche Whisky x2",
+  "stock": 2
+ },
+ {
+  "skuId": "856949f1-830d-4265-bbfd-65c0d58e4519",
+  "nombre": "Moe | Hacha de Cocina",
+  "stock": 3
+ },
+ {
+  "skuId": "9f9b3654-500b-4731-a72a-3cac19f7cc46",
+  "nombre": "Moe | Juego Asador 14cm",
+  "stock": 2
+ },
+ {
+  "skuId": "6b5ccaa8-5f09-4320-b12e-e12e91dd18f6",
+  "nombre": "Moe | Juego Asador 16cm",
+  "stock": 2
+ },
+ {
+  "skuId": "1b1baa55-5c7d-4ba6-bad8-f1a0728e3d7e",
+  "nombre": "Moe | Juego Asador 20cm",
+  "stock": 2
+ },
+ {
+  "skuId": "7a517ce9-9944-44a1-a44f-0fc4846a8a59",
+  "nombre": "Moe | kiwi",
+  "stock": 11
+ },
+ {
+  "skuId": "a246eca4-8f4d-4562-9074-cf690e42b5d8",
+  "nombre": "Moe | Mani Pelado sin Sal",
+  "stock": 11
+ },
+ {
+  "skuId": "80344187-eaf2-4c33-bdd3-58ca09ac81f6",
+  "nombre": "Moe | Mani Saborizado",
+  "stock": 35
+ },
+ {
+  "skuId": "31e81177-9542-4ef7-b638-0dea65b37e14",
+  "nombre": "Moe | Mix frutos secos sin mani",
+  "stock": 12
+ },
+ {
+  "skuId": "a288cca3-e5ec-4ffb-911d-b453d3d80b5e",
+  "nombre": "Moe | Pasas de Uva Morenas",
+  "stock": 12
+ },
+ {
+  "skuId": "ad62c7f3-ea89-4f7c-80cf-7cd321c4bd3a",
+  "nombre": "Moe | Pasas de Uva Rubias",
+  "stock": 13
+ },
+ {
+  "skuId": "cca550e7-27ff-42d2-8d50-4563211e5b48",
+  "nombre": "Moe | Petaca 7oz",
+  "stock": 1
+ },
+ {
+  "skuId": "dd383518-6825-425d-a14f-df0880980c2f",
+  "nombre": "Moe | Petaca 8oz",
+  "stock": 1
+ },
+ {
+  "skuId": "28a4fb6e-b646-4f86-bdcd-2a02711cb45d",
+  "nombre": "Moe | Pistachos Salados CHICOS",
+  "stock": 16
+ },
+ {
+  "skuId": "cbbe8bf8-ed72-43d7-b1ef-c255453f48dd",
+  "nombre": "Moe | Set Asador cuchillo y tenedor",
+  "stock": 6
+ },
+ {
+  "skuId": "6d6d6312-bae2-4398-8918-dc7fce078984",
+  "nombre": "Moe | Tridente para Asado",
+  "stock": 2
+ },
+ {
+  "skuId": "8b79dbd1-1d67-4fbe-b894-f6f6fe846226",
+  "nombre": "Palermo | Set 4 Vasos Palermo",
+  "stock": 5
+ },
+ {
+  "skuId": "fde87286-b47c-4bba-a6b0-044860cd74c9",
+  "nombre": "Playita | Playita LAGER",
+  "stock": 3
+ },
+ {
+  "skuId": "552114ff-a332-4289-8616-f5395dd7e351",
+  "nombre": "Punte mes | Punte mes",
+  "stock": 28
+ },
+ {
+  "skuId": "11fe3095-729a-42fa-8f1f-6dc5d4bc0ed9",
+  "nombre": "Red Field | Tabaco Red Field 1 Natural",
+  "stock": 29
+ },
+ {
+  "skuId": "c533cbcb-f110-4c9a-bb42-464d525a3fbb",
+  "nombre": "Red Field | Tabaco Red Field 12 Virginia",
+  "stock": 20
+ },
+ {
+  "skuId": "19cd9591-3e71-49f2-9016-e97f4c2e530c",
+  "nombre": "Red Field | Tabaco Red Field 14 Premium Natural",
+  "stock": 28
+ },
+ {
+  "skuId": "9738a652-976d-4a8d-ae01-c6950c0ed7ed",
+  "nombre": "Red Field | Tabaco Red Field 2 Vainilla",
+  "stock": 14
+ },
+ {
+  "skuId": "db5546d1-3ce1-48df-89b9-44111e622aa0",
+  "nombre": "Red Field | Tabaco Red Field 4 American",
+  "stock": 29
+ },
+ {
+  "skuId": "5ec07e60-3b16-4e34-b8ac-f32c562e6732",
+  "nombre": "Sayri | Tabaco Sayri Amasado Nativo",
+  "stock": 5
+ },
+ {
+  "skuId": "7887fe7a-bf3a-43e9-bf86-2d05f0ea31aa",
+  "nombre": "Sayri | Tabaco Sayri Mezcla",
+  "stock": 4
+ },
+ {
+  "skuId": "7e9ed59a-30e2-496a-aff6-2e5cd9916996",
+  "nombre": "Sayri | Tabaco Sayri Mezcla Fuerte",
+  "stock": 5
+ },
+ {
+  "skuId": "a4cc11b0-34c3-4ae9-aa2b-842f2a4ec404",
+  "nombre": "Sayri | Tabaco Sayri Negro",
+  "stock": 2
+ },
+ {
+  "skuId": "b1f6d4a5-ea77-43d8-b9da-8347c1ffa154",
+  "nombre": "Sur de los Andes | SUR DE LOS ANDES CANASTA",
+  "stock": 4
+ },
+ {
+  "skuId": "3218e095-b60f-49ef-8df6-324fe3760ee0",
+  "nombre": "Tambo | Tambo DDL",
+  "stock": 21
+ },
+ {
+  "skuId": "f0994b1a-0372-4257-a2b3-5557614ff60c",
+  "nombre": "The Mula | Set 3 vasos THE MULA",
+  "stock": 2
+ }
+]

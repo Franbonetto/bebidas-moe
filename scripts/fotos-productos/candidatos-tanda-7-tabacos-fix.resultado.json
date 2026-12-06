@@ -1,0 +1,20 @@
+[
+ {
+  "skuId": "594fb864-dcd7-4f03-bbe1-98b127480572",
+  "nombre": "Argento | Tabaco Argento Uva #59",
+  "estado": "ok",
+  "fuente": "http://acdn-us.mitiendanube.com/stores/004/550/966/products/uvaargento-68ad8e86a5f0e2138817391904294662-640-0.webp"
+ },
+ {
+  "skuId": "52cb6754-0989-41f6-afa1-db1e66f2dc00",
+  "nombre": "Argento | Tabaco Argento Pipa Vainilla N°1",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/001/218/535/products/argenpipa1-6059a97e3992df6a4a17798925073700-480-0.webp"
+ },
+ {
+  "skuId": "11fe3095-729a-42fa-8f1f-6dc5d4bc0ed9",
+  "nombre": "Red Field | Tabaco Red Field 1 Natural",
+  "estado": "ok",
+  "fuente": "https://acdn-us.mitiendanube.com/stores/918/467/products/redfield-natural-1-fb43f48b50c861f8ba17131969777314-480-0.webp"
+ }
+]
