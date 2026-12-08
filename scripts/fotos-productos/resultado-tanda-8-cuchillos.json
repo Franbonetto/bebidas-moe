@@ -1,0 +1,62 @@
+[
+ {
+  "skuId": "603143e0-741c-44c0-af61-97efc6c2b830",
+  "nombre": "Moe | Cuchillo Criollo 16cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "57d57d2e-a038-412f-8ade-ec3253c10116",
+  "nombre": "Moe | Cuchillo Criollo 20cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "9fed395c-e344-442e-bdd3-7cbdcc430c64",
+  "nombre": "Moe | Cuchillo Filetero 12cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "cde360d8-b7da-46ad-97b4-cf459941d570",
+  "nombre": "Moe | Cuchillo Filetero 20cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "959bd34b-0678-482c-a341-368926276bc2",
+  "nombre": "Moe | Cuchillo Santoku 17cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "9f304bc6-78ed-4c7d-ae11-5f88b5ee34cb",
+  "nombre": "Moe | Cuchillo Santoku 20cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "856949f1-830d-4265-bbfd-65c0d58e4519",
+  "nombre": "Moe | Hacha de Cocina",
+  "estado": "ok"
+ },
+ {
+  "skuId": "9f9b3654-500b-4731-a72a-3cac19f7cc46",
+  "nombre": "Moe | Juego Asador 14cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "6b5ccaa8-5f09-4320-b12e-e12e91dd18f6",
+  "nombre": "Moe | Juego Asador 16cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "1b1baa55-5c7d-4ba6-bad8-f1a0728e3d7e",
+  "nombre": "Moe | Juego Asador 20cm",
+  "estado": "ok"
+ },
+ {
+  "skuId": "cbbe8bf8-ed72-43d7-b1ef-c255453f48dd",
+  "nombre": "Moe | Set Asador cuchillo y tenedor",
+  "estado": "ok"
+ },
+ {
+  "skuId": "6d6d6312-bae2-4398-8918-dc7fce078984",
+  "nombre": "Moe | Tridente para Asado",
+  "estado": "ok"
+ }
+]
