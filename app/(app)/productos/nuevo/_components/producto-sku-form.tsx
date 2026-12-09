@@ -108,8 +108,8 @@ export type SkuParaEditar = {
   marcaId: string;
   categoriaId: string;
   // Cuántas otras presentaciones cuelgan del mismo producto. Si hay, tocar
-  // el nombre/marca/categoría separa esta en un producto propio en vez de
-  // cambiárselo a todas.
+  // el nombre/marca separa esta en un producto propio en vez de cambiárselo
+  // a todas; tocar solo la categoría mueve el producto entero.
   hermanas: number;
   proveedores: { proveedorId: string; costoReferencia: string }[];
 };
@@ -452,8 +452,9 @@ export function ProductoSkuForm({
           <p className="mb-3 rounded-[6px] bg-info-bg px-[10px] py-[8px] text-[12.5px] text-info">
             Este producto tiene {skuEditar!.hermanas}{" "}
             {skuEditar!.hermanas === 1 ? "presentación más" : "presentaciones más"}. Si cambiás el
-            nombre, la marca o la categoría, esta se separa en un producto propio y las otras quedan
-            como están.
+            nombre o la marca, esta se separa en un producto propio y las otras quedan como están.
+            Si cambiás solo la categoría, se mueve el producto entero: también{" "}
+            {skuEditar!.hermanas === 1 ? "la otra presentación" : "las otras presentaciones"}.
           </p>
         )}
 

@@ -448,8 +448,10 @@ export type EditarSkuCompletoInput = {
   // El producto se edita desde la presentación, pero NO se arrastra a las
   // hermanas (pedido del usuario 2026-10-08: "cada producto se edita por
   // separado"). Si este SKU comparte producto con otras presentaciones y acá
-  // se cambia el nombre, la marca o la categoría, esta presentación se
-  // separa en un producto propio y las otras quedan como estaban.
+  // se cambia el nombre o la marca, esta presentación se separa en un
+  // producto propio y las otras quedan como estaban. Excepción (2026-12-09):
+  // si solo cambia la categoría, se mueve el producto entero, porque no
+  // puede haber dos productos con la misma marca y nombre.
   producto: {
     nombre: string;
     marca: { id: string } | { nombreNueva: string };
@@ -555,8 +557,20 @@ export async function editarSkuCompleto(
       .eq("producto_id", skuActual.producto_id)
       .neq("id", skuId);
 
-    if ((hermanas ?? 0) === 0) {
-      // Es la única presentación: se edita el producto en el lugar.
+    // Solo cambió la categoría (mismo nombre, misma marca): no se puede
+    // "separar" en un producto propio porque (marca, nombre) es único y
+    // volvería a caer en el mismo producto, dejando la categoría como estaba
+    // sin avisar (bug de los aceites Laur, 2026-12-09). La categoría es del
+    // producto, así que se mueve el producto entero con todas sus
+    // presentaciones (decidido por el usuario 2026-12-09).
+    const soloCambioCategoria =
+      productoActual != null &&
+      productoActual.nombre === nombreProducto &&
+      productoActual.marca_id === marcaId;
+
+    if ((hermanas ?? 0) === 0 || soloCambioCategoria) {
+      // Es la única presentación (o solo cambia la categoría): se edita el
+      // producto en el lugar.
       const { error } = await supabase
         .from("productos")
         .update({ nombre: nombreProducto, marca_id: marcaId, categoria_id: categoriaId })
