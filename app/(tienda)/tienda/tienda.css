@@ -80,6 +80,17 @@
   }
 }
 
+/* Flechas para seguir un riel con el mouse: en el celular el dedo ya lo
+   desplaza, así que solo aparecen donde hay puntero fino (computadora). */
+.tienda .riel-flecha {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tienda .riel-flecha {
+    display: flex;
+  }
+}
+
 /* ---- Hojas modales (<dialog>): carrito y mayoría de edad ---- */
 .tienda dialog {
   padding: 0;

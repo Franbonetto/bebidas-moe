@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { coincideFragmentos } from "@/lib/promociones";
 import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
 import { CombosRiel } from "./combos-riel";
 import { HeroTienda } from "./hero-tienda";
-import { IconoFlechaDer, IconoPin } from "./iconos";
+import { IconoFlechaDer, IconoFlechaIzq, IconoPin } from "./iconos";
 import { TarjetaProducto, tinteDe } from "./tarjeta-producto";
 import { useTienda } from "./tienda-provider";
 
@@ -145,7 +145,7 @@ export function CatalogoTienda() {
               {sucursal.nombre}
             </Link>
             <nav aria-label="Categorías" className="min-w-0 flex-1">
-              <ul className="riel flex gap-2 overflow-x-auto">
+              <RielCategorias ariaLabel="Categorías">
                 <li>
                   <Chip activo={categoria == null} onClick={() => elegirCategoria(null)}>
                     Todo
@@ -158,9 +158,9 @@ export function CatalogoTienda() {
                     </Chip>
                   </li>
                 ))}
-              </ul>
+              </RielCategorias>
               {hijas.length > 0 && (
-                <ul className="riel mt-2 flex gap-2 overflow-x-auto">
+                <RielCategorias ariaLabel="Subcategorías" className="mt-2">
                   <li>
                     <Chip chico activo={subcategoria == null} onClick={() => setSubcategoria(null)}>
                       Todas
@@ -173,7 +173,7 @@ export function CatalogoTienda() {
                       </Chip>
                     </li>
                   ))}
-                </ul>
+                </RielCategorias>
               )}
             </nav>
           </div>
@@ -275,6 +275,76 @@ export function CatalogoTienda() {
 // Dentro de una lista, lo que hay para pedir va primero y lo agotado al final.
 function conStockPrimero(a: SkuTienda, b: SkuTienda) {
   return Number(b.disponible) - Number(a.disponible);
+}
+
+// Riel de categorías con flechas para la computadora: en el celular el riel ya
+// se recorre con el dedo, pero con mouse no había forma de ver lo que quedaba
+// tapado más allá del borde de la pantalla.
+function RielCategorias({
+  children,
+  ariaLabel,
+  className = "",
+}: {
+  children: React.ReactNode;
+  ariaLabel: string;
+  className?: string;
+}) {
+  const ref = useRef<HTMLUListElement>(null);
+  const [puedeIzq, setPuedeIzq] = useState(false);
+  const [puedeDer, setPuedeDer] = useState(false);
+
+  const actualizar = useCallback(() => {
+    const el = ref.current;
+    if (!el) return;
+    setPuedeIzq(el.scrollLeft > 4);
+    setPuedeDer(el.scrollLeft < el.scrollWidth - el.clientWidth - 4);
+  }, []);
+
+  useEffect(() => {
+    actualizar();
+    const el = ref.current;
+    if (!el) return;
+    el.addEventListener("scroll", actualizar, { passive: true });
+    const obs = new ResizeObserver(actualizar);
+    obs.observe(el);
+    return () => {
+      el.removeEventListener("scroll", actualizar);
+      obs.disconnect();
+    };
+    // Se vuelve a medir si cambia el contenido (ej. aparecen las subcategorías).
+  }, [actualizar, children]);
+
+  function desplazar(sentido: 1 | -1) {
+    ref.current?.scrollBy({ left: sentido * ref.current.clientWidth * 0.75, behavior: "smooth" });
+  }
+
+  return (
+    <div className={`relative min-w-0 ${className}`}>
+      <ul ref={ref} aria-label={ariaLabel} className="riel riel-visible flex gap-2 overflow-x-auto">
+        {children}
+      </ul>
+      {puedeIzq && (
+        <button
+          type="button"
+          aria-label="Ver categorías anteriores"
+          onClick={() => desplazar(-1)}
+          className="riel-flecha absolute inset-y-0 left-0 w-9 items-center justify-center bg-gradient-to-r from-bg via-bg/95 to-transparent text-text-2 hover:text-text"
+        >
+          <IconoFlechaIzq className="h-5 w-5" />
+        </button>
+      )}
+      {puedeDer && (
+        <button
+          type="button"
+          aria-label="Ver más categorías"
+          onClick={() => desplazar(1)}
+          className="riel-flecha absolute inset-y-0 right-0 w-9 items-center justify-center bg-gradient-to-l from-bg via-bg/95 to-transparent text-text-2 hover:text-text"
+        >
+          <IconoFlechaDer className="h-5 w-5" />
+        </button>
+      )}
+    </div>
+  );
 }
 
 function Chip({
