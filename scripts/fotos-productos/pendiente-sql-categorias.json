@@ -7,5 +7,19 @@
   { "skuId": "adc4ca46-a668-4805-abdb-a5a50f9ab419", "nombre": "Aceituna Rosa" },
   { "skuId": "8cd1f9ad-6137-437d-aaed-6d9f7653f22a", "nombre": "Aceite de Oliva LAUR 1/2L" },
   { "skuId": "d4ffd28b-5e83-479f-a66a-f5c0f30b60eb", "nombre": "Aceto Millan PICANTE" },
-  { "skuId": "7237693b-ee76-4807-a2af-05364a768843", "nombre": "Aceto Millan TREBBIANO" }
+  { "skuId": "7237693b-ee76-4807-a2af-05364a768843", "nombre": "Aceto Millan TREBBIANO" },
+  { "skuId": "9dbfd388-0b83-4eef-8bb6-778116480f49", "nombre": "San Vicente 750cc" },
+  { "skuId": "ddb8fe77-560c-4250-8c10-81f29c7dcf4a", "nombre": "Velho barreiro gold" },
+  { "skuId": "2ee0d9d2-5ecc-436b-921d-eeaebea1aa1e", "nombre": "Las viudas black edittion" },
+  { "skuId": "9b9492d5-b760-44bb-a65f-9e9a05fdd499", "nombre": "Peñón Águila Wald Bierd Lata 473cc" },
+  { "skuId": "f61cce58-7347-47e7-8ad5-4f6d69b78212", "nombre": "Peñón Águila October Lata 473cc" },
+  { "skuId": "f904604f-5080-4297-9409-0f817fe4e788", "nombre": "Peñón Águila Mexican Lata 473cc" },
+  { "skuId": "a11d5ee0-4963-4c1c-af89-8ee31533209d", "nombre": "Fenchel Ipa Arg" },
+  { "skuId": "5d434ab9-d662-4092-be77-8a97a3c41e53", "nombre": "Dr Lemon VODKA PACK X6" },
+  { "skuId": "f0e027be-8152-46ec-8c2c-c231bf2b3d48", "nombre": "Dr Lemon Pack x6" },
+  { "skuId": "380a9050-8f0a-42b9-9819-4075187cc2b3", "nombre": "Fuego Negro DULCE NATURAL" },
+  { "skuId": "38dd80cb-c349-438a-be35-4ab9f949d428", "nombre": "Nave Robino BLEND DE BLANCAS" },
+  { "skuId": "75de1855-7722-4fbe-9207-95a0ad36c705", "nombre": "Alma Mora BLANCO DULCE" },
+  { "skuId": "b93ff5ab-ec9e-4850-a794-9e5592a6b4d0", "nombre": "Amansado pedro ximenez" },
+  { "skuId": "c3a136f9-c206-437d-8cbf-6b589bf07a9b", "nombre": "Etchart Privado TORRONTES" }
 ]
