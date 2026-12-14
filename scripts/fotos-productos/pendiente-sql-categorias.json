@@ -10,5 +10,8 @@
   { "skuId": "ddf67ed5-1bd2-4590-bf5e-ff480eaa2b35", "nombre": "Siempre Tengo un Plan B ROSÉ MALBEC PINOT NOIRE" },
   { "skuId": "02a635b8-c270-4e17-b2bd-b100f119044a", "nombre": "Lui BRUT NATURE PINOT" },
   { "skuId": "fd33e972-6088-4e4a-a59d-de9a480b9a7f", "nombre": "Chorizo Tipo Español CHACRA" },
-  { "skuId": "6300336f-7054-4dba-b893-b7e6eb189c52", "nombre": "Picada para 2" }
+  { "skuId": "6300336f-7054-4dba-b893-b7e6eb189c52", "nombre": "Picada para 2" },
+  { "skuId": "934966b5-cd32-45ba-9533-6bf3dcf358cd", "nombre": "Restinga Edición Limitada" },
+  { "skuId": "12d8c884-531e-4aa3-a72a-27c6a8ab6bba", "nombre": "Merle River Herbal" },
+  { "skuId": "f8eb406f-87df-4bde-9d63-095a19345d0c", "nombre": "Merle River Citric" }
 ]
