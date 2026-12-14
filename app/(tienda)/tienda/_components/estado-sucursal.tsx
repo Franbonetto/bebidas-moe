@@ -33,7 +33,7 @@ export function EstadoSucursal({
   className = "",
 }: {
   horarios: HorarioTramo[];
-  variante?: "claro" | "sobre-rojo";
+  variante?: "claro" | "sobre-rojo" | "sobre-foto";
   className?: string;
 }) {
   const estado = useEstadoHorario(horarios);
@@ -53,6 +53,20 @@ export function EstadoSucursal({
     : estado.proxima
       ? `Cerrado · abrimos ${estado.proxima.etiqueta}`
       : "Cerrado";
+
+  // Sobre la foto oscura: vidrio translúcido en vez de blanco pleno (una píldora
+  // blanca competiría con el cartel iluminado) y puntos más claros, que sobre
+  // negro se leen mejor que el verde y el ámbar de los fondos claros.
+  if (variante === "sobre-foto") {
+    return (
+      <span
+        className={`${base} bg-[rgba(255,255,255,0.14)] text-white ring-1 ring-inset ring-[rgba(255,255,255,0.22)] ${className}`}
+      >
+        <span className={`h-2 w-2 rounded-full ${estado.abierto ? "bg-[#4ade80]" : "bg-[#fbbf24]"}`} aria-hidden />
+        {texto}
+      </span>
+    );
+  }
 
   if (variante === "sobre-rojo") {
     return (

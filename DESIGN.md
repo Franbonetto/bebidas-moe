@@ -230,8 +230,11 @@ Celular: hoja inferior de hasta 88dvh con esquinas superiores de 16px; md+: pane
 ### Barra inferior del pedido
 Solo celular. Rojo Moe, 56px, radio 16px: contador en círculo blanco, "Ver pedido" y total en efectivo. Aparece al sumar el primer producto; se oculta en checkout, seguimiento y con el carrito abierto.
 
+### Hero de Olavarría (con foto)
+Solo la sucursal Olavarría (`slug === "olavarria"`, ver `hero-tienda.tsx`) cambia el hero rojo por la foto de su fachada de noche; Laprida conserva el rojo. El cartel iluminado es el protagonista: fondo casi negro `#010103` (el mismo de los bordes de la foto, así no hay costura), radio 16px, borde `border`. Tres composiciones: celular (foto 2,2:1 recortada a los costados, contenido abajo sobre el negro), tablet (foto 2,4:1, título y estado a la izquierda, botón a la derecha) y escritorio desde `lg` (texto a la izquierda, foto al 62% del ancho, 64% desde `xl`, alto fijo de 320/340px, degradado corto en el borde izquierdo de la foto). Las garantías van en una franja blanca pegada abajo, no sobre la foto. Botón "Ver productos" rojo Moe (acción), estado en píldora de vidrio (`variante="sobre-foto"`) y foco blanco (`.sobre-oscuro`). Las imágenes (WebP en tres anchos, saturación −18% horneada) salen de `scripts/hero-olavarria/generar.mjs`. Excepción a "Una Sola Orden": acá el hero grande no es rojo, y el rojo queda solo en el botón.
+
 ### Estado de sucursal
-Píldora de 32px con punto: verde (abierto) o amarillo (cerrado), con variante blanca sobre el hero.
+Píldora de 32px con punto: verde (abierto) o amarillo (cerrado), con variante blanca sobre el hero rojo y variante de vidrio sobre la foto de Olavarría.
 
 ### Named Rules
 **The Pulgar Rule.** Todo lo tocable mide 44px o más, y la acción principal vive en la mitad inferior de la pantalla en celular.

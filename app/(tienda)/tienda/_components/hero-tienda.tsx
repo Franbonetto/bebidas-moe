@@ -1,31 +1,19 @@
 "use client";
 
 import { EstadoSucursal, useEstadoHorario } from "./estado-sucursal";
-import { IconoBilletes, IconoMoto, IconoSinRegistro } from "./iconos";
+import { GARANTIAS } from "./garantias";
+import { HeroOlavarria } from "./hero-olavarria";
 import { useTienda } from "./tienda-provider";
 
-// Las tres razones por las que se pide acá y no en la tienda de la competencia.
-// Cada una responde una duda que frena un pedido: cuándo llega, cómo se paga
-// y si hay que registrarse. Van como lista, sin tarjetas.
-const GARANTIAS = [
-  {
-    icono: IconoMoto,
-    corto: "Envío en el momento",
-    largo: "Dentro del horario de la sucursal",
-  },
-  {
-    icono: IconoBilletes,
-    corto: "Efectivo o transferencia",
-    largo: "En efectivo al recibir, o transferís",
-  },
-  {
-    icono: IconoSinRegistro,
-    corto: "Sin registrarte",
-    largo: "Sin cuenta y sin DNI",
-  },
-] as const;
-
+// Olavarría tiene portada con la foto de su fachada; el resto de las
+// sucursales conserva el hero rojo. Se decide por el slug (sale del nombre,
+// ver lib/tienda/slug.ts), igual que la URL de la tienda.
 export function HeroTienda() {
+  const { sucursal } = useTienda();
+  return sucursal.slug === "olavarria" ? <HeroOlavarria /> : <HeroRojo />;
+}
+
+function HeroRojo() {
   const { sucursal } = useTienda();
   const estado = useEstadoHorario(sucursal.horarios);
   const cerrado = estado !== null && !estado.abierto;

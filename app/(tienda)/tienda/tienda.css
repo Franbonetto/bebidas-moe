@@ -21,8 +21,10 @@
   outline: 2px solid var(--moe);
   outline-offset: 2px;
 }
-/* Sobre el fondo rojo el foco es blanco. */
-.tienda .sobre-rojo :focus-visible {
+/* Sobre el fondo rojo (hero de Laprida) y sobre la foto oscura (hero de
+   Olavarría) el foco es blanco: el rojo no se vería. */
+.tienda .sobre-rojo :focus-visible,
+.tienda .sobre-oscuro :focus-visible {
   outline-color: #fff;
 }
 
