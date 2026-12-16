@@ -1,0 +1,48 @@
+[
+ {
+  "skuId": "182e247c-e547-4528-be68-59383e4db3d0",
+  "nombre": "Santa Julia Estuche 2 Vasos",
+  "urls": [
+   "https://casadevinosmendoza.com.ar/wp-content/uploads/2022/04/estuche-vino-santa-julia-varietal-chenin-dulce-natural.jpg",
+   "https://acdn-us.mitiendanube.com/stores/001/129/542/products/santa-julia-chenin-estuche-21-e1860f091334edcf2316554817807674-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "dfd79e4f-2be4-4753-ae47-2b0aa6f00d46",
+  "nombre": "Benjamín Sauvignon 750cc",
+  "urls": [
+   "https://www.nietosenetiner.com.ar/wp-content/uploads/2019/11/Benjamin_Sauvignon-Blanc_2023.png",
+   "http://mycava.com/cdn/shop/files/benjaminnn.jpg?v=1739994447"
+  ]
+ },
+ {
+  "skuId": "c7ee67bb-078c-47d3-8d16-9ee00b54ab93",
+  "nombre": "Finca Las Moras Blanco 750cc",
+  "urls": [
+   "https://dislicores.com/cdn/shop/files/108086-VINO-LAS-MORAS-SAUVIGNON-BLANC-ML-2.png?v=1775840531&width=1000",
+   "https://i5-mx.walmartimages.com/asr/f44cdc02-22c9-4e78-9b2f-421c922c2d91.89ff4f2cd0db1d12826ad5dba0ea73e2.jpeg"
+  ]
+ },
+ {
+  "skuId": "18f84edf-7ea1-4a24-84b2-70d3ec13d149",
+  "nombre": "Fausto x2 (750cc)",
+  "urls": [
+   "https://acdn-us.mitiendanube.com/stores/008/237/280/products/mp_drinks_fausto_malbec_estuche_1240x1268-7b8d28f0855f79e21a17948582325066-1024-1024.webp"
+  ]
+ },
+ {
+  "skuId": "45e6f22c-b688-4a2e-b340-1cbfb9457c6e",
+  "nombre": "Mosquita Muerta 3L",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/211/660/products/mosquita-3-litros1-7897e32452f682d4a716875425981135-640-0.webp",
+   "https://acdn-us.mitiendanube.com/stores/001/211/660/products/mosquita-3-litro-abierto1-6260c940a6a78d283a16875425980759-640-0.webp"
+  ]
+ },
+ {
+  "skuId": "3b0a396d-cd8a-4717-9769-8166faf99ac2",
+  "nombre": "Cosecha Tardía Blanco 750cc",
+  "urls": [
+   "http://acdn-us.mitiendanube.com/stores/001/211/660/products/cosecha_tardia_blanco_-_nueva_etiqueta-photoroom-f6ff39e838f9d09b2617616829573824-640-0.webp"
+  ]
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "skuId": "182e247c-e547-4528-be68-59383e4db3d0",
+  "nombre": "Santa Julia Estuche 2 Vasos",
+  "estado": "ok"
+ },
+ {
+  "skuId": "dfd79e4f-2be4-4753-ae47-2b0aa6f00d46",
+  "nombre": "Benjamín Sauvignon 750cc",
+  "estado": "ok"
+ },
+ {
+  "skuId": "c7ee67bb-078c-47d3-8d16-9ee00b54ab93",
+  "nombre": "Finca Las Moras Blanco 750cc",
+  "estado": "ok"
+ },
+ {
+  "skuId": "18f84edf-7ea1-4a24-84b2-70d3ec13d149",
+  "nombre": "Fausto x2 (750cc)",
+  "estado": "ok"
+ },
+ {
+  "skuId": "45e6f22c-b688-4a2e-b340-1cbfb9457c6e",
+  "nombre": "Mosquita Muerta 3L",
+  "estado": "ok"
+ }
+]
