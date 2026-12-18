@@ -1,0 +1,20 @@
+[
+ {
+  "skuId": "19055921-c83a-4684-ade2-f5a763d1a7a8",
+  "nombre": "Coca Cola Zero 2.25 Pack x6",
+  "estado": "ok",
+  "fuente": "foto de la unidad 2.25L + etiqueta x6"
+ },
+ {
+  "skuId": "91af5d5a-8089-469f-a0eb-f2feab321157",
+  "nombre": "Coca Cola Zero 1.5L Pack x6",
+  "estado": "ok",
+  "fuente": "https://resources.coca-colaentuhogar.com/media/catalog/product/1/6/164047_1.png"
+ },
+ {
+  "skuId": "abfdd580-9520-4326-a726-3ee95e4be0f5",
+  "nombre": "Soda Ivess Sifón",
+  "estado": "ok",
+  "fuente": "archivo del usuario"
+ }
+]

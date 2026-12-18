@@ -1,0 +1,38 @@
+[
+ {
+  "skuId": "76e67fe3-0a54-47b3-bc24-24b4e575bc8b",
+  "nombre": "Brahma Limón",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Limon_Frente%20%281%29_0.png"
+ },
+ {
+  "skuId": "7670878a-c3b1-4cc8-9265-a7a3f334f80f",
+  "nombre": "Brahma Limón pack x24",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Limon_Frente%20%281%29_0.png"
+ },
+ {
+  "skuId": "a4825a9a-4a1b-47cd-a6e1-9135744c661d",
+  "nombre": "Brahma Limón pack x6",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Limon_Frente%20%281%29_0.png"
+ },
+ {
+  "skuId": "6fc22c9e-b0c7-42c8-849b-8f9533876df4",
+  "nombre": "Brahma Pomelo",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Pomelo_Frente%20%281%29.png"
+ },
+ {
+  "skuId": "657e1e8d-bd34-4b04-a8a4-1ee3b7af01cf",
+  "nombre": "Brahma Pomelo pack x24",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Pomelo_Frente%20%281%29.png"
+ },
+ {
+  "skuId": "5b81e4b3-3f03-4216-8b5a-995a6c79b0de",
+  "nombre": "Brahma Pomelo pack x6",
+  "estado": "ok",
+  "fuente": "https://www.brahma.com.ar/sites/g/files/wnfebl12716/files/Brahma_Ft_Pomelo_Frente%20%281%29.png"
+ }
+]
