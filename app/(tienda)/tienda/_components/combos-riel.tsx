@@ -29,8 +29,16 @@ export function CombosRiel() {
             0,
           );
           const ahorro = Math.max(0, lista - total);
+          // Una foto por unidad que trae el combo (2 × Tonel = dos Tonel), hasta 4.
+          const fotos = c.items
+            .flatMap((i) => {
+              const s = skuPorId.get(i.skuId);
+              if (!s?.imagenUrl) return [];
+              return Array.from({ length: i.cantidadRequerida }, () => ({ src: s.imagenUrl!, ml: s.volumenMl }));
+            })
+            .slice(0, MAX_FOTOS);
           // Un ahorro de unos pesos no es un argumento: solo se muestra si pesa (2% o más).
-          return { ...c, total, ahorro: lista > 0 && ahorro / lista >= 0.02 ? ahorro : 0 };
+          return { ...c, total, fotos, ahorro: lista > 0 && ahorro / lista >= 0.02 ? ahorro : 0 };
         }),
     [catalogo.combos, skuPorId],
   );
@@ -74,6 +82,7 @@ export function CombosRiel() {
             key={c.id}
             nombre={normalizarNombre(c.nombre)}
             total={c.total}
+            fotos={c.fotos}
             ahorro={c.ahorro}
             contenido={c.items
               .map((i) => {
@@ -91,9 +100,54 @@ export function CombosRiel() {
   );
 }
 
+type FotoCombo = { src: string; ml: number | null };
+
+const MAX_FOTOS = 4;
+
+// Ancho de cada foto (en % del recuadro) y cuánto se pisa con la anterior, según
+// cuántas hay. Las fotos son cuadradas con aire alrededor, así que pisarlas no
+// tapa ningún producto.
+const DISPOSICION = [
+  { ancho: 76, solape: 0 },
+  { ancho: 76, solape: 0 },
+  { ancho: 72, solape: 24 },
+  { ancho: 54, solape: 10 },
+  { ancho: 40, solape: 8 },
+] as const;
+
+// Una lata de 225 ml al lado de una gaseosa de 2,25 L tiene que verse más chica:
+// la altura real no crece con el volumen, por eso la raíz (3 L = tamaño completo).
+function factorTamano(ml: number | null): number {
+  if (ml == null) return 0.8;
+  return 0.42 + 0.58 * Math.min(1, (ml / 3000) ** 0.35);
+}
+
+// Las fotos de cada producto, juntas sobre el gris de la tarjeta. Se arma sola
+// con las fotos de los productos del combo: no hay imagen aparte que mantener.
+function ComboFotos({ fotos }: { fotos: FotoCombo[] }) {
+  const { ancho, solape } = DISPOSICION[fotos.length];
+  return (
+    <div aria-hidden className="-mt-1 mb-2 flex aspect-[4/3] items-end justify-center overflow-hidden">
+      {fotos.map((f, i) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={`${f.src}-${i}`}
+          src={f.src}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="aspect-square shrink-0 object-contain mix-blend-multiply"
+          style={{ width: `${ancho * factorTamano(f.ml)}%`, marginLeft: i === 0 ? 0 : `-${solape}%` }}
+        />
+      ))}
+    </div>
+  );
+}
+
 function ComboTarjeta({
   nombre,
   total,
+  fotos,
   ahorro,
   contenido,
   ancho,
@@ -101,6 +155,7 @@ function ComboTarjeta({
 }: {
   nombre: string;
   total: number;
+  fotos: FotoCombo[];
   ahorro: number;
   contenido: string;
   ancho: string;
@@ -118,6 +173,7 @@ function ComboTarjeta({
 
   return (
     <li className={`flex flex-col rounded-2xl border border-border bg-bg-2 p-4 ${ancho}`}>
+      {fotos.length > 0 && <ComboFotos fotos={fotos} />}
       <h3 className="line-clamp-2 font-display text-[18px] font-bold leading-tight tracking-tight text-balance">
         {nombre}
       </h3>

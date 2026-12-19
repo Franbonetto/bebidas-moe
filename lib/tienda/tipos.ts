@@ -31,6 +31,9 @@ export type SkuTienda = {
   // "Pack x6 · 473 ml", "750 ml"
   presentacion: string;
   imagenUrl: string | null;
+  // Volumen de una unidad en ml (null si el SKU se mide en gramos o unidades):
+  // solo sirve para dibujar los combos con tamaños creíbles.
+  volumenMl: number | null;
   categoriaId: string;
   // Lo que sale pagando en efectivo (con el descuento de categoría o el
   // precio en efectivo propio del SKU, si lo tiene).

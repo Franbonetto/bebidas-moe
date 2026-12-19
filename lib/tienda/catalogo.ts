@@ -26,6 +26,12 @@ function hhmm(t: string): string {
   return t.slice(0, 5);
 }
 
+function volumenEnMl(volumen: number, unidad: string): number | null {
+  if (unidad === "ml") return volumen;
+  if (unidad === "l") return volumen * 1000;
+  return null;
+}
+
 export async function cargarSucursalesTienda(): Promise<SucursalTienda[]> {
   const sb = createAdminClient();
 
@@ -207,6 +213,7 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
         unidades_contenidas: s.unidades_contenidas,
       }),
       imagenUrl: s.imagen_url,
+      volumenMl: volumenEnMl(s.volumen, s.unidad_volumen),
       categoriaId,
       precioEfectivo: precio.precioEfectivo,
       precioLista: precio.precioBase,
