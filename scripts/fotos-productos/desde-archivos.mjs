@@ -9,7 +9,7 @@ const [mapeo, salidaResultado] = process.argv.slice(2);
 const destinoDir = path.join(process.cwd(), "public", "productos");
 const LADO = 600, MARGEN = 40;
 
-async function normalizar(buf, recorte, etiqueta) {
+async function normalizar(buf, recorte, etiqueta, minimo = 250) {
   let base = sharp(buf);
   if (recorte) {
     const m = await sharp(buf).metadata();
@@ -23,7 +23,7 @@ async function normalizar(buf, recorte, etiqueta) {
   const plana = await base.flatten({ background: "#ffffff" }).toBuffer();
   const recortada = await sharp(plana).trim({ background: "#ffffff", threshold: 14 }).toBuffer();
   const meta = await sharp(recortada).metadata();
-  if (Math.max(meta.width ?? 0, meta.height ?? 0) < 250) throw new Error(`resolucion muy baja (${meta.width}x${meta.height})`);
+  if (Math.max(meta.width ?? 0, meta.height ?? 0) < minimo) throw new Error(`resolucion muy baja (${meta.width}x${meta.height})`);
   if (etiqueta) {
     // Pack: la foto de la unidad con "x6" abajo, en una pastilla gris clara.
     const producto = await sharp(recortada)
@@ -51,7 +51,7 @@ async function normalizar(buf, recorte, etiqueta) {
 const resultado = [];
 for (const c of JSON.parse(fs.readFileSync(mapeo, "utf8"))) {
   try {
-    fs.writeFileSync(path.join(destinoDir, `${c.skuId}.webp`), await normalizar(fs.readFileSync(c.archivo), c.recorte, c.etiqueta));
+    fs.writeFileSync(path.join(destinoDir, `${c.skuId}.webp`), await normalizar(fs.readFileSync(c.archivo), c.recorte, c.etiqueta, c.minimo));
     resultado.push({ skuId: c.skuId, nombre: c.nombre, estado: "ok", fuente: "archivo del usuario" });
   } catch (e) {
     resultado.push({ skuId: c.skuId, nombre: c.nombre, estado: "fallo", errores: [e.message] });
