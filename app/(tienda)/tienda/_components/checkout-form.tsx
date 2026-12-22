@@ -4,11 +4,13 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState, useTransition } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
+import { guardarPedidoLocal } from "@/lib/tienda/pedidos-locales";
 import { normalizarNombre, textoProductos } from "@/lib/tienda/texto";
 import type { MedioPagoWeb } from "@/lib/tienda/transferencia";
 import { confirmarPedidoWeb } from "../actions";
 import { useEstadoHorario } from "./estado-sucursal";
 import { IconoAbajo, IconoBilletes, IconoFlechaIzq, IconoLocal, IconoMoto, IconoTransferencia } from "./iconos";
+import { ENVIO_APARTE, ENVIO_AL_REPARTIDOR, efectivoSegunModalidad } from "./textos-pedido";
 import { useTienda } from "./tienda-provider";
 
 type Errores = Partial<Record<"nombre" | "telefono" | "direccion" | "mayor", string>>;
@@ -57,14 +59,14 @@ export function CheckoutForm() {
     );
   }
 
-  const costoEnvio = modalidad === "envio" ? sucursal.costoEnvio : 0;
-  // Un solo total a la vista: el del medio elegido. Con transferencia los
-  // productos van a precio de lista (sin promos) y el envío nunca entra en la
-  // transferencia: se paga en efectivo al repartidor.
+  // Un solo monto a la vista: el de los productos según el medio elegido. Con
+  // transferencia van a precio de lista (sin promos). El envío no entra en
+  // ningún total: se abona aparte, al repartidor, al momento de la entrega
+  // (2026-12-22). Con retiro no hay envío y el monto es el total.
+  const esEnvio = modalidad === "envio";
   const porTransferencia = medioPago === "transferencia";
   const totalProductos = porTransferencia ? cotizacion.totalLista : cotizacion.totalEfectivo;
   const itemsDelMedio = porTransferencia ? cotizacion.itemsLista : cotizacion.items;
-  const totalConEnvio = totalProductos + (costoEnvio ?? 0);
   const hayDiferencia = cotizacion.totalLista > cotizacion.totalEfectivo;
 
   function validar(): Errores {
@@ -107,6 +109,13 @@ export function CheckoutForm() {
       });
 
       if (resultado.ok) {
+        // Referencia segura en este dispositivo (sin datos personales) para volver desde "Mis pedidos".
+        guardarPedidoLocal({
+          codigo: resultado.codigo,
+          numero: null,
+          sucursal: sucursal.slug,
+          creadoEn: new Date().toISOString(),
+        });
         vaciar();
         router.push(`/tienda/${sucursal.slug}/pedido/${resultado.codigo}`);
         return;
@@ -146,49 +155,22 @@ export function CheckoutForm() {
             Promo aplicada: {cotizacion.promociones.map(normalizarNombre).join(", ")}
           </div>
         )}
-        <div className="flex justify-between">
-          <dt className="text-text-2">{porTransferencia ? "Productos, por transferencia" : "Productos, en efectivo"}</dt>
-          <dd className="tabular-nums">{formatoMoneda.format(totalProductos)}</dd>
+        <div className="flex items-baseline justify-between">
+          <dt className={esEnvio ? "text-text-2" : "text-[16px] font-semibold"}>{esEnvio ? "Subtotal" : "Total"}</dt>
+          <dd className="text-[24px] font-semibold tabular-nums leading-none">{formatoMoneda.format(totalProductos)}</dd>
         </div>
-        {modalidad === "envio" && (
-          <div className="flex justify-between">
-            <dt className="text-text-2">Envío (a cargo tuyo)</dt>
-            <dd className="tabular-nums">{costoEnvio == null ? "A confirmar" : formatoMoneda.format(costoEnvio)}</dd>
+        {esEnvio && (
+          <div className="flex justify-between text-[14px]">
+            <dt className="text-text-2">Envío</dt>
+            <dd className="text-text-2">{ENVIO_APARTE}</dd>
           </div>
         )}
-        <div className="flex items-baseline justify-between border-t border-border pt-3">
-          <dt className="text-[16px] font-semibold">Total</dt>
-          <dd className="text-[24px] font-semibold tabular-nums leading-none">{formatoMoneda.format(totalConEnvio)}</dd>
-        </div>
       </dl>
-
-      {modalidad === "envio" && costoEnvio == null && (
-        <p className="mt-3 text-[13px] leading-snug text-text-2">
-          Te confirmamos el costo del envío antes de despachar. No se suma hasta que lo acordemos con vos.
-        </p>
-      )}
-      {porTransferencia && modalidad === "envio" && (
-        <p className="mt-3 text-[13px] leading-snug text-text-2">
-          Transferís solo los productos ({formatoMoneda.format(totalProductos)}). El envío lo pagás en efectivo al
-          repartidor cuando te lo lleva.
-        </p>
-      )}
-      {porTransferencia && hayDiferencia && (
-        <p className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-[13px] leading-snug text-warn">
-          Las promos y el precio en efectivo no aplican a la transferencia. En efectivo los productos salen{" "}
-          {formatoMoneda.format(cotizacion.totalEfectivo)}.
-        </p>
-      )}
-      {!porTransferencia && hayDiferencia && (
-        <p className="mt-3 text-[13px] leading-snug text-text-2">
-          Si pagás por transferencia, los productos salen {formatoMoneda.format(cotizacion.totalLista)}.
-        </p>
-      )}
     </>
   );
 
   return (
-    <div className="mx-auto max-w-[1040px] px-3 pb-32 pt-5 sm:px-4 lg:pb-14 lg:pt-8">
+    <div className="mx-auto max-w-[1040px] px-3 pb-28 pt-3 sm:px-4 lg:pb-14 lg:pt-8">
       <Link
         href={`/tienda/${sucursal.slug}`}
         className="press -ml-2 inline-flex h-11 items-center gap-1.5 rounded-lg px-2 text-[14.5px] font-medium text-text-2 hover:text-text"
@@ -198,34 +180,34 @@ export function CheckoutForm() {
       </Link>
 
       <div className="mt-2 grid gap-8 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start lg:gap-12">
-        <form id="pedido-form" onSubmit={enviar} noValidate className="space-y-7">
+        <form id="pedido-form" onSubmit={enviar} noValidate className="space-y-6">
           <div>
-            <h1 className="font-display text-[32px] font-bold leading-tight tracking-tight md:text-[40px]">
+            <h1 className="font-display text-[30px] font-bold leading-tight tracking-tight md:text-[40px]">
               Confirmá tu pedido
             </h1>
-            <p className="mt-1.5 text-[15px] text-text-2">
-              Sin registrarte y sin DNI. Pedís desde <strong className="font-semibold text-text">{sucursal.nombre}</strong>.
+            <p className="mt-1 text-[15px] text-text-2">
+              Pedís desde <strong className="font-semibold text-text">{sucursal.nombre}</strong>, sin registrarte.
             </p>
           </div>
 
           {estado && (
             <p
-              className={`rounded-xl px-4 py-3 text-[14.5px] ${estado.abierto ? "bg-ok-bg text-ok" : "bg-warn-bg text-warn"}`}
+              className={`rounded-xl px-4 py-2.5 text-[14.5px] ${estado.abierto ? "bg-ok-bg text-ok" : "bg-warn-bg text-warn"}`}
             >
               {estado.abierto
                 ? "Estamos abiertos: tu pedido sale en el momento."
-                : `Ahora estamos cerrados: tu pedido queda programado para ${estado.proxima?.etiqueta ?? "cuando abramos"}.`}
+                : `Estamos cerrados: tu pedido queda programado para ${estado.proxima?.etiqueta ?? "cuando abramos"}.`}
             </p>
           )}
 
           {/* Resumen plegable: solo en el celular. En pantallas grandes va al costado. */}
           <details className="group rounded-xl border border-border lg:hidden">
             <summary className="flex h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
-              <span>
+              <span className="min-w-0 truncate">
                 Tu pedido <span className="text-text-2">· {textoProductos(cotizacion.unidades)}</span>
               </span>
-              <span className="flex items-center gap-2">
-                <span className="font-semibold tabular-nums">{formatoMoneda.format(totalConEnvio)}</span>
+              <span className="flex shrink-0 items-center gap-2">
+                <span className="font-semibold tabular-nums">{formatoMoneda.format(totalProductos)}</span>
                 <IconoAbajo className="h-5 w-5 text-text-2 transition-transform duration-200 group-open:rotate-180" />
               </span>
             </summary>
@@ -233,7 +215,7 @@ export function CheckoutForm() {
           </details>
 
           <fieldset>
-            <legend className="mb-2.5 text-[15px] font-semibold">¿Cómo lo querés?</legend>
+            <legend className="mb-2 text-[15px] font-semibold">¿Cómo lo querés?</legend>
             <div className="grid grid-cols-2 gap-3">
               {(
                 [
@@ -264,20 +246,15 @@ export function CheckoutForm() {
               ))}
             </div>
             {modalidad === "retiro" && sucursal.direccion && (
-              <p className="mt-2.5 text-[14px] text-text-2">
-                Retirás en {sucursal.direccion}, {sucursal.nombre}.
+              <p className="mt-2 text-[14px] text-text-2">
+                Retirás en {sucursal.direccion}
+                {sucursal.direccion.toLowerCase().includes(sucursal.nombre.toLowerCase()) ? "" : `, ${sucursal.nombre}`}.
               </p>
             )}
-            {modalidad === "envio" && (
-              <p className="mt-2.5 text-[14px] leading-snug text-text-2">
-                {sucursal.costoEnvio == null
-                  ? "El costo del envío se confirma con vos antes de despachar."
-                  : `El envío cuesta ${formatoMoneda.format(sucursal.costoEnvio)} y se suma al total.`}
-              </p>
-            )}
+            {esEnvio && <p className="mt-2 text-[14px] leading-snug text-text-2">{ENVIO_AL_REPARTIDOR}</p>}
           </fieldset>
 
-          <div className="space-y-5">
+          <div className="space-y-4">
             <Campo id="nombre" etiqueta="Nombre" error={errores.nombre}>
               <input
                 id="campo-nombre"
@@ -290,7 +267,7 @@ export function CheckoutForm() {
               />
             </Campo>
 
-            <Campo id="telefono" etiqueta="Teléfono" ayuda="Con código de área, por si necesitamos avisarte." error={errores.telefono}>
+            <Campo id="telefono" etiqueta="Teléfono" ayuda="Con código de área. Sirve para ver tu pedido después." error={errores.telefono}>
               <input
                 id="campo-telefono"
                 value={telefono}
@@ -342,11 +319,11 @@ export function CheckoutForm() {
           </div>
 
           <fieldset>
-            <legend className="mb-2.5 text-[15px] font-semibold">¿Cómo pagás?</legend>
+            <legend className="mb-2 text-[15px] font-semibold">¿Cómo pagás?</legend>
             <div className="grid grid-cols-2 gap-3">
               {(
                 [
-                  ["efectivo", "Efectivo", modalidad === "envio" ? "Al repartidor" : "En el local", IconoBilletes],
+                  ["efectivo", "Efectivo", "Con promos", IconoBilletes],
                   ["transferencia", "Transferencia", "Precio de lista", IconoTransferencia],
                 ] as const
               ).map(([valor, titulo, detalle, Icono]) => (
@@ -374,15 +351,12 @@ export function CheckoutForm() {
             </div>
 
             {medioPago === "efectivo" ? (
-              <div className="mt-3 rounded-xl bg-bg-2 p-4">
-                <p className="text-[14px] leading-snug text-text-2">
-                  Pagás {modalidad === "envio" ? "al recibir el pedido" : "en el local"}, con billete. Los precios con
-                  promo valen pagando en efectivo.
-                </p>
-                {modalidad === "envio" && (
-                  <div className="mt-3">
+              <div className="mt-2.5 rounded-xl bg-bg-2 px-4 py-3">
+                <p className="text-[14px] leading-snug text-text-2">{efectivoSegunModalidad(modalidad)}</p>
+                {esEnvio && (
+                  <div className="mt-2.5">
                     <label htmlFor="campo-paga-con" className="mb-1.5 block text-[14px] font-medium">
-                      ¿Con cuánto pagás? <span className="font-normal text-text-2">(opcional, para llevarte el vuelto)</span>
+                      ¿Con cuánto abonás? <span className="font-normal text-text-2">(Opcional)</span>
                     </label>
                     <input
                       id="campo-paga-con"
@@ -396,12 +370,14 @@ export function CheckoutForm() {
                 )}
               </div>
             ) : (
-              <div className="mt-3 rounded-xl bg-warn-bg p-4 text-[14px] leading-snug text-warn">
+              <div className="mt-2.5 rounded-xl bg-warn-bg px-4 py-3 text-[14px] leading-snug text-warn">
                 <p className="font-semibold">Todavía no transfieras.</p>
-                <p className="mt-0.5">
-                  Primero te escribimos por WhatsApp para confirmar que tenemos todo; ahí te pasamos los datos y el
-                  monto. {modalidad === "envio" && "El envío no entra en la transferencia: se paga en efectivo al repartidor."}
-                </p>
+                <p className="mt-0.5">Te escribimos por WhatsApp para confirmar el pedido y pasarte los datos.</p>
+                {hayDiferencia && (
+                  <p className="mt-1.5">
+                    Rige el precio de lista, sin promos. En efectivo: {formatoMoneda.format(cotizacion.totalEfectivo)}.
+                  </p>
+                )}
               </div>
             )}
           </fieldset>
@@ -457,7 +433,6 @@ export function CheckoutForm() {
             >
               {enviando ? "Enviando pedido…" : "Confirmar pedido"}
             </button>
-            <p className="mt-3 text-center text-[13px] text-text-2">Después podés seguir el estado de tu pedido.</p>
           </div>
         </aside>
       </div>
@@ -473,11 +448,9 @@ export function CheckoutForm() {
           <span className="text-[16px] font-semibold">{enviando ? "Enviando pedido…" : "Confirmar pedido"}</span>
           <span className="text-right">
             <span className="block text-[17px] font-semibold tabular-nums leading-tight">
-              {formatoMoneda.format(totalConEnvio)}
+              {formatoMoneda.format(totalProductos)}
             </span>
-            {modalidad === "envio" && costoEnvio == null && (
-              <span className="block text-[12px] font-medium leading-tight">+ envío a confirmar</span>
-            )}
+            {esEnvio && <span className="block text-[12px] font-medium leading-tight">+ envío aparte</span>}
           </span>
         </button>
       </div>

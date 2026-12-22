@@ -172,3 +172,19 @@ export const IconoWhatsapp = (p: P) => (
     <path d="M9.4 9c.3 2.2 2.3 4.4 4.9 5.2l1-1.1-1.7-.9-.7.5c-.8-.3-1.6-1.1-2-2l.5-.7-.9-1.7L9.4 9Z" />
   </Base>
 );
+
+export const IconoPaquete = (p: P) => (
+  <Base {...p}>
+    <path d="m12 3 8 4v10l-8 4-8-4V7l8-4Z" />
+    <path d="m4 7 8 4 8-4" />
+    <path d="M12 11v10" />
+  </Base>
+);
+
+export const IconoCompartir = (p: P) => (
+  <Base {...p}>
+    <path d="M12 15V4" />
+    <path d="m8 8 4-4 4 4" />
+    <path d="M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13" />
+  </Base>
+);

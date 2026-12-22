@@ -19,6 +19,7 @@ import { armarPromociones } from "@/lib/promos-vigentes";
 import { fechaOperativa } from "@/lib/fecha";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import fotosLimpias from "./fotos-limpias.json";
+import { descuentoEfectivoEtiqueta } from "./navegacion";
 import { slugSucursal } from "./slug";
 import { corregirVolumen, presentacionLegible } from "./texto";
 import type { CatalogoTienda, CategoriaTienda, HorarioTramo, SkuTienda, SucursalTienda } from "./tipos";
@@ -244,7 +245,11 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
       categoriaId,
       precioEfectivo: precio.precioEfectivo,
       precioLista: precio.precioBase,
-      mostrarLista: pctListaPorCategoria(categoriaId) != null && precio.precioEfectivo < precio.precioBase,
+      descuentoEfectivoPct: descuentoEfectivoEtiqueta(
+        precio.precioBase,
+        precio.precioEfectivo,
+        descuentoPorCategoria.get(categoriaId),
+      ),
       disponible: cantidad > 0,
       pocas: cantidad > 0 && s.stock_minimo > 0 && cantidad <= s.stock_minimo,
     });

@@ -52,7 +52,8 @@ export default async function TerminosPage() {
         </p>
         <p>
           Tu pedido es una solicitud: queda confirmado cuando la sucursal lo acepta. Podés ver cómo va con el link de
-          seguimiento que aparece al terminar. Lo que figura sin stock no se puede pedir, y la disponibilidad puede
+          seguimiento que aparece al terminar, o volver a verlo en &ldquo;Mis pedidos&rdquo; con el número de pedido y tu
+          teléfono. Lo que figura sin stock no se puede pedir, y la disponibilidad puede
           cambiar mientras armás el pedido; si algo se agotó, te avisamos.
         </p>
       </Seccion>
@@ -63,10 +64,9 @@ export default async function TerminosPage() {
           precios.
         </p>
         <p>
-          Podés pagar en <strong>efectivo</strong>, al recibir el pedido o en el local, o por{" "}
-          <strong>transferencia</strong>; no se paga online dentro de la página. El precio que ves como
-          &ldquo;efectivo&rdquo; y las promociones valen <strong>pagando en efectivo</strong>, con billete en mano. Con
-          transferencia se cobra el precio de lista.
+          Podés pagar en <strong>efectivo</strong>, al repartidor o al retirar, o por <strong>transferencia</strong>;
+          no se paga online dentro de la página. Las promociones y los descuentos por pago en efectivo valen{" "}
+          <strong>pagando en efectivo</strong>, con billete en mano. Con transferencia se cobra el precio de lista.
         </p>
         <p>
           Si elegís transferencia, <strong>no transferís al hacer el pedido</strong>: primero te escribimos por WhatsApp
@@ -74,8 +74,8 @@ export default async function TerminosPage() {
           prepara cuando verificamos que entró el pago.
         </p>
         <p>
-          El <strong>envío lo pagás vos al recibir</strong>, en efectivo y directamente al repartidor (nunca entra en la transferencia). No tiene un monto fijo: depende
-          de la entrega y te lo confirmamos antes de despachar.
+          El <strong>envío se abona al repartidor al momento de la entrega</strong>, en efectivo y aparte del pedido
+          (nunca entra en la transferencia). No tiene un monto fijo: depende de la entrega.
         </p>
       </Seccion>
 

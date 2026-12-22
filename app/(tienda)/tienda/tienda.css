@@ -107,6 +107,26 @@
   background: rgba(24, 24, 27, 0.5);
 }
 
+/* Mayoría de edad: tarjeta centrada con 20px de aire a cada lado (más la muesca
+   si el celular está en horizontal) y nunca más alta que la pantalla visible,
+   también con la barra de Safari. Sin padding acá: va en un div interno. */
+.tienda dialog.dialogo-centrado {
+  width: min(25rem, calc(100% - 2.5rem - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  max-height: calc(100vh - 2.5rem);
+  max-height: calc(100dvh - 2.5rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  margin: auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 1rem;
+}
+
+/* Botón rojo con foco: el contorno rojo con separación sobre un botón rojo se
+   leía como un doble borde. Contorno oscuro, que se ve sobre el rojo y sobre el
+   blanco de alrededor. */
+.tienda .foco-sobre-rojo:focus-visible {
+  outline-color: var(--text);
+}
+
 @keyframes hoja-sube {
   from {
     transform: translateY(24px);

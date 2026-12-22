@@ -13,11 +13,16 @@
 //      sola transacción. Un pedido web NO mueve stock: lo mueve el POS cuando
 //      la cajera lo cobra (CLAUDE.md, regla 1).
 
+import { createHash } from "node:crypto";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import { cargarCatalogoTienda, cargarSucursalPorSlug } from "./catalogo";
 import { cotizarCarrito, type LineaCarrito } from "./carrito";
 import { estadoHorario } from "./horarios";
+import type { EstadoPedidoWeb, ModalidadPedido } from "./estados-pedido";
+import { permitirEnMemoria } from "./limite-consultas";
+import { slugSucursal } from "./slug";
+import { clavesTelefono, mismoTelefono } from "./telefono";
 import type { MedioPagoWeb, PagoEstadoWeb } from "./transferencia";
 
 export type EntradaPedido = {
@@ -129,7 +134,7 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
   if (Math.abs(totalDelMedio - Number(entrada.totalEsperado)) > 0.5) {
     return {
       ok: false,
-      error: "Cambió el precio de algún producto. Revisá el total del carrito y volvé a confirmar.",
+      error: "Cambió el precio de algún producto. Revisá los precios del carrito y volvé a confirmar.",
       refrescar: true,
     };
   }
@@ -178,8 +183,8 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
 export type PedidoWebVista = {
   numero: number;
   codigo: string;
-  estado: "nuevo" | "aceptado" | "en_camino" | "listo_para_retirar" | "entregado" | "cancelado";
-  modalidad: "envio" | "retiro";
+  estado: EstadoPedidoWeb;
+  modalidad: ModalidadPedido;
   programadoPara: string | null;
   nombre: string;
   direccion: string | null;
@@ -264,5 +269,145 @@ export async function cargarPedidoPorCodigo(codigo: string): Promise<PedidoWebVi
       presentacion: i.sku ? presentacionLabel(i.sku) : null,
       promocionNombre: i.promocion_nombre,
     })),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// "Mis pedidos": recuperar un pedido sin cuenta (2026-12-22)
+// ---------------------------------------------------------------------------
+// Dos formas de volver a un pedido, ninguna deja ver datos de otro cliente:
+//  - Por número y teléfono: el número es correlativo (se puede adivinar), así
+//    que solo vale junto con el teléfono del pedido. Un número que no existe y
+//    un teléfono que no coincide dan la MISMA respuesta, para que nadie pueda
+//    averiguar qué números existen. Y cada intento pasa por un freno (por IP,
+//    por número de pedido y por teléfono).
+//  - Por código: el que quedó guardado en el dispositivo o viene en el link de
+//    seguimiento. Son 16 caracteres al azar, no se adivinan.
+// No hay consulta solo por teléfono: no existe hoy un mecanismo para verificar
+// que el teléfono es de quien consulta (un código por WhatsApp o SMS), y sin eso
+// cualquiera podría ver pedidos ajenos con solo conocer un número.
+
+const ERROR_NO_ENCONTRADO = "No encontramos un pedido con esos datos. Revisá el número y el teléfono.";
+const ERROR_MUCHOS_INTENTOS = "Hiciste muchos intentos seguidos. Probá de nuevo en unos minutos.";
+
+const hashear = (ip: string) =>
+  createHash("sha256").update(`moe-consulta|${ip}`).digest("hex").slice(0, 24);
+
+// Freno de intentos. Primero la base (tienda_consulta_permitida: sobrevive a los
+// reinicios y vale para todas las instancias); si esa función todavía no existe
+// o falla, cae a un freno en memoria. Nunca deja la consulta sin freno.
+async function permitirConsulta(
+  sb: ReturnType<typeof createAdminClient>,
+  clave: string,
+  max: number,
+  ventanaSegundos: number,
+): Promise<boolean> {
+  try {
+    const { data, error } = await sb.rpc("tienda_consulta_permitida", {
+      p_clave: clave,
+      p_max: max,
+      p_ventana_segundos: ventanaSegundos,
+    });
+    if (!error && typeof data === "boolean") return data;
+  } catch {
+    // Cae al freno en memoria.
+  }
+  return permitirEnMemoria(clave, max, ventanaSegundos * 1000);
+}
+
+export type ResultadoConsulta = { ok: true; ruta: string } | { ok: false; error: string };
+
+export async function consultarPedidoPorNumeroYTelefono(entrada: {
+  numero: string;
+  telefono: string;
+  trampa?: string;
+  ip: string;
+}): Promise<ResultadoConsulta> {
+  // Campo trampa completado: es un bot. Misma respuesta que un pedido inexistente.
+  if (entrada.trampa) return { ok: false, error: ERROR_NO_ENCONTRADO };
+
+  const numeroTexto = limpiar(entrada.numero, 14).replace(/\D/g, "");
+  const telefono = limpiar(entrada.telefono, 30);
+  const numero = Number(numeroTexto);
+  if (!numeroTexto || numeroTexto.length > 9 || !Number.isSafeInteger(numero) || numero < 1) {
+    return { ok: false, error: "Escribí el número de pedido, por ejemplo #0123." };
+  }
+  const claves = clavesTelefono(telefono);
+  if (claves.length === 0) {
+    return { ok: false, error: "Revisá el teléfono: tiene que tener al menos 8 números." };
+  }
+
+  const sb = createAdminClient();
+  const permitidos = await Promise.all([
+    permitirConsulta(sb, `consulta:ip:${hashear(entrada.ip)}`, 10, 15 * 60),
+    permitirConsulta(sb, `consulta:pedido:${numero}`, 10, 60 * 60),
+    ...claves.map((c) => permitirConsulta(sb, `consulta:tel:${c}`, 10, 60 * 60)),
+  ]);
+  if (permitidos.includes(false)) return { ok: false, error: ERROR_MUCHOS_INTENTOS };
+
+  const { data } = await sb
+    .from("pedidos_web")
+    .select("codigo, telefono, sucursal:sucursales ( nombre )")
+    .eq("numero", numero)
+    .maybeSingle();
+
+  if (!data || !mismoTelefono(data.telefono, telefono)) return { ok: false, error: ERROR_NO_ENCONTRADO };
+
+  const sucursal = data.sucursal as unknown as { nombre: string } | null;
+  return { ok: true, ruta: `/tienda/${slugSucursal(sucursal?.nombre ?? "")}/pedido/${data.codigo}` };
+}
+
+// Lo mínimo para listar un pedido en "Mis pedidos": sin nombre, teléfono ni dirección.
+export type ResumenPedidoWeb = {
+  codigo: string;
+  numero: number;
+  estado: EstadoPedidoWeb;
+  modalidad: ModalidadPedido;
+  programadoPara: string | null;
+  creadoEn: string;
+  sucursalNombre: string;
+  sucursalSlug: string;
+  subtotal: number;
+};
+
+export type ResultadoResumenes = { ok: true; pedidos: ResumenPedidoWeb[] } | { ok: false; error: string };
+
+// Estado de los pedidos cuyos códigos tiene guardados este dispositivo.
+export async function resumenPedidosPorCodigos(codigos: unknown, ip: string): Promise<ResultadoResumenes> {
+  const lista = [
+    ...new Set((Array.isArray(codigos) ? codigos : []).filter((c): c is string => typeof c === "string")),
+  ]
+    .filter((c) => /^[0-9a-f]{16}$/.test(c))
+    .slice(0, 12);
+  if (lista.length === 0) return { ok: true, pedidos: [] };
+
+  const sb = createAdminClient();
+  if (!(await permitirConsulta(sb, `consulta:dispositivo:${hashear(ip)}`, 30, 15 * 60))) {
+    return { ok: false, error: ERROR_MUCHOS_INTENTOS };
+  }
+
+  const { data, error } = await sb
+    .from("pedidos_web")
+    .select("codigo, numero, estado, modalidad, programado_para, creado_en, subtotal, sucursal:sucursales ( nombre )")
+    .in("codigo", lista)
+    .order("creado_en", { ascending: false });
+  if (error) return { ok: false, error: "No pudimos consultar tus pedidos. Probá de nuevo en un rato." };
+
+  return {
+    ok: true,
+    pedidos: (data ?? []).map((p) => {
+      const sucursal = p.sucursal as unknown as { nombre: string } | null;
+      return {
+        codigo: p.codigo,
+        numero: Number(p.numero),
+        estado: p.estado,
+        modalidad: p.modalidad,
+        programadoPara: p.programado_para,
+        creadoEn: p.creado_en,
+        sucursalNombre: sucursal?.nombre ?? "",
+        sucursalSlug: slugSucursal(sucursal?.nombre ?? ""),
+        subtotal: Number(p.subtotal),
+      };
+    }),
   };
 }

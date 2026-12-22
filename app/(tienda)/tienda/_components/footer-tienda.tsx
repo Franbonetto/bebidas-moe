@@ -3,6 +3,7 @@ import { resumenHorarios } from "@/lib/tienda/horarios";
 import { contactoSucursal, instagramSucursal } from "@/lib/tienda/contacto";
 import type { SucursalTienda } from "@/lib/tienda/tipos";
 import { IconoInstagram, IconoPin, IconoWhatsapp } from "./iconos";
+import { ENVIO_AL_REPARTIDOR } from "./textos-pedido";
 
 // Pie de la tienda: los datos reales de la sucursal que se está mirando
 // (dirección, horarios, WhatsApp, Instagram si está cargado, cómo se paga y
@@ -53,14 +54,10 @@ export function FooterTienda({ sucursal }: { sucursal: SucursalTienda }) {
         <div>
           <h2 className="font-semibold">Envíos y pagos</h2>
           <p className="mt-2 leading-relaxed text-text-2">
-            Te lo llevamos en el momento, dentro del horario de la sucursal. Pagás en efectivo al recibir o en el
-            local, o por transferencia (te escribimos antes para confirmar el pedido).
+            Te lo llevamos en el momento, dentro del horario de la sucursal. Efectivo al repartidor o al retirar, o
+            transferencia (te escribimos antes para confirmar el pedido).
           </p>
-          <p className="mt-2 leading-relaxed text-text-2">
-            {sucursal.costoEnvio == null
-              ? "El envío se paga siempre en efectivo al recibir; te confirmamos el costo antes de despachar."
-              : "El envío se paga siempre en efectivo al recibir."}
-          </p>
+          <p className="mt-2 leading-relaxed text-text-2">{ENVIO_AL_REPARTIDOR}</p>
         </div>
 
         <div>

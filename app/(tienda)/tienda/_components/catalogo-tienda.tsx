@@ -2,7 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { coincideFragmentos } from "@/lib/promociones";
-import { armarCategoriasNavegacion, esCategoriaPrioritaria } from "@/lib/tienda/navegacion";
+import {
+  armarCategoriasNavegacion,
+  esCategoriaPrioritaria,
+  ID_GRUPO_VINOS,
+  ordenTipoVino,
+} from "@/lib/tienda/navegacion";
 import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
 import { AccesosCategorias } from "./accesos-categorias";
@@ -72,10 +77,6 @@ export function CatalogoTienda() {
     return memo;
   }, [categorias, porId]);
 
-  const hayCategoriaConLista = useMemo(
-    () => categorias.some((c) => c.descuentoEfectivoPct != null),
-    [categorias],
-  );
   // Aviso de la categoría (o subcategoría) elegida, si muestra precio de lista.
   const avisoCategoria = subcategoria
     ? porId.get(subcategoria)?.descuentoEfectivoPct
@@ -88,6 +89,23 @@ export function CatalogoTienda() {
     () => (categoria ? categorias.filter((c) => c.padreId === categoria) : []),
     [categorias, categoria],
   );
+
+  // Dentro de "Vinos", primero los tintos, después blancos, rosados y naranjos (el mismo
+  // orden de los chips). Fuera de los vinos no cambia nada.
+  const tipoDeVino = useCallback(
+    (s: SkuTienda) => {
+      const c = porId.get(s.categoriaId);
+      return c?.padreId === ID_GRUPO_VINOS ? ordenTipoVino(c.nombre) : 0;
+    },
+    [porId],
+  );
+  const conStockYTipo = useCallback(
+    (a: SkuTienda, b: SkuTienda) => conStockPrimero(a, b) || tipoDeVino(a) - tipoDeVino(b),
+    [tipoDeVino],
+  );
+
+  // En una lista donde algunas tarjetas llevan la etiqueta "N% OFF en efectivo" y otras no, las demás guardan el lugar.
+  const hayInsignia = (lista: SkuTienda[]) => lista.some((s) => s.descuentoEfectivoPct != null);
 
   const tintePorRaiz = useMemo(
     () => new Map(raices.map((r) => [r.id, tinteDe(hashTexto(r.nombre))])),
@@ -114,11 +132,12 @@ export function CatalogoTienda() {
           (ids.size === 0 || ids.has(s.categoriaId)) &&
           coincideFragmentos(`${s.marca ?? ""} ${s.nombre} ${s.presentacion}`, texto),
       )
-      .sort(conStockPrimero);
-  }, [catalogo.skus, categorias, categoria, subcategoria, texto]);
+      .sort(conStockYTipo);
+  }, [catalogo.skus, categorias, categoria, subcategoria, texto, conStockYTipo]);
 
   const filtrados = useMemo(() => aplicarFiltros(sinFiltrar, filtros), [sinFiltrar, filtros]);
   const cantidadFiltros = contarFiltros(filtros);
+  const reservaListado = hayInsignia(filtrados.slice(0, limite));
   const mostrarFiltros = (categoria != null || buscando) && sinFiltrar.length > 1;
 
   // "Más vendidos": ventas reales de la sucursal (ranking de los últimos 90 días), solo lo que se puede pedir.
@@ -131,6 +150,8 @@ export function CatalogoTienda() {
     [catalogo.rankingVentas, skuPorId],
   );
 
+  const reservaMasVendidos = hayInsignia(masVendidos);
+
   // Vista "Todo": una sección por categoría raíz, con los primeros productos.
   const secciones = useMemo(() => {
     if (buscando || categoria) return [];
@@ -142,10 +163,10 @@ export function CatalogoTienda() {
     }
     return raices
       .filter((r) => grupos.has(r.id))
-      .map((r) => ({ categoria: r, skus: grupos.get(r.id)!.sort(conStockPrimero) }))
+      .map((r) => ({ categoria: r, skus: grupos.get(r.id)!.sort(conStockYTipo) }))
       // Una categoría sin nada para pedir no abre la lista: va al final.
       .sort((a, b) => Number(b.skus.some((s) => s.disponible)) - Number(a.skus.some((s) => s.disponible)));
-  }, [buscando, categoria, catalogo.skus, raices, raizDe]);
+  }, [buscando, categoria, catalogo.skus, raices, raizDe, conStockYTipo]);
 
   // Un solo lugar donde se elige la categoría: los accesos, el listado completo y
   // los chips de la barra fija leen y escriben este mismo estado, así que nunca
@@ -167,7 +188,7 @@ export function CatalogoTienda() {
     setLimite(POR_PAGINA);
   }
 
-  function tarjeta(s: SkuTienda, className = "") {
+  function tarjeta(s: SkuTienda, className = "", reservarInsignia = false) {
     return (
       <TarjetaProducto
         key={s.id}
@@ -176,6 +197,7 @@ export function CatalogoTienda() {
         tinte={tinteDeSku(s)}
         cantidad={cantidadDe(s.id)}
         promo={promoCantidadPorSku.get(s.id)}
+        reservarInsignia={reservarInsignia}
         onCambiar={(d) => cambiar(s.id, d)}
       />
     );
@@ -186,12 +208,6 @@ export function CatalogoTienda() {
       {!buscando && <HeroTienda />}
 
       <div className="mx-auto max-w-[1240px] px-3 sm:px-4">
-        {/* Una sola vez, en vez de repetirlo en cada tarjeta: el precio grande es el de efectivo. */}
-        <p className="pt-2.5 text-[13px] leading-snug text-text-2">
-          Precios pagando en efectivo; con otro medio rige el precio de lista.
-          {hayCategoriaConLista && " Vinos a precio de lista, con descuento pagando contado efectivo."}
-        </p>
-
         {!buscando && (
           <AccesosCategorias
             categorias={categorias}
@@ -204,7 +220,7 @@ export function CatalogoTienda() {
         {!buscando && !categoria && <CombosRiel />}
 
         {!buscando && !categoria && masVendidos.length >= MIN_MAS_VENDIDOS && (
-          <section aria-labelledby="titulo-mas-vendidos" className="pt-5 md:pt-7">
+          <section aria-labelledby="titulo-mas-vendidos" className="pt-4 md:pt-7">
             <h2
               id="titulo-mas-vendidos"
               className="font-display text-[20px] font-semibold leading-tight tracking-tight md:text-[26px]"
@@ -216,13 +232,14 @@ export function CatalogoTienda() {
                 tarjeta(
                   s,
                   `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= 8 ? "sm:hidden xl:flex" : i >= 6 ? "sm:max-lg:hidden" : ""}`,
+                  reservaMasVendidos,
                 ),
               )}
             </ul>
           </section>
         )}
 
-        <section id="catalogo" aria-label="Catálogo" className="scroll-mt-9 pt-5 md:pt-7">
+        <section id="catalogo" aria-label="Catálogo" className="scroll-mt-9 pt-4 md:pt-7">
           {/* Categorías: fijas bajo el encabezado, para cambiar de rubro sin volver arriba.
               Botón con el listado completo y, al lado, solo lo que más se pide (más la
               categoría elegida): una barra corta en vez de una fila interminable. */}
@@ -333,7 +350,7 @@ export function CatalogoTienda() {
               </button>
             </div>
           ) : secciones.length > 0 ? (
-            <div className="space-y-8 pt-5 md:space-y-11 md:pt-6">
+            <div className="space-y-6 pt-4 md:space-y-11 md:pt-6">
               {secciones.map(({ categoria: c, skus }) => (
                 <section key={c.id} aria-labelledby={`cat-${c.id}`}>
                   <div className="mb-3 flex items-center justify-between gap-3 md:mb-4">
@@ -360,10 +377,7 @@ export function CatalogoTienda() {
                   )}
                   <ul className={GRILLA_SECCION}>
                     {skus.slice(0, POR_SECCION).map((s, i) =>
-                      tarjeta(
-                        s,
-                        visibilidadEnGrilla(i),
-                      ),
+                      tarjeta(s, visibilidadEnGrilla(i), hayInsignia(skus.slice(0, POR_SECCION))),
                     )}
                   </ul>
                   {skus.length > VISIBLES_EN_CELULAR && (
@@ -381,7 +395,9 @@ export function CatalogoTienda() {
             </div>
           ) : (
             <>
-              <ul className={`${GRILLA} pt-6`}>{filtrados.slice(0, limite).map((s) => tarjeta(s))}</ul>
+              <ul className={`${GRILLA} pt-6`}>
+                {filtrados.slice(0, limite).map((s) => tarjeta(s, "", reservaListado))}
+              </ul>
               {limite < filtrados.length && (
                 <div className="pt-8 text-center">
                   <button

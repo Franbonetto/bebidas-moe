@@ -5,14 +5,15 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { textoProductos } from "@/lib/tienda/texto";
-import { IconoAbajo, IconoBolsa, IconoBuscar, IconoCerrar, IconoPin } from "./iconos";
+import { IconoAbajo, IconoBolsa, IconoBuscar, IconoCerrar, IconoPaquete, IconoPin } from "./iconos";
 import { useTienda } from "./tienda-provider";
 
 // Encabezado fijo, en una sola fila de 56px (64 en pantallas grandes).
-//  - Celular: logo, sucursal y carrito, y el buscador a un toque (la lupa cambia
-//    la fila por el campo, con "Cancelar"). De la sucursal dependen precios y
-//    stock, por eso va siempre a la vista.
-//  - Desde md: logo con el nombre, buscador siempre visible, sucursal y carrito.
+//  - Celular: logo, sucursal, "Mis pedidos" (solo el paquete) y carrito, y el
+//    buscador a un toque (la lupa cambia la fila por el campo, con "Cancelar").
+//    De la sucursal dependen precios y stock, por eso va siempre a la vista.
+//  - Desde md: logo con el nombre, buscador siempre visible, sucursal, "Mis
+//    pedidos" (con el texto desde lg) y carrito.
 // El buscador vive acá y no en la página porque es lo primero que hace quien ya
 // sabe lo que quiere: tiene que estar siempre a mano, sin scrollear.
 export function HeaderTienda() {
@@ -139,6 +140,19 @@ export function HeaderTienda() {
           <IconoPin className="h-[18px] w-[18px] text-ink-2" />
           {sucursal.nombre}
           <IconoAbajo className="h-4 w-4 text-ink-2" />
+        </Link>
+
+        {/* Seguimiento sin cuenta: el paquete lleva a "Mis pedidos". */}
+        <Link
+          href={`/tienda/${sucursal.slug}/mis-pedidos`}
+          title="Mis pedidos"
+          aria-label="Mis pedidos"
+          className={`press inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-border text-text hover:bg-bg-2 lg:w-auto lg:gap-2 lg:px-4 ${
+            buscando ? "max-md:hidden" : ""
+          }`}
+        >
+          <IconoPaquete className="h-[22px] w-[22px]" />
+          <span className="hidden text-[14px] font-medium lg:inline">Mis pedidos</span>
         </Link>
 
         <button

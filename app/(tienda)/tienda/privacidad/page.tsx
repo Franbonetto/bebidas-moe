@@ -40,7 +40,9 @@ export default function PrivacidadPage() {
       <Seccion titulo="Qué guardamos en tu celular">
         <p>
           La tienda guarda en tu navegador (no en nuestros servidores) el carrito que armaste, para que no lo pierdas
-          si cerrás la página, y que confirmaste ser mayor de edad, para no preguntártelo cada vez. No usamos cookies
+          si cerrás la página, que confirmaste ser mayor de edad, para no preguntártelo cada vez, y el código y el
+          número de los pedidos que hiciste desde este dispositivo, para que los encuentres en &ldquo;Mis
+          pedidos&rdquo; (sin tu nombre, teléfono ni dirección; podés borrarlos desde esa pantalla). No usamos cookies
           de publicidad.
         </p>
       </Seccion>

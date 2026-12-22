@@ -27,24 +27,22 @@ function HeroRojo() {
   return (
     <section aria-labelledby="titulo-portada" className="mx-auto max-w-[1240px] px-3 pt-3 sm:px-4 md:pt-4">
       <div className="sobre-rojo overflow-hidden rounded-2xl bg-moe text-white">
-        <div className="portada-entra grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-3 px-4 py-5 sm:px-7 md:flex md:min-h-[240px] md:flex-wrap md:content-center md:gap-x-3 md:gap-y-6 md:px-12 md:py-9">
+        <div className="portada-entra flex flex-col items-start gap-3 px-4 py-5 sm:px-7 md:min-h-[240px] md:justify-center md:gap-6 md:px-12 md:py-9">
           <h1
             id="titulo-portada"
-            className="font-display text-[23px] font-medium leading-[1.1] tracking-[-0.02em] text-balance sm:text-[30px] md:basis-full md:text-[44px]"
+            className="font-display text-[22px] font-medium leading-[1.1] tracking-[-0.02em] text-balance sm:text-[30px] md:text-[44px]"
           >
             {TEXTO_PORTADA.titulo}
           </h1>
-          <a
-            href="#catalogo"
-            className="press inline-flex h-11 items-center rounded-xl bg-white px-4 text-[15px] font-semibold text-moe hover:bg-bg-2 sm:px-5"
-          >
-            {TEXTO_PORTADA.boton}
-          </a>
-          <EstadoSucursal
-            horarios={sucursal.horarios}
-            variante="sobre-rojo"
-            className="col-span-2 justify-self-start md:col-auto"
-          />
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5">
+            <a
+              href="#catalogo"
+              className="press inline-flex h-11 items-center rounded-xl bg-white px-4 text-[15px] font-semibold text-moe hover:bg-bg-2 sm:px-5"
+            >
+              {TEXTO_PORTADA.boton}
+            </a>
+            <EstadoSucursal horarios={sucursal.horarios} variante="sobre-rojo" />
+          </div>
         </div>
       </div>
     </section>

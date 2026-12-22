@@ -51,46 +51,50 @@ export function AgeGate() {
       }}
       onCancel={(e) => e.preventDefault()}
       aria-labelledby="mayor-titulo"
-      className="hoja m-auto w-[min(92vw,400px)] rounded-2xl p-7 text-center"
+      className="hoja dialogo-centrado text-center"
     >
-      <Image src="/logo-moe.png" alt="" width={56} height={56} className="mx-auto h-14 w-14" priority />
+      {/* El padding va en este div y no en el <dialog>: tienda.css le pone padding 0 a
+          todos los dialogs y, sin capa, le gana a cualquier clase de Tailwind. */}
+      <div className="p-6">
+        <Image src="/logo-moe.png" alt="" width={48} height={48} className="mx-auto h-12 w-12" priority />
 
-      {respuesta !== "menor" ? (
-        <>
-          <h2 id="mayor-titulo" className="mt-4 font-display text-[28px] font-bold leading-tight tracking-tight">
-            ¿Sos mayor de 18 años?
-          </h2>
-          <p className="mt-2 text-[15px] text-text-2">
-            Vendemos bebidas alcohólicas y solo podemos entregárselas a mayores de 18.
-          </p>
-          <div className="mt-6 grid gap-2">
-            <button
-              type="button"
-              autoFocus
-              onClick={confirmar}
-              className="press h-12 rounded-xl bg-moe text-[15px] font-semibold text-white hover:bg-moe-deep"
-            >
-              Sí, soy mayor de 18
-            </button>
-            <button
-              type="button"
-              onClick={() => setRespuesta("menor")}
-              className="press h-12 rounded-xl border border-borde-campo text-[15px] font-medium text-text hover:bg-bg-2"
-            >
-              No, soy menor
-            </button>
-          </div>
-        </>
-      ) : (
-        <>
-          <h2 id="mayor-titulo" className="mt-4 font-display text-[26px] font-bold leading-tight tracking-tight">
-            Gracias por avisarnos
-          </h2>
-          <p className="mt-2 text-[15px] text-text-2">
-            Esta tienda es solo para mayores de 18 años. Te esperamos cuando cumplas la edad.
-          </p>
-        </>
-      )}
+        {respuesta !== "menor" ? (
+          <>
+            <h2 id="mayor-titulo" className="mt-4 font-display text-[24px] font-bold leading-tight tracking-tight">
+              ¿Sos mayor de 18 años?
+            </h2>
+            <p className="mt-2 text-[15px] leading-snug text-text-2">
+              Vendemos bebidas alcohólicas y solo podemos entregárselas a mayores de 18.
+            </p>
+            <div className="mt-6 grid gap-3">
+              <button
+                type="button"
+                autoFocus
+                onClick={confirmar}
+                className="press foco-sobre-rojo h-12 rounded-xl bg-moe px-4 text-[15px] font-semibold text-white hover:bg-moe-deep"
+              >
+                Sí, soy mayor de 18
+              </button>
+              <button
+                type="button"
+                onClick={() => setRespuesta("menor")}
+                className="press h-12 rounded-xl border border-borde-campo px-4 text-[15px] font-medium text-text hover:bg-bg-2"
+              >
+                No, soy menor
+              </button>
+            </div>
+          </>
+        ) : (
+          <>
+            <h2 id="mayor-titulo" className="mt-4 font-display text-[22px] font-bold leading-tight tracking-tight">
+              Gracias por avisarnos
+            </h2>
+            <p className="mt-2 text-[15px] leading-snug text-text-2">
+              Esta tienda es solo para mayores de 18 años. Te esperamos cuando cumplas la edad.
+            </p>
+          </>
+        )}
+      </div>
     </dialog>
   );
 }

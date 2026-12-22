@@ -5,8 +5,9 @@ import { useEffect, useRef, useState } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { normalizarNombre } from "@/lib/tienda/texto";
 import { useEstadoHorario } from "./estado-sucursal";
-import { IconoCerrar } from "./iconos";
+import { IconoCerrar, IconoPaquete } from "./iconos";
 import { Stepper } from "./stepper";
+import { ENVIO_APARTE } from "./textos-pedido";
 import { useTienda } from "./tienda-provider";
 
 // El pedido en curso. En el celular sube desde abajo como una hoja (se llega
@@ -92,6 +93,15 @@ export function CarritoSheet() {
                 Vaciar pedido
               </button>
             ))}
+          <Link
+            href={`/tienda/${sucursal.slug}/mis-pedidos`}
+            onClick={cerrar}
+            aria-label="Mis pedidos"
+            title="Mis pedidos"
+            className="press grid h-11 w-11 place-items-center rounded-full text-text hover:bg-bg-2"
+          >
+            <IconoPaquete className="h-6 w-6" />
+          </Link>
           <button
             type="button"
             onClick={cerrar}
@@ -114,6 +124,14 @@ export function CarritoSheet() {
           >
             Ver productos
           </button>
+          <Link
+            href={`/tienda/${sucursal.slug}/mis-pedidos`}
+            onClick={cerrar}
+            className="press mt-2 inline-flex h-11 items-center gap-2 rounded-lg px-3 text-[14.5px] font-medium text-text-2 hover:text-text"
+          >
+            <IconoPaquete className="h-5 w-5" />
+            Mis pedidos
+          </Link>
         </div>
       ) : (
         <>
@@ -164,18 +182,20 @@ export function CarritoSheet() {
               </p>
             )}
             <div className="flex items-baseline justify-between">
-              <span className="text-[15px] text-text-2">Total en efectivo</span>
+              <span className="text-[15px] text-text-2">Subtotal</span>
               <span className="text-[26px] font-semibold leading-none tabular-nums">
                 {formatoMoneda.format(cotizacion.totalEfectivo)}
               </span>
             </div>
-            <p className="mt-1.5 text-[12.5px] leading-snug text-text-2">
-              {hayDiferencia &&
-                `Con otro medio de pago sería ${formatoMoneda.format(cotizacion.totalLista)}: las promos y el precio en efectivo valen pagando con billete. `}
-              {sucursal.costoEnvio == null
-                ? "El envío se confirma con vos antes de despachar."
-                : `El envío se suma al final: ${formatoMoneda.format(sucursal.costoEnvio)}.`}
-            </p>
+            <div className="mt-1 flex justify-between text-[13.5px] text-text-2">
+              <span>Envío</span>
+              <span>{ENVIO_APARTE}</span>
+            </div>
+            {hayDiferencia && (
+              <p className="mt-1 text-[12.5px] leading-snug text-text-2">
+                Precio en efectivo. Con transferencia: {formatoMoneda.format(cotizacion.totalLista)}, sin promos.
+              </p>
+            )}
             <Link
               href={`/tienda/${sucursal.slug}/checkout`}
               onClick={() => setCarritoAbierto(false)}

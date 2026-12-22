@@ -1,10 +1,10 @@
 import { IconoBilletes, IconoMoto, IconoSinRegistro } from "./iconos";
 
 // Texto de la portada de las dos sucursales (hero rojo y hero con foto): vive
-// en un solo lugar. Solo título y botón: sin subtítulo (pedido del usuario,
-// 2026-12-21).
+// en un solo lugar. Solo título y botón: sin subtítulo ni punto final (pedido
+// del usuario, 2026-12-21; título nuevo 2026-12-22).
 export const TEXTO_PORTADA = {
-  titulo: "Bebidas para cada ocasión",
+  titulo: "Tus bebidas, directo a casa",
   boton: "Ver productos",
 } as const;
 

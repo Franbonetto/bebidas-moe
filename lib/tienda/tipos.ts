@@ -19,7 +19,7 @@ export type SucursalTienda = {
   direccion: string | null;
   esCentral: boolean;
   aceptaPedidos: boolean;
-  // null = todavía sin definir: la tienda dice "te confirmamos el costo".
+  // Ya no se muestra en la tienda (2026-12-22): el envío se abona aparte, al repartidor, y no entra en ningún total.
   costoEnvio: number | null;
   horarios: HorarioTramo[];
 };
@@ -39,14 +39,14 @@ export type SkuTienda = {
   volumenMl: number | null;
   categoriaId: string;
   // Lo que sale pagando en efectivo (con el descuento de categoría o el
-  // precio en efectivo propio del SKU, si lo tiene).
+  // precio en efectivo propio del SKU, si lo tiene). Lo cobra el carrito al
+  // elegir efectivo; las tarjetas no lo muestran.
   precioEfectivo: number;
-  // Precio de lista: lo que sale con cualquier otro medio.
+  // Precio de lista: el que muestran las tarjetas y lo que sale con cualquier otro medio.
   precioLista: number;
-  // true = la tarjeta muestra el precio de lista y el descuento en efectivo
-  // se avisa en la categoría (hoy: los vinos). El carrito sigue cobrando
-  // precioEfectivo pagando con billete.
-  mostrarLista: boolean;
+  // Etiqueta "N% OFF en efectivo" de la tarjeta (null = sin etiqueta): el descuento
+  // de pagar con billete, solo si pesa (2% o más). Ver descuentoEfectivoEtiqueta().
+  descuentoEfectivoPct: number | null;
   // "unidad" suelta o "pack" (pack, cajón o estuche): sirve para filtrar.
   formato: "unidad" | "pack";
   disponible: boolean;
@@ -58,8 +58,8 @@ export type CategoriaTienda = {
   id: string;
   nombre: string;
   padreId: string | null;
-  // Si la categoría muestra precio de lista: el % de descuento pagando contado
-  // efectivo que se avisa en la categoría. null = precios normales (efectivo).
+  // Si la categoría avisa su descuento (hoy: los vinos): el % pagando contado
+  // efectivo que se muestra arriba de la lista. null = sin aviso de categoría.
   descuentoEfectivoPct: number | null;
 };
 

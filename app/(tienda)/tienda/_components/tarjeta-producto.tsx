@@ -24,6 +24,7 @@ export function TarjetaProducto({
   tinte,
   cantidad,
   promo,
+  reservarInsignia = false,
   onCambiar,
   className = "",
 }: {
@@ -31,6 +32,8 @@ export function TarjetaProducto({
   tinte: string;
   cantidad: number;
   promo?: { cantidadRequerida: number; precioPromocional: number };
+  // En una lista donde solo algunas tarjetas llevan la etiqueta de descuento, las demás guardan su lugar para que los precios queden alineados.
+  reservarInsignia?: boolean;
   onCambiar: (delta: number) => void;
   className?: string;
 }) {
@@ -121,12 +124,19 @@ export function TarjetaProducto({
         <div className="mt-auto pt-2">
           <p className="flex items-baseline gap-1.5">
             <span className="text-[18px] font-semibold tabular-nums leading-none text-text">
-              {formatoMoneda.format(sku.mostrarLista ? sku.precioLista : sku.precioEfectivo)}
+              {formatoMoneda.format(sku.precioLista)}
             </span>
-            {/* Vinos: precio de lista; el descuento por contado efectivo se avisa en la categoría. */}
-            {!sku.mostrarLista && <span className="text-[12px] text-text-2">efectivo</span>}
-            {/* El precio de lista (otro medio de pago) se avisa una sola vez arriba del catálogo y se detalla en el carrito. */}
           </p>
+          {/* El precio de la tarjeta es siempre el de lista. Si pagando con billete tiene
+              descuento, se avisa acá, debajo del precio y nunca sobre la foto; el carrito
+              lo cobra al elegir efectivo. */}
+          {sku.descuentoEfectivoPct ? (
+            <p className="mt-1.5 inline-flex h-5 items-center whitespace-nowrap rounded-md bg-moe-soft px-1.5 text-[12px] font-semibold leading-none text-moe-deep">
+              {sku.descuentoEfectivoPct}% OFF en efectivo
+            </p>
+          ) : (
+            reservarInsignia && <span aria-hidden className="mt-1.5 block h-5" />
+          )}
         </div>
       </div>
     </li>
