@@ -9,6 +9,8 @@
   -webkit-tap-highlight-color: transparent;
   font-variant-numeric: tabular-nums;
   text-rendering: optimizeLegibility;
+  /* Celular con muesca en horizontal: el contenido no queda debajo del borde. */
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
 }
 
 .tienda ::selection {

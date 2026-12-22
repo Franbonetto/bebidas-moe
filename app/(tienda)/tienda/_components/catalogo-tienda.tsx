@@ -1,25 +1,24 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { coincideFragmentos } from "@/lib/promociones";
-import { armarCategoriasNavegacion } from "@/lib/tienda/navegacion";
+import { armarCategoriasNavegacion, esCategoriaPrioritaria } from "@/lib/tienda/navegacion";
 import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
 import { AccesosCategorias } from "./accesos-categorias";
 import { CombosRiel } from "./combos-riel";
 import { aplicarFiltros, contarFiltros, FiltrosHoja, SIN_FILTROS, type Filtros } from "./filtros-catalogo";
 import { HeroTienda } from "./hero-tienda";
-import { IconoFiltros, IconoFlechaDer, IconoFlechaIzq, IconoPin } from "./iconos";
+import { IconoFiltros, IconoFlechaDer, IconoFlechaIzq } from "./iconos";
+import { MenuCategorias } from "./menu-categorias";
 import { TarjetaProducto, tinteDe } from "./tarjeta-producto";
 import { useTienda } from "./tienda-provider";
 
 const POR_PAGINA = 48;
 // Cuántos productos se muestran por categoría en la vista "Todo".
-// Se arman 10 por sección: en celular entran todos en el carrusel; de sm a lg se
-// ven 8 (filas completas de 3 y 4 columnas) y con 5 columnas se ven los 10.
+// Se arman 10 por sección y se ven filas completas en cada ancho: 4 en celular
+// (2 columnas), 6 con 3 columnas, 8 con 4 y los 10 con 5.
 const POR_SECCION = 10;
-const VISIBLES_SIN_XL = 8;
 // Cuántos "Más vendidos" se muestran: con menos de MIN_MAS_VENDIDOS no es un ranking, es una lista corta, y no se muestra.
 const POR_RIEL_MAS_VENDIDOS = 10;
 const MIN_MAS_VENDIDOS = 4;
@@ -28,13 +27,25 @@ const MIN_MAS_VENDIDOS = 4;
 const GRILLA =
   "grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
 
-// Secciones de la vista "Todo": carrusel en celular (se recorre con el pulgar y
-// la página no se hace interminable), grilla desde sm.
+// Carrusel de "Más vendidos": se recorre con el pulgar en celular, grilla desde sm.
 const RIEL_SECCION =
   "riel riel-visible -mx-3 flex gap-3 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
 
+// Secciones de la vista "Todo": grilla de dos columnas en celular (con los primeros
+// cuatro, y "Ver todo" para el resto), de tres a cinco desde sm.
+const GRILLA_SECCION =
+  "grid grid-cols-2 gap-x-3 gap-y-5 sm:grid-cols-3 sm:gap-y-6 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
+const VISIBLES_EN_CELULAR = 4;
+
+function visibilidadEnGrilla(i: number): string {
+  if (i >= 8) return "hidden xl:flex";
+  if (i >= 6) return "hidden lg:flex";
+  if (i >= VISIBLES_EN_CELULAR) return "hidden sm:flex";
+  return "";
+}
+
 export function CatalogoTienda() {
-  const { sucursal, catalogo, skuPorId, busqueda, setBusqueda, cantidadDe, cambiar } = useTienda();
+  const { catalogo, skuPorId, busqueda, setBusqueda, cantidadDe, cambiar } = useTienda();
 
   const [categoria, setCategoria] = useState<string | null>(null);
   const [subcategoria, setSubcategoria] = useState<string | null>(null);
@@ -136,14 +147,19 @@ export function CatalogoTienda() {
       .sort((a, b) => Number(b.skus.some((s) => s.disponible)) - Number(a.skus.some((s) => s.disponible)));
   }, [buscando, categoria, catalogo.skus, raices, raizDe]);
 
-  function elegirCategoria(id: string | null) {
-    setCategoria(id);
-    setSubcategoria(null);
+  // Un solo lugar donde se elige la categoría: los accesos, el listado completo y
+  // los chips de la barra fija leen y escriben este mismo estado, así que nunca
+  // se desincronizan.
+  function elegirRuta(cat: string | null, sub: string | null) {
+    setCategoria(cat);
+    setSubcategoria(sub);
     setFiltros(SIN_FILTROS);
     setLimite(POR_PAGINA);
     // Al cambiar de categoría la lista vuelve a arrancar desde arriba del catálogo.
     document.getElementById("catalogo")?.scrollIntoView({ block: "start" });
   }
+
+  const elegirCategoria = (id: string | null) => elegirRuta(id, null);
 
   function elegirSubcategoria(id: string | null) {
     setSubcategoria(id);
@@ -171,66 +187,77 @@ export function CatalogoTienda() {
 
       <div className="mx-auto max-w-[1240px] px-3 sm:px-4">
         {/* Una sola vez, en vez de repetirlo en cada tarjeta: el precio grande es el de efectivo. */}
-        <p className="pt-4 text-[13.5px] text-text-2 md:pt-6">
-          Los precios son pagando en efectivo. Con otro medio de pago rige el precio de lista.
-          {hayCategoriaConLista && " Los vinos se muestran a precio de lista, con descuento pagando contado efectivo."}
+        <p className="pt-2.5 text-[13px] leading-snug text-text-2">
+          Precios pagando en efectivo; con otro medio rige el precio de lista.
+          {hayCategoriaConLista && " Vinos a precio de lista, con descuento pagando contado efectivo."}
         </p>
 
         {!buscando && (
           <AccesosCategorias
             categorias={categorias}
-            activa={categoria}
-            onElegir={(id) => elegirCategoria(categoria === id ? null : id)}
+            categoria={categoria}
+            subcategoria={subcategoria}
+            onElegir={elegirRuta}
           />
         )}
 
         {!buscando && !categoria && <CombosRiel />}
 
         {!buscando && !categoria && masVendidos.length >= MIN_MAS_VENDIDOS && (
-          <section aria-labelledby="titulo-mas-vendidos" className="pt-6 md:pt-8">
+          <section aria-labelledby="titulo-mas-vendidos" className="pt-5 md:pt-7">
             <h2
               id="titulo-mas-vendidos"
-              className="font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]"
+              className="font-display text-[20px] font-semibold leading-tight tracking-tight md:text-[26px]"
             >
               Más vendidos
             </h2>
             <ul className={`${RIEL_SECCION} mt-3`}>
               {masVendidos.map((s, i) =>
-                tarjeta(s, `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= VISIBLES_SIN_XL ? "sm:hidden xl:flex" : ""}`),
+                tarjeta(
+                  s,
+                  `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= 8 ? "sm:hidden xl:flex" : i >= 6 ? "sm:max-lg:hidden" : ""}`,
+                ),
               )}
             </ul>
           </section>
         )}
 
-        <section id="catalogo" aria-label="Catálogo" className="scroll-mt-14 pt-6 md:scroll-mt-16 md:pt-9">
-          {/* Categorías: fijas bajo el encabezado, para cambiar de rubro sin volver arriba. */}
-          <div className="sticky top-14 z-20 -mx-3 flex items-start gap-2 border-b border-border bg-bg px-3 py-2.5 sm:-mx-4 sm:px-4 md:top-16">
-            {/* En el celular el encabezado no tiene lugar para la sucursal, y de ella dependen precios y stock: queda siempre a la vista acá. */}
-            <Link
-              href="/tienda"
-              aria-label={`Sucursal ${sucursal.nombre}. Cambiar de sucursal`}
-              className="press inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full border border-borde-campo px-3.5 text-[14.5px] font-medium text-text md:hidden"
-            >
-              <IconoPin className="h-[18px] w-[18px]" />
-              {sucursal.nombre}
-            </Link>
-            <nav aria-label="Categorías" className="min-w-0 flex-1">
-              <RielCategorias ariaLabel="Categorías">
-                <li>
-                  <Chip activo={categoria == null} onClick={() => elegirCategoria(null)}>
-                    Todo
-                  </Chip>
-                </li>
-                {raices.map((c) => (
-                  <li key={c.id}>
-                    <Chip activo={categoria === c.id} onClick={() => elegirCategoria(c.id)}>
-                      {normalizarNombre(c.nombre)}
+        <section id="catalogo" aria-label="Catálogo" className="scroll-mt-9 pt-5 md:pt-7">
+          {/* Categorías: fijas bajo el encabezado, para cambiar de rubro sin volver arriba.
+              Botón con el listado completo y, al lado, solo lo que más se pide (más la
+              categoría elegida): una barra corta en vez de una fila interminable. */}
+          <div className="sticky top-14 z-20 -mx-3 border-b border-border bg-bg px-3 py-2 sm:-mx-4 sm:px-4 md:top-16">
+            <div className="flex items-center gap-2">
+              <MenuCategorias
+                variante="barra"
+                className="shrink-0"
+                categorias={categorias}
+                categoria={categoria}
+                subcategoria={subcategoria}
+                onElegir={elegirRuta}
+              />
+              <nav aria-label="Categorías" className="min-w-0 flex-1">
+                <RielCategorias ariaLabel="Categorías">
+                  <li>
+                    <Chip activo={categoria == null} onClick={() => elegirCategoria(null)}>
+                      Todo
                     </Chip>
                   </li>
-                ))}
-              </RielCategorias>
-              {hijas.length > 0 && (
-                <RielCategorias ariaLabel="Subcategorías" className="mt-2">
+                  {raices
+                    .filter((c) => esCategoriaPrioritaria(c.nombre) || c.id === categoria)
+                    .map((c) => (
+                      <li key={c.id}>
+                        <Chip activo={categoria === c.id} onClick={() => elegirCategoria(c.id)}>
+                          {normalizarNombre(c.nombre)}
+                        </Chip>
+                      </li>
+                    ))}
+                </RielCategorias>
+              </nav>
+            </div>
+            {hijas.length > 0 && (
+              <nav aria-label="Subcategorías" className="mt-2">
+                <RielCategorias ariaLabel="Subcategorías">
                   <li>
                     <Chip chico activo={subcategoria == null} onClick={() => elegirSubcategoria(null)}>
                       Todas
@@ -244,8 +271,8 @@ export function CatalogoTienda() {
                     </li>
                   ))}
                 </RielCategorias>
-              )}
-            </nav>
+              </nav>
+            )}
           </div>
 
           {avisoCategoria != null && !buscando && <AvisoEfectivo pct={avisoCategoria} className="mt-4" />}
@@ -306,13 +333,13 @@ export function CatalogoTienda() {
               </button>
             </div>
           ) : secciones.length > 0 ? (
-            <div className="space-y-10 pt-6 md:space-y-12">
+            <div className="space-y-8 pt-5 md:space-y-11 md:pt-6">
               {secciones.map(({ categoria: c, skus }) => (
                 <section key={c.id} aria-labelledby={`cat-${c.id}`}>
                   <div className="mb-3 flex items-center justify-between gap-3 md:mb-4">
                     <h2
                       id={`cat-${c.id}`}
-                      className="min-w-0 font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]"
+                      className="min-w-0 font-display text-[20px] font-semibold leading-tight tracking-tight md:text-[26px]"
                     >
                       {normalizarNombre(c.nombre)}
                     </h2>
@@ -320,7 +347,7 @@ export function CatalogoTienda() {
                       <button
                         type="button"
                         onClick={() => elegirCategoria(c.id)}
-                        className="press inline-flex h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2 text-[14px] font-semibold text-moe hover:bg-moe-soft"
+                        className="press hidden h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2 text-[14px] font-semibold text-moe hover:bg-moe-soft sm:inline-flex"
                         aria-label={`Ver los ${skus.length} productos de ${normalizarNombre(c.nombre)}`}
                       >
                         Ver todo ({skus.length})
@@ -331,27 +358,24 @@ export function CatalogoTienda() {
                   {c.descuentoEfectivoPct != null && (
                     <AvisoEfectivo pct={c.descuentoEfectivoPct} className="-mt-1 mb-3 md:mb-4" />
                   )}
-                  <ul className={RIEL_SECCION}>
+                  <ul className={GRILLA_SECCION}>
                     {skus.slice(0, POR_SECCION).map((s, i) =>
                       tarjeta(
                         s,
-                        // Ancho fijo en el carrusel; los dos últimos solo se ven en celular y con 5 columnas.
-                        `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= VISIBLES_SIN_XL ? "sm:hidden xl:flex" : ""}`,
+                        visibilidadEnGrilla(i),
                       ),
                     )}
-                    {skus.length > POR_SECCION && (
-                      <li className="grid w-[132px] shrink-0 place-items-center sm:hidden">
-                        <button
-                          type="button"
-                          onClick={() => elegirCategoria(c.id)}
-                          className="press flex h-24 w-full flex-col items-center justify-center gap-1 rounded-xl bg-bg-2 px-2 text-center text-[14px] font-semibold text-moe"
-                        >
-                          Ver todo
-                          <span className="text-[13px] font-medium text-text-2">{skus.length} productos</span>
-                        </button>
-                      </li>
-                    )}
                   </ul>
+                  {skus.length > VISIBLES_EN_CELULAR && (
+                    <button
+                      type="button"
+                      onClick={() => elegirCategoria(c.id)}
+                      className="press mt-4 flex h-12 w-full items-center justify-center gap-1.5 rounded-xl border border-border-strong text-[15px] font-semibold text-text hover:bg-bg-2 sm:hidden"
+                    >
+                      Ver los {skus.length} productos
+                      <IconoFlechaDer className="h-4 w-4" />
+                    </button>
+                  )}
                 </section>
               ))}
             </div>

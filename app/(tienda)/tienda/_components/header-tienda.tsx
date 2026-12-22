@@ -2,20 +2,31 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { textoProductos } from "@/lib/tienda/texto";
 import { IconoAbajo, IconoBolsa, IconoBuscar, IconoCerrar, IconoPin } from "./iconos";
 import { useTienda } from "./tienda-provider";
 
-// Encabezado fijo: logo, buscador y carrito, en una sola fila de 56px (64 en
-// pantallas grandes). El buscador vive acá y no en la página porque es lo
-// primero que hace quien ya sabe lo que quiere: tiene que estar siempre a
-// mano, sin scrollear.
+// Encabezado fijo, en una sola fila de 56px (64 en pantallas grandes).
+//  - Celular: logo, sucursal y carrito, y el buscador a un toque (la lupa cambia
+//    la fila por el campo, con "Cancelar"). De la sucursal dependen precios y
+//    stock, por eso va siempre a la vista.
+//  - Desde md: logo con el nombre, buscador siempre visible, sucursal y carrito.
+// El buscador vive acá y no en la página porque es lo primero que hace quien ya
+// sabe lo que quiere: tiene que estar siempre a mano, sin scrollear.
 export function HeaderTienda() {
   const { sucursal, cotizacion, hidratado, setCarritoAbierto, busqueda, setBusqueda } = useTienda();
   const entrada = useRef<HTMLInputElement>(null);
   const unidades = hidratado ? cotizacion.unidades : 0;
+
+  // Solo celular: la fila pasa a ser el campo de búsqueda mientras se busca.
+  const [abierta, setAbierta] = useState(false);
+  const buscando = abierta || busqueda !== "";
+
+  useEffect(() => {
+    if (abierta) entrada.current?.focus();
+  }, [abierta]);
 
   function buscar(e: React.FormEvent) {
     e.preventDefault();
@@ -29,8 +40,11 @@ export function HeaderTienda() {
       <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-2 px-3 sm:px-4 md:h-16 md:gap-4">
         <Link
           href={`/tienda/${sucursal.slug}`}
-          onClick={() => setBusqueda("")}
-          className="flex shrink-0 items-center gap-2 rounded-lg"
+          onClick={() => {
+            setBusqueda("");
+            setAbierta(false);
+          }}
+          className={`shrink-0 items-center gap-2 rounded-lg md:flex ${buscando ? "hidden" : "flex"}`}
           aria-label="Bebidas Moe, ir al inicio"
         >
           <Image src="/logo-moe.png" alt="" width={36} height={36} className="h-9 w-9" priority />
@@ -41,7 +55,24 @@ export function HeaderTienda() {
           </span>
         </Link>
 
-        <form role="search" onSubmit={buscar} className="relative min-w-0 flex-1 md:max-w-[420px] md:flex-none md:grow">
+        {/* Celular: la sucursal, siempre a la vista. */}
+        <Link
+          href="/tienda"
+          aria-label={`Sucursal ${sucursal.nombre}. Cambiar de sucursal`}
+          className={`press h-10 min-w-0 items-center gap-1.5 rounded-full border border-border pl-3 pr-2.5 text-[14px] font-medium text-text md:hidden ${
+            buscando ? "hidden" : "inline-flex"
+          }`}
+        >
+          <IconoPin className="h-[18px] w-[18px] shrink-0 text-ink-2" />
+          <span className="truncate">{sucursal.nombre}</span>
+          <IconoAbajo className="h-4 w-4 shrink-0 text-ink-2" />
+        </Link>
+
+        <form
+          role="search"
+          onSubmit={buscar}
+          className={`relative min-w-0 flex-1 md:block md:max-w-[420px] md:flex-none md:grow ${buscando ? "block" : "hidden"}`}
+        >
           <IconoBuscar className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-text-2" />
           <input
             ref={entrada}
@@ -70,6 +101,32 @@ export function HeaderTienda() {
           )}
         </form>
 
+        {/* Celular: al terminar de buscar se vuelve al encabezado de siempre. */}
+        {buscando && (
+          <button
+            type="button"
+            onClick={() => {
+              setBusqueda("");
+              setAbierta(false);
+            }}
+            className="press h-11 shrink-0 rounded-lg px-1.5 text-[15px] font-medium text-text md:hidden"
+          >
+            Cancelar
+          </button>
+        )}
+
+        {/* Celular: la lupa abre el campo. */}
+        {!buscando && (
+          <button
+            type="button"
+            onClick={() => setAbierta(true)}
+            aria-label="Buscar productos"
+            className="press ml-auto grid h-11 w-11 shrink-0 place-items-center rounded-full border border-border text-text hover:bg-bg-2 md:hidden"
+          >
+            <IconoBuscar className="h-[22px] w-[22px]" />
+          </button>
+        )}
+
         {/* Sin margen automático el buscador y la sucursal quedarían pegados: este empuja a la sucursal y al carrito al borde. */}
         <span className="hidden flex-1 md:block" aria-hidden />
 
@@ -87,7 +144,9 @@ export function HeaderTienda() {
         <button
           type="button"
           onClick={() => setCarritoAbierto(true)}
-          className="press relative grid h-11 w-11 shrink-0 place-items-center rounded-full border border-border text-text hover:bg-bg-2 md:inline-flex md:w-auto md:gap-2 md:px-4"
+          className={`press relative h-11 w-11 shrink-0 place-items-center rounded-full border border-border text-text hover:bg-bg-2 md:inline-flex md:w-auto md:gap-2 md:px-4 ${
+            buscando ? "hidden" : "grid"
+          }`}
           aria-label={unidades > 0 ? `Abrir pedido, ${textoProductos(unidades)}` : "Abrir pedido, vacío"}
         >
           <IconoBolsa className="h-[22px] w-[22px]" />

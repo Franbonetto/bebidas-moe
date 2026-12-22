@@ -50,6 +50,8 @@ export const viewport: Viewport = {
   themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
+  // Para que el celular con muesca respete los bordes seguros (env(safe-area-inset-*)).
+  viewportFit: "cover",
 };
 
 export default function TiendaLayout({ children }: { children: ReactNode }) {

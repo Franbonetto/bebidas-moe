@@ -19,7 +19,7 @@ export function BarraCarrito() {
   if (!hidratado || cotizacion.unidades === 0 || carritoAbierto || oculta) return null;
 
   return (
-    <div className="barra-entra fixed inset-x-0 bottom-0 z-30 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden">
+    <div className="barra-entra fixed inset-x-0 bottom-0 z-30 px-[max(0.75rem,env(safe-area-inset-left))] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden">
       <button
         type="button"
         onClick={() => setCarritoAbierto(true)}

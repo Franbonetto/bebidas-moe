@@ -31,6 +31,9 @@ export type SkuTienda = {
   // "Pack x6 · 473 ml", "750 ml"
   presentacion: string;
   imagenUrl: string | null;
+  // La foto muestra un solo envase entero, sin carteles ni banners al costado:
+  // es la que sirve para los accesos por categoría (ver fotos-limpias.json).
+  fotoLimpia: boolean;
   // Volumen de una unidad en ml (null si el SKU se mide en gramos o unidades):
   // solo sirve para dibujar los combos con tamaños creíbles.
   volumenMl: number | null;

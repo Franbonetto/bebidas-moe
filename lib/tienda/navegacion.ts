@@ -18,6 +18,9 @@ function prioridad(nombre: string): number {
   return i < 0 ? ORDEN_PRIORITARIO.length : i;
 }
 
+// Las que se muestran siempre como chip en la barra fija; el resto se elige desde "Todas las categorías".
+export const esCategoriaPrioritaria = (nombre: string) => prioridad(nombre) < ORDEN_PRIORITARIO.length;
+
 export function armarCategoriasNavegacion(categorias: CategoriaTienda[]): CategoriaTienda[] {
   const vinos = categorias.filter((c) => c.padreId == null && esCategoriaDeVino(c.nombre));
   let todas = categorias;

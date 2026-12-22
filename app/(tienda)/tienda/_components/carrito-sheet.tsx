@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { normalizarNombre } from "@/lib/tienda/texto";
+import { useEstadoHorario } from "./estado-sucursal";
 import { IconoCerrar } from "./iconos";
 import { Stepper } from "./stepper";
 import { useTienda } from "./tienda-provider";
@@ -15,6 +16,9 @@ import { useTienda } from "./tienda-provider";
 export function CarritoSheet() {
   const { sucursal, lineas, skuPorId, cotizacion, cambiar, fijar, carritoAbierto, setCarritoAbierto } = useTienda();
   const ref = useRef<HTMLDialogElement>(null);
+  const estado = useEstadoHorario(sucursal.horarios);
+  // Fuera de horario se puede armar el pedido igual: queda programado para cuando abrimos.
+  const cerrado = estado !== null && !estado.abierto;
 
   useEffect(() => {
     const d = ref.current;
@@ -111,6 +115,11 @@ export function CarritoSheet() {
           </ul>
 
           <div className="shrink-0 border-t border-border bg-bg p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+            {cerrado && (
+              <p className="mb-3 rounded-lg bg-warn-bg px-3 py-2 text-[13px] leading-snug text-warn">
+                Ahora estamos cerrados: tu pedido queda programado para {estado.proxima?.etiqueta ?? "cuando abramos"}.
+              </p>
+            )}
             {cotizacion.promociones.length > 0 && (
               <p className="mb-3 rounded-lg bg-ok-bg px-3 py-2 text-[13px] text-ok">
                 Promo aplicada: {cotizacion.promociones.map(normalizarNombre).join(", ")}

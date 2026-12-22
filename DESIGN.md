@@ -38,6 +38,23 @@ typography:
     fontWeight: 700
     lineHeight: 1.2
     letterSpacing: "-0.025em"
+  hero:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "23px (30px en sm, 36px en lg, 40px en xl)"
+    fontWeight: 500
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  section-title:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "20px (26px en md+)"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.025em"
+  caption:
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: "12px"
+    fontWeight: 500
+    lineHeight: 1.25
   brand-tile:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "clamp(1.15rem, 5vw, 1.65rem)"
@@ -176,9 +193,9 @@ Estrategia de paleta: restringida con un único acento. Neutros fríos casi sin 
 **Character:** Bricolage firme y apretada para titulares y marcas; Geist neutra y limpia para todo lo que se lee o se paga. Distintas de Inter, que es del sistema interno.
 
 ### Hierarchy
-- **Hero** (600, 28 a 48px según breakpoint, 1.05, -0.02em; rediseño 2026-12-21): una vez, "Bebidas para cada ocasión", sin punto final. Subtítulo, botón "Explorar tienda" y estado de la sucursal debajo.
+- **Hero** (500, 23px en celular, 30px en sm, 36px en lg y 40px en xl, 1.1, -0.02em; simplificado 2026-12-21): una vez, "Bebidas para cada ocasión", sin punto final y más liviano que antes (500, no 600). Sin subtítulo: lo acompañan solo el botón "Ver productos" y el estado de la sucursal.
 - **Headline de página** (700, 32px a 40px md, -0.025em): títulos de checkout y seguimiento.
-- **Headline de sección** (700, 22px a 28px md): nombre de categoría, título del carrito, estados vacíos.
+- **Headline de sección** (600, 20px a 26px md): nombre de categoría en el catálogo, "Más vendidos". Títulos del carrito, de las hojas y estados vacíos: 700, 22px.
 - **Marca del mosaico** (800, clamp 1.15 a 1.65rem, 0.96): marca en grande sobre el tinte; debajo la variante en 13.5px `ink-2`.
 - **Nombre de producto** (500, 14.5px, dos líneas máx.) y **presentación** (400, 13px, `text-2`).
 - **Precio** (600, 18px, tabular): "$ efectivo" con la palabra "efectivo" en 12px; el precio de otro medio debajo en 12.5px. Total del carrito 26px, del checkout 24px.
@@ -213,7 +230,7 @@ Tres formas: **píldora** (999px) para búsqueda, chips, botón de agregar, step
 - **Respuesta:** toda acción lleva la clase `press`: `scale(0.97)`, 160ms, `cubic-bezier(0.23,1,0.32,1)`.
 
 ### Chips
-Píldora de 44px (36px en subcategorías); inactivo gris papel con hover `border`; activo tinta con texto blanco (`aria-pressed`). El chip activo es tinta, no rojo.
+Píldora de 44px (36px en subcategorías); inactivo gris papel con hover `border`; activo tinta con texto blanco (`aria-pressed`). El chip activo es tinta, no rojo. La barra fija de categorías muestra solo "Todo", las cinco prioritarias (Cerveza, Vinos, Fernet, Gin, Gaseosas) y la elegida si es otra; el resto se alcanza desde "Todas las categorías". Ese botón va en contorno (no relleno) para que el único relleno oscuro de la barra sea la categoría activa.
 
 ### Cards / Containers (tarjeta de producto)
 Sin caja: mosaico + texto. Mosaico `aspect-[5/4]` (3/2 en lg) con tinte de categoría, marca en Bricolage, variante en `ink-2`; con foto, `aspect-square` sobre gris papel y `object-contain`. Insignia inferior izquierda: "Pack x6" (tinta, texto blanco) o "Sin stock" (blanca, texto de error; el mosaico baja a 50%). Debajo, nombre, presentación y precio en efectivo; el precio de otro medio y la promo en insignia `moe-soft`. No se avisa "quedan pocas": el mínimo cargado es nivel de reposición, no escasez.
@@ -222,7 +239,10 @@ Sin caja: mosaico + texto. Mosaico `aspect-[5/4]` (3/2 en lg) con tinte de categ
 Búsqueda: píldora gris papel de 44px sin borde, ícono a la izquierda, sin la cruz nativa. Campos de formulario: radio 12px, borde `borde-campo`, texto 16px, error con `err`. Foco global: anillo de 2px rojo Moe con offset 2px (blanco sobre rojo).
 
 ### Navigation
-Encabezado blanco con borde inferior; logo (marca visible desde `sm`), búsqueda, píldora de sucursal (md+), botón de bolsa circular con contador. Selector de sucursal en celular como píldora con ícono de pin junto a las categorías.
+Encabezado blanco con borde inferior, una sola fila. Celular: logo, píldora de sucursal (pin, nombre, flecha), lupa y bolsa; la lupa cambia la fila por el campo de búsqueda con "Cancelar". Desde md: logo con el nombre (visible desde `sm`), búsqueda siempre visible, sucursal y bolsa con contador y total.
+
+### Todas las categorías (`menu-categorias.tsx`)
+Listado completo de las categorías reales de la sucursal, con la cantidad de productos de cada una y "Vinos" abierto en sus cuatro tipos (Vinos tintos a dos toques). Celular y tablet: hoja inferior (`<dialog>`, hasta 88dvh, filas de 48px, máximo 560px de ancho desde md). Desde `lg`: panel desplegable bajo el botón (820px máximo, tres columnas, cierra con clic afuera o Escape; borde, sin sombra). Es solo navegación: la selección vive en `CatalogoTienda` y la leen los accesos, el listado y los chips de la barra fija, así que siempre coinciden.
 
 ### Hoja del carrito (`<dialog>` nativo)
 Celular: hoja inferior de hasta 88dvh con esquinas superiores de 16px; md+: panel lateral de 440px a toda la altura. Líneas separadas por divisores, total en efectivo a 26px, CTA rojo de 56px. Mientras está abierta la página de atrás no se desplaza.
@@ -231,7 +251,7 @@ Celular: hoja inferior de hasta 88dvh con esquinas superiores de 16px; md+: pane
 Solo celular. Rojo Moe, 56px, radio 16px: contador en círculo blanco, "Ver pedido" y total en efectivo. Aparece al sumar el primer producto; se oculta en checkout, seguimiento y con el carrito abierto.
 
 ### Hero de Olavarría (con foto)
-Solo la sucursal Olavarría (`slug === "olavarria"`, ver `hero-tienda.tsx`) cambia el hero rojo por la foto de su fachada de noche; Laprida conserva el rojo. El cartel iluminado es el protagonista: fondo casi negro `#010103` (el mismo de los bordes de la foto, así no hay costura), radio 16px, borde `border`. Tres composiciones: celular (foto 2,2:1 recortada a los costados, contenido abajo sobre el negro), tablet (foto 2,4:1, título y estado a la izquierda, botón a la derecha) y escritorio desde `lg` (texto a la izquierda, foto al 62% del ancho, 64% desde `xl`, alto fijo de 320/340px, degradado corto en el borde izquierdo de la foto). Las garantías van en una franja blanca pegada abajo, no sobre la foto. Botón "Ver productos" rojo Moe (acción), estado en píldora de vidrio (`variante="sobre-foto"`) y foco blanco (`.sobre-oscuro`). Las imágenes (WebP en tres anchos, saturación −18% horneada) salen de `scripts/hero-olavarria/generar.mjs`. Excepción a "Una Sola Orden": acá el hero grande no es rojo, y el rojo queda solo en el botón.
+Solo la sucursal Olavarría (`slug === "olavarria"`, ver `hero-tienda.tsx`) cambia el hero rojo por la foto de su fachada de noche; Laprida conserva el rojo. El cartel iluminado es el protagonista: fondo casi negro `#010103` (el mismo de los bordes de la foto, así no hay costura), radio 16px, borde `border`. Dos composiciones (simplificadas el 2026-12-21: solo título, botón, estado y foto). Celular y tablet (< `lg`): foto panorámica y baja (4:1 en celular, recortada a los costados para que el cartel ocupe el ancho; 3,2:1 desde `sm`) con degradado al negro, y debajo una grilla de dos columnas: título a la izquierda, botón a la derecha y el estado ocupando todo el ancho (el aviso de "cerrado" es largo); ~200px en celular. Escritorio desde `lg`: texto a la izquierda, foto al 62% del ancho (64% desde `xl`), alto fijo de 320/340px y degradado corto en el borde izquierdo de la foto; título arriba y, debajo, botón y estado en una fila. Los beneficios van en una fila liviana pegada abajo (sin caja, sin bajadas), no sobre la foto. Botón "Ver productos" (44px) rojo Moe (acción), estado en píldora de vidrio (`variante="sobre-foto"`) y foco blanco (`.sobre-oscuro`). Las imágenes (WebP en tres anchos, saturación −18% horneada) salen de `scripts/hero-olavarria/generar.mjs`. Excepción a "Una Sola Orden": acá el hero grande no es rojo, y el rojo queda solo en el botón.
 
 ### Estado de sucursal
 Píldora de 32px con punto: verde (abierto) o amarillo (cerrado), con variante blanca sobre el hero rojo y variante de vidrio sobre la foto de Olavarría.
@@ -279,3 +299,16 @@ Evolución, no reemplazo: la tienda mantiene blanco, tinta y rojo Moe.
 - **Más vendidos**: ranking real de la sucursal (últimos 90 días) por la función `ranking_mas_vendidos()`; sin la función, la sección no aparece.
 - **Filtros** (`filtros-catalogo.tsx`): marca, precio, volumen y formato, solo con datos reales; no hay "variedad" porque el catálogo no la tiene.
 - **Tarjetas**: foto siempre cuadrada, nombre a dos líneas de alto fijo, promo por cantidad sobre la foto (el precio queda alineado). Medidas y formatos se muestran de una sola forma (`lib/tienda/texto.ts`), sin tocar los datos.
+
+## Segunda pasada: simplificar y comprar más rápido (2026-12-21)
+
+Pedido del dueño: la portada seguía demasiado cargada. Se quitó, no se agregó.
+
+- **Portada mínima**: título, botón "Ver productos", estado de la sucursal y foto. Sin subtítulo ni el párrafo de "podés armar tu pedido". La información de pedidos fuera de horario sigue disponible donde importa: la píldora de estado ("Cerrado · abrimos mañana a las 10:00"), un aviso compacto sobre el total en el carrito (`carrito-sheet.tsx`) y el checkout/seguimiento, que ya la explicaban.
+- **Beneficios**: una fila liviana de tres ítems con ícono y texto corto, sin caja ni bajadas.
+- **Aviso de medios de pago**: una línea de 13px debajo de los beneficios ("Precios pagando en efectivo; con otro medio rige el precio de lista." y, si hay vinos, el aviso del descuento por contado efectivo). Dentro de cada categoría de vino sigue el aviso rojo suave con el porcentaje.
+- **Accesos por categoría** (`accesos-categorias.tsx`): chicos, con foto `object-contain` centrada y con aire. Hasta `xl`, cuadrito de 68–72px con el nombre abajo; desde `xl`, tarjeta baja con foto a la izquierda. El primero es "Todas las categorías" (el único relleno oscuro). La foto es la del más vendido que se pueda pedir **y cuya foto muestre un solo envase entero**: `lib/tienda/fotos-limpias.json` (generado por `scripts/fotos-productos/fotos-limpias.mjs`, descarta las fotos con cartel o banner al costado midiendo el aspecto del envase) llega al cliente como `SkuTienda.fotoLimpia`. Si se cargan fotos nuevas, volver a correr el script.
+- **Catálogo**: en celular, las secciones de la vista "Todo" son una grilla de dos columnas con los primeros cuatro productos y un botón "Ver los N productos" (antes, un carrusel). Con más ancho, filas completas: 6 con tres columnas, 8 con cuatro y 10 con cinco. "Más vendidos" y "Combos y promos" siguen siendo carruseles.
+- **Celular con muesca**: `viewport-fit=cover`; el contenido y la barra del pedido respetan `env(safe-area-inset-*)`.
+- Menos aire vertical (secciones de 32px en celular, títulos de 20px a 600) y rojo solo para acciones y promos.
+

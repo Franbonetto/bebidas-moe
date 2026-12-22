@@ -18,9 +18,16 @@ import { calcularPrecioVenta } from "@/lib/precios";
 import { armarPromociones } from "@/lib/promos-vigentes";
 import { fechaOperativa } from "@/lib/fecha";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
+import fotosLimpias from "./fotos-limpias.json";
 import { slugSucursal } from "./slug";
 import { corregirVolumen, presentacionLegible } from "./texto";
 import type { CatalogoTienda, CategoriaTienda, HorarioTramo, SkuTienda, SucursalTienda } from "./tipos";
+
+// Fotos de un solo envase entero (sin carteles al costado): las elige para los
+// accesos por categoría. La lista se genera con
+// scripts/fotos-productos/fotos-limpias.mjs; si una foto no está, simplemente no
+// se usa en los accesos (en la tarjeta del producto se ve igual).
+const FOTOS_LIMPIAS = new Set<string>(fotosLimpias);
 
 // Postgres devuelve `time` como "18:00:00": para la pantalla alcanza "18:00".
 function hhmm(t: string): string {
@@ -231,6 +238,7 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
         }),
       ),
       imagenUrl: s.imagen_url,
+      fotoLimpia: s.imagen_url != null && FOTOS_LIMPIAS.has(s.id),
       volumenMl: volumenEnMl(corregirVolumen(s.volumen, s.unidad_volumen)),
       formato: s.tipo_presentacion === "unidad" ? "unidad" : "pack",
       categoriaId,
