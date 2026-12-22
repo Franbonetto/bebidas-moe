@@ -40,12 +40,23 @@ export type SkuTienda = {
   precioEfectivo: number;
   // Precio de lista: lo que sale con cualquier otro medio.
   precioLista: number;
+  // true = la tarjeta muestra el precio de lista y el descuento en efectivo
+  // se avisa en la categoría (hoy: los vinos). El carrito sigue cobrando
+  // precioEfectivo pagando con billete.
+  mostrarLista: boolean;
   disponible: boolean;
   // "Quedan pocas unidades": el stock llegó al mínimo que tiene cargado el SKU.
   pocas: boolean;
 };
 
-export type CategoriaTienda = { id: string; nombre: string; padreId: string | null };
+export type CategoriaTienda = {
+  id: string;
+  nombre: string;
+  padreId: string | null;
+  // Si la categoría muestra precio de lista: el % de descuento pagando contado
+  // efectivo que se avisa en la categoría. null = precios normales (efectivo).
+  descuentoEfectivoPct: number | null;
+};
 
 export type CatalogoTienda = {
   skus: SkuTienda[];

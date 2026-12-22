@@ -49,6 +49,17 @@ export function CatalogoTienda() {
     return memo;
   }, [catalogo.categorias, porId]);
 
+  const hayCategoriaConLista = useMemo(
+    () => catalogo.categorias.some((c) => c.descuentoEfectivoPct != null),
+    [catalogo.categorias],
+  );
+  // Aviso de la categoría (o subcategoría) elegida, si muestra precio de lista.
+  const avisoCategoria = subcategoria
+    ? porId.get(subcategoria)?.descuentoEfectivoPct
+    : categoria
+      ? porId.get(categoria)?.descuentoEfectivoPct
+      : null;
+
   const raices = useMemo(() => catalogo.categorias.filter((c) => c.padreId == null), [catalogo.categorias]);
   const hijas = useMemo(
     () => (categoria ? catalogo.categorias.filter((c) => c.padreId === categoria) : []),
@@ -128,6 +139,7 @@ export function CatalogoTienda() {
         {/* Una sola vez, en vez de repetirlo en cada tarjeta: el precio grande es el de efectivo. */}
         <p className="pt-4 text-[13.5px] text-text-2 md:pt-6">
           Los precios son pagando en efectivo. Con otro medio de pago rige el precio de lista.
+          {hayCategoriaConLista && " Los vinos se muestran a precio de lista, con descuento pagando contado efectivo."}
         </p>
 
         {!buscando && !categoria && <CombosRiel />}
@@ -178,6 +190,8 @@ export function CatalogoTienda() {
             </nav>
           </div>
 
+          {avisoCategoria != null && !buscando && <AvisoEfectivo pct={avisoCategoria} className="mt-4" />}
+
           {buscando && (
             <h2 className="pt-5 font-display text-[22px] font-bold tracking-tight" aria-live="polite">
               {filtrados.length === 0
@@ -226,6 +240,9 @@ export function CatalogoTienda() {
                       </button>
                     )}
                   </div>
+                  {c.descuentoEfectivoPct != null && (
+                    <AvisoEfectivo pct={c.descuentoEfectivoPct} className="-mt-1 mb-3 md:mb-4" />
+                  )}
                   <ul className={RIEL_SECCION}>
                     {skus.slice(0, POR_SECCION).map((s, i) =>
                       tarjeta(
@@ -273,6 +290,15 @@ export function CatalogoTienda() {
 }
 
 // Dentro de una lista, lo que hay para pedir va primero y lo agotado al final.
+// Categorías a precio de lista (vinos): el descuento por pagar contado en efectivo se avisa acá.
+function AvisoEfectivo({ pct, className = "" }: { pct: number; className?: string }) {
+  return (
+    <p className={`inline-block rounded-md bg-moe-soft px-2.5 py-1 text-[13.5px] font-semibold text-moe ${className}`}>
+      {Number(pct)}% de descuento pagando contado efectivo
+    </p>
+  );
+}
+
 function conStockPrimero(a: SkuTienda, b: SkuTienda) {
   return Number(b.disponible) - Number(a.disponible);
 }

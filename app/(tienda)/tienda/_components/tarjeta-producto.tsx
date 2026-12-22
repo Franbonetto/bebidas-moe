@@ -113,9 +113,10 @@ export function TarjetaProducto({
         <div className="mt-auto pt-2">
           <p className="flex items-baseline gap-1.5">
             <span className="text-[18px] font-semibold tabular-nums leading-none text-text">
-              {formatoMoneda.format(sku.precioEfectivo)}
+              {formatoMoneda.format(sku.mostrarLista ? sku.precioLista : sku.precioEfectivo)}
             </span>
-            <span className="text-[12px] text-text-2">efectivo</span>
+            {/* Vinos: precio de lista; el descuento por contado efectivo se avisa en la categoría. */}
+            {!sku.mostrarLista && <span className="text-[12px] text-text-2">efectivo</span>}
             {/* El precio de lista (otro medio de pago) se avisa una sola vez arriba del catálogo y se detalla en el carrito. */}
           </p>
           {promo && (

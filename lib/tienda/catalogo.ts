@@ -26,6 +26,11 @@ function hhmm(t: string): string {
   return t.slice(0, 5);
 }
 
+// Categorías que muestran el precio de lista y avisan el descuento por pagar
+// contado en efectivo (pedido del usuario 2026-12-21): los vinos. Solo aplica
+// si la sucursal tiene un descuento de efectivo cargado para esa categoría.
+const muestraListaConAviso = (nombreCategoria: string) => /^vinos\b/i.test(nombreCategoria.trim());
+
 function volumenEnMl(volumen: number, unidad: string): number | null {
   if (unidad === "ml") return volumen;
   if (unidad === "l") return volumen * 1000;
@@ -177,6 +182,15 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
   const stockPorSku = new Map<string, number>();
   for (const s of stockRaw ?? []) stockPorSku.set(s.sku_id, s.cantidad);
 
+  const nombreCategoriaPorId = new Map(
+    ((categoriasRaw ?? []) as { id: string; nombre: string }[]).map((c) => [c.id, c.nombre]),
+  );
+  const pctListaPorCategoria = (categoriaId: string): number | null => {
+    const nombre = nombreCategoriaPorId.get(categoriaId);
+    const pct = descuentoPorCategoria.get(categoriaId);
+    return nombre && muestraListaConAviso(nombre) && pct != null && pct > 0 ? pct : null;
+  };
+
   const skus: SkuTienda[] = [];
 
   for (const s of (skusRaw ?? []) as unknown as SkuFila[]) {
@@ -217,6 +231,7 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
       categoriaId,
       precioEfectivo: precio.precioEfectivo,
       precioLista: precio.precioBase,
+      mostrarLista: pctListaPorCategoria(categoriaId) != null && precio.precioEfectivo < precio.precioBase,
       disponible: cantidad > 0,
       pocas: cantidad > 0 && s.stock_minimo > 0 && cantidad <= s.stock_minimo,
     });
@@ -247,7 +262,12 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
   }
   const categorias: CategoriaTienda[] = todas
     .filter((c) => conPadres.has(c.id))
-    .map((c) => ({ id: c.id, nombre: c.nombre, padreId: c.categoria_padre_id }))
+    .map((c) => ({
+      id: c.id,
+      nombre: c.nombre,
+      padreId: c.categoria_padre_id,
+      descuentoEfectivoPct: pctListaPorCategoria(c.id),
+    }))
     .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
 
   return { skus, categorias, combos, promosCantidad };
