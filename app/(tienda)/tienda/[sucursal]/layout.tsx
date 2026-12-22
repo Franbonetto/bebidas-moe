@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { cargarCatalogoTienda, cargarSucursalPorSlug } from "@/lib/tienda/catalogo";
 import { AgeGate } from "../_components/age-gate";
 import { BarraCarrito } from "../_components/barra-carrito";
+import { BotonWhatsapp } from "../_components/boton-whatsapp";
 import { CarritoSheet } from "../_components/carrito-sheet";
 import { FooterTienda } from "../_components/footer-tienda";
 import { HeaderTienda } from "../_components/header-tienda";
@@ -52,6 +53,7 @@ export default async function SucursalLayout({
       </main>
       <FooterTienda sucursal={sucursal} />
       <BarraCarrito />
+      <BotonWhatsapp />
       <CarritoSheet />
     </TiendaProvider>
   );

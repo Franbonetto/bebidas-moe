@@ -214,7 +214,7 @@ export function MenuCategorias({
               <IconoCerrar className="h-6 w-6" />
             </button>
           </div>
-          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pb-[max(1rem,env(safe-area-inset-bottom))] pt-1">
+          <div className="min-h-48 flex-auto overflow-y-auto overscroll-contain px-2 pb-[max(1rem,env(safe-area-inset-bottom))] pt-1">
             {lista(false)}
           </div>
         </dialog>
