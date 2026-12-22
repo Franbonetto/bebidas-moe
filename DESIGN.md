@@ -176,7 +176,7 @@ Estrategia de paleta: restringida con un único acento. Neutros fríos casi sin 
 **Character:** Bricolage firme y apretada para titulares y marcas; Geist neutra y limpia para todo lo que se lee o se paga. Distintas de Inter, que es del sistema interno.
 
 ### Hierarchy
-- **Hero** (800, 44/56/72px por breakpoint, 0.94, -0.03em): una vez, "Fría en tu puerta."
+- **Hero** (600, 28 a 48px según breakpoint, 1.05, -0.02em; rediseño 2026-12-21): una vez, "Bebidas para cada ocasión", sin punto final. Subtítulo, botón "Explorar tienda" y estado de la sucursal debajo.
 - **Headline de página** (700, 32px a 40px md, -0.025em): títulos de checkout y seguimiento.
 - **Headline de sección** (700, 22px a 28px md): nombre de categoría, título del carrito, estados vacíos.
 - **Marca del mosaico** (800, clamp 1.15 a 1.65rem, 0.96): marca en grande sobre el tinte; debajo la variante en 13.5px `ink-2`.
@@ -266,3 +266,16 @@ Píldora de 32px con punto: verde (abierto) o amarillo (cerrado), con variante b
 ## No canonizado
 
 La barra inferior del pedido lleva una sombra (`0 8px 24px rgba(24,24,27,0.22)`) que contradice el contrato "sin sombras salvo hojas modales": es una desviación de la build, no una regla para superficies futuras.
+
+
+## Rediseño de portada y navegación (2026-12-21)
+
+Evolución, no reemplazo: la tienda mantiene blanco, tinta y rojo Moe.
+
+- **Portada compacta** (340 a 360px en escritorio) y **franja de beneficios** aparte, debajo (`beneficios-tienda.tsx`): tres ítems en una fila baja, sin fondo.
+- **Header**: logo con el slogan "Te conviene" debajo (desde `sm`), buscador de 420px máximo con borde rojo solo en foco (`.campo-busqueda`), selector de sucursal con pin y flecha.
+- **Accesos por categoría** (`accesos-categorias.tsx`): Cervezas, Vinos, Fernet, Gin, Gaseosas y Promociones, con la foto real del producto más vendido de la categoría (o el primero alfabético si todavía no hay ranking).
+- **Vinos** es una categoría de navegación que agrupa Vinos tintos/blancos/rosados/naranjos (`lib/tienda/navegacion.ts`). La base no cambia: las cuatro siguen siendo categorías propias con su precio y descuento. Los vinos muestran precio de lista y el 10% por contado efectivo se avisa en la categoría.
+- **Más vendidos**: ranking real de la sucursal (últimos 90 días) por la función `ranking_mas_vendidos()`; sin la función, la sección no aparece.
+- **Filtros** (`filtros-catalogo.tsx`): marca, precio, volumen y formato, solo con datos reales; no hay "variedad" porque el catálogo no la tiene.
+- **Tarjetas**: foto siempre cuadrada, nombre a dos líneas de alto fijo, promo por cantidad sobre la foto (el precio queda alineado). Medidas y formatos se muestran de una sola forma (`lib/tienda/texto.ts`), sin tocar los datos.

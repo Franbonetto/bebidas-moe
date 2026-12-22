@@ -19,6 +19,7 @@ import { armarPromociones } from "@/lib/promos-vigentes";
 import { fechaOperativa } from "@/lib/fecha";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import { slugSucursal } from "./slug";
+import { corregirVolumen, presentacionLegible } from "./texto";
 import type { CatalogoTienda, CategoriaTienda, HorarioTramo, SkuTienda, SucursalTienda } from "./tipos";
 
 // Postgres devuelve `time` como "18:00:00": para la pantalla alcanza "18:00".
@@ -31,7 +32,7 @@ function hhmm(t: string): string {
 // si la sucursal tiene un descuento de efectivo cargado para esa categoría.
 const muestraListaConAviso = (nombreCategoria: string) => /^vinos\b/i.test(nombreCategoria.trim());
 
-function volumenEnMl(volumen: number, unidad: string): number | null {
+function volumenEnMl({ volumen, unidad_volumen: unidad }: { volumen: number; unidad_volumen: string }): number | null {
   if (unidad === "ml") return volumen;
   if (unidad === "l") return volumen * 1000;
   return null;
@@ -220,14 +221,18 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
       id: s.id,
       nombre: s.producto.nombre,
       marca: s.producto.marca?.nombre ?? null,
-      presentacion: presentacionLabel({
-        tipo_presentacion: s.tipo_presentacion,
-        volumen: s.volumen,
-        unidad_volumen: s.unidad_volumen,
-        unidades_contenidas: s.unidades_contenidas,
-      }),
+      // Solo para mostrar: "1000 ml" se lee "1 L" y "2.25 ml" (cargado con la unidad
+      // equivocada) se lee "2,25 L". La base no se toca.
+      presentacion: presentacionLegible(
+        presentacionLabel({
+          tipo_presentacion: s.tipo_presentacion,
+          unidades_contenidas: s.unidades_contenidas,
+          ...corregirVolumen(s.volumen, s.unidad_volumen),
+        }),
+      ),
       imagenUrl: s.imagen_url,
-      volumenMl: volumenEnMl(s.volumen, s.unidad_volumen),
+      volumenMl: volumenEnMl(corregirVolumen(s.volumen, s.unidad_volumen)),
+      formato: s.tipo_presentacion === "unidad" ? "unidad" : "pack",
       categoriaId,
       precioEfectivo: precio.precioEfectivo,
       precioLista: precio.precioBase,
@@ -270,5 +275,11 @@ export async function cargarCatalogoTienda(sucursal: SucursalTienda): Promise<Ca
     }))
     .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
 
-  return { skus, categorias, combos, promosCantidad };
+  // Más vendidos: ranking real de la sucursal. Si la función no existe todavía (o
+  // falla), la sección simplemente no aparece: nunca rompe la tienda.
+  const visibles = new Set(skus.map((s) => s.id));
+  const { data: ranking } = await sb.rpc("ranking_mas_vendidos", { p_sucursal: sucursal.id, p_dias: 90, p_limite: 80 });
+  const rankingVentas = ((ranking ?? []) as { sku_id: string }[]).map((r) => r.sku_id).filter((id) => visibles.has(id));
+
+  return { skus, rankingVentas, categorias, combos, promosCantidad };
 }

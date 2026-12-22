@@ -24,8 +24,10 @@ export function CombosRiel() {
         .filter((c) => c.items.length > 0 && c.items.every((i) => skuPorId.get(i.skuId)?.disponible))
         .map((c) => {
           const total = c.items.reduce((acc, i) => acc + i.precioPromocional, 0);
+          // El combo vale pagando en efectivo, así que el ahorro real se mide contra lo que
+          // saldrían los mismos productos sueltos EN EFECTIVO (no contra el precio de lista).
           const lista = c.items.reduce(
-            (acc, i) => acc + (skuPorId.get(i.skuId)?.precioLista ?? 0) * i.cantidadRequerida,
+            (acc, i) => acc + (skuPorId.get(i.skuId)?.precioEfectivo ?? 0) * i.cantidadRequerida,
             0,
           );
           const ahorro = Math.max(0, lista - total);
@@ -39,7 +41,12 @@ export function CombosRiel() {
             .slice(0, MAX_FOTOS);
           // Un ahorro de unos pesos no es un argumento: solo se muestra si pesa (2% o más).
           return { ...c, total, fotos, ahorro: lista > 0 && ahorro / lista >= 0.02 ? ahorro : 0 };
-        }),
+        })
+        // Los que más ahorran primero (los que no ahorran nada, al final, en su orden original):
+        // el riel muestra una selección y "Ver todas" abre el resto.
+        .map((c, i) => ({ c, i }))
+        .sort((a, b) => b.c.ahorro - a.c.ahorro || a.i - b.i)
+        .map(({ c }) => c),
     [catalogo.combos, skuPorId],
   );
 
@@ -51,7 +58,7 @@ export function CombosRiel() {
   const lista = verTodas ? combos : combos.slice(0, VISIBLES_EN_RIEL);
 
   return (
-    <section aria-labelledby="titulo-combos" className="pt-6 md:pt-8">
+    <section id="promos" aria-labelledby="titulo-combos" className="scroll-mt-16 pt-6 md:scroll-mt-20 md:pt-8">
       <div className="flex items-center justify-between gap-3">
         <h2 id="titulo-combos" className="min-w-0 font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]">
           Combos y promos
@@ -173,7 +180,8 @@ function ComboTarjeta({
 
   return (
     <li className={`flex flex-col rounded-2xl border border-border bg-bg-2 p-4 ${ancho}`}>
-      {fotos.length > 0 && <ComboFotos fotos={fotos} />}
+      {/* Mismo alto de foto en todas las tarjetas: sin foto igual se reserva el lugar. */}
+      {fotos.length > 0 ? <ComboFotos fotos={fotos} /> : <div aria-hidden className="-mt-1 mb-2 aspect-[4/3]" />}
       <h3 className="line-clamp-2 font-display text-[18px] font-bold leading-tight tracking-tight text-balance">
         {nombre}
       </h3>

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { textoProductos } from "@/lib/tienda/texto";
-import { IconoBolsa, IconoBuscar, IconoCerrar } from "./iconos";
+import { IconoAbajo, IconoBolsa, IconoBuscar, IconoCerrar, IconoPin } from "./iconos";
 import { useTienda } from "./tienda-provider";
 
 // Encabezado fijo: logo, buscador y carrito, en una sola fila de 56px (64 en
@@ -34,10 +34,14 @@ export function HeaderTienda() {
           aria-label="Bebidas Moe, ir al inicio"
         >
           <Image src="/logo-moe.png" alt="" width={36} height={36} className="h-9 w-9" priority />
-          <span className="hidden font-display text-[21px] font-bold tracking-tight sm:inline">Bebidas Moe</span>
+          {/* Nombre y slogan: solo desde sm; en el celular queda el logo para que el encabezado respire. */}
+          <span className="hidden flex-col sm:flex">
+            <span className="font-display text-[20px] font-bold leading-none tracking-tight">Bebidas Moe</span>
+            <span className="mt-1 text-[12px] font-medium leading-none text-text-2">Te conviene</span>
+          </span>
         </Link>
 
-        <form role="search" onSubmit={buscar} className="relative min-w-0 flex-1 md:max-w-[560px] md:flex-none md:grow">
+        <form role="search" onSubmit={buscar} className="relative min-w-0 flex-1 md:max-w-[420px] md:flex-none md:grow">
           <IconoBuscar className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-text-2" />
           <input
             ref={entrada}
@@ -49,7 +53,7 @@ export function HeaderTienda() {
             spellCheck={false}
             placeholder="Buscá tu bebida"
             aria-label="Buscar productos"
-            className="h-11 w-full rounded-full bg-bg-2 pl-11 pr-11 text-[15px] text-text placeholder:text-ink-2"
+            className="campo-busqueda h-11 w-full rounded-full border border-border bg-bg-2 pl-11 pr-11 text-[15px] text-text placeholder:text-ink-2"
           />
           {busqueda && (
             <button
@@ -66,12 +70,18 @@ export function HeaderTienda() {
           )}
         </form>
 
+        {/* Sin margen automático el buscador y la sucursal quedarían pegados: este empuja a la sucursal y al carrito al borde. */}
+        <span className="hidden flex-1 md:block" aria-hidden />
+
         <Link
           href="/tienda"
-          className="hidden h-11 shrink-0 items-center rounded-full border border-border px-4 text-[14px] font-medium text-text hover:bg-bg-2 md:inline-flex"
+          className="press hidden h-11 shrink-0 items-center gap-1.5 rounded-full border border-border pl-3.5 pr-3 text-[14px] font-medium text-text hover:bg-bg-2 md:inline-flex"
           title="Cambiar de sucursal"
+          aria-label={`Sucursal ${sucursal.nombre}. Cambiar de sucursal`}
         >
+          <IconoPin className="h-[18px] w-[18px] text-ink-2" />
           {sucursal.nombre}
+          <IconoAbajo className="h-4 w-4 text-ink-2" />
         </Link>
 
         <button

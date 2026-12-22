@@ -1,7 +1,7 @@
 "use client";
 
 import { EstadoSucursal, useEstadoHorario } from "./estado-sucursal";
-import { GARANTIAS } from "./garantias";
+import { TEXTO_PORTADA } from "./garantias";
 import { useTienda } from "./tienda-provider";
 
 // Portada de la tienda de Olavarría: la foto de la fachada de noche, con el
@@ -12,13 +12,13 @@ import { useTienda } from "./tienda-provider";
 // Tres composiciones, pensadas por separado y no una sola achicada:
 //  - Celular (< 640px): la foto arriba, recortada a los costados (la franja
 //    negra que sobra a cada lado) para que el cartel ocupe casi todo el ancho;
-//    abajo, sobre el mismo negro, el título, el estado y el botón.
+//    abajo, sobre el mismo negro, el título, el botón y el estado.
 //  - Tablet (640–1023px): foto más panorámica y el contenido en una fila abajo
-//    (título y estado a la izquierda, botón a la derecha).
+//    (título y subtítulo a la izquierda, botón a la derecha).
 //  - Escritorio (≥ 1024px): el contenido a la izquierda sobre el negro de la
 //    noche y la foto a la derecha, que se funde con un degradado corto. Nada
 //    de texto cae sobre el cartel ni sobre la entrada del local.
-// Las garantías van en una franja blanca pegada abajo, no sobre la foto.
+// Los beneficios de compra van en su propia franja (beneficios-tienda.tsx).
 
 const FOTO = "/tienda/olavarria/fachada";
 
@@ -30,10 +30,10 @@ export function HeroOlavarria() {
   return (
     <section aria-labelledby="titulo-portada" className="mx-auto max-w-[1240px] px-3 pt-3 sm:px-4 md:pt-5">
       <div className="overflow-hidden rounded-2xl border border-border bg-bg">
-        {/* Escritorio: alto fijo (320px, 340px desde xl) y la foto ocupa el 62% del
+        {/* Escritorio: alto fijo (340px, 360px desde xl) y la foto ocupa el 62% del
             ancho (64% desde xl). Como la foto es más alta que la portada, se recorta
             abajo: se ve el cartel, el alero y la entrada hasta casi el piso. */}
-        <div className="sobre-oscuro relative isolate bg-[#010103] text-white lg:h-[320px] xl:h-[340px]">
+        <div className="sobre-oscuro relative isolate bg-[#010103] text-white lg:h-[340px] xl:h-[360px]">
           <div className="relative aspect-[11/5] overflow-hidden sm:aspect-[12/5] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62%] xl:w-[64%]">
             {/* Es lo que más pesa en la pantalla (LCP): prioridad alta, tamaño
                 declarado (el contenedor reserva el lugar, no hay saltos) y tres
@@ -53,63 +53,46 @@ export function HeroOlavarria() {
             {/* Celular y tablet: el borde de abajo se funde con el negro del contenido. */}
             <div
               aria-hidden
-              className="absolute inset-x-0 bottom-0 h-[18%] bg-gradient-to-t from-[#010103] to-transparent lg:hidden"
+              className="absolute inset-x-0 bottom-0 h-[26%] bg-gradient-to-t from-[#010103] via-[rgba(1,1,3,0.55)] to-transparent lg:hidden"
             />
             {/* Escritorio: el borde izquierdo de la foto (cielo y pared, casi negros)
-                se funde con el panel del texto. Corto, para no apagar el cartel. */}
+                se funde con el panel del texto en una transición larga y suave
+                (curva en varios tramos, sin escalón), y no apaga el cartel. */}
             <div
               aria-hidden
-              className="absolute inset-0 hidden bg-[linear-gradient(90deg,#010103_0%,rgba(1,1,3,0.86)_4%,rgba(1,1,3,0.4)_9%,rgba(1,1,3,0)_14%)] lg:block"
+              className="absolute inset-0 hidden bg-[linear-gradient(90deg,#010103_0%,rgba(1,1,3,0.94)_3%,rgba(1,1,3,0.72)_7%,rgba(1,1,3,0.4)_12%,rgba(1,1,3,0.14)_18%,rgba(1,1,3,0)_24%)] lg:block"
             />
           </div>
 
-          <div className="portada-entra relative z-10 flex flex-col items-start px-4 pb-4 pt-2.5 sm:grid sm:grid-cols-[1fr_auto] sm:items-end sm:gap-x-6 sm:px-6 sm:pb-6 sm:pt-1 lg:flex lg:h-full lg:w-[calc(38%+3rem)] lg:flex-col xl:w-[calc(36%+3rem)] lg:items-start lg:justify-start lg:pb-7 lg:pl-10 lg:pr-0 lg:pt-20 xl:pt-[5.4rem]">
+          <div className="portada-entra relative z-10 flex flex-col items-start px-4 pb-4 pt-1 sm:grid sm:grid-cols-[1fr_auto] sm:items-end sm:gap-x-6 sm:px-6 sm:pb-6 sm:pt-0 lg:flex lg:h-full lg:w-[calc(38%+3rem)] lg:flex-col lg:items-start lg:justify-center lg:pb-7 lg:pl-10 lg:pr-0 lg:pt-7 xl:w-[calc(36%+3rem)]">
             <h1
               id="titulo-portada"
-              className="font-display text-[34px] font-extrabold leading-[0.94] tracking-[-0.03em] text-balance sm:col-start-1 sm:row-start-1 sm:text-[40px] lg:text-[48px] xl:text-[56px]"
+              className="font-display text-[28px] font-semibold leading-[1.05] tracking-[-0.02em] text-balance sm:col-start-1 sm:row-start-1 sm:text-[32px] lg:text-[38px] xl:text-[42px]"
             >
-              Fría en tu puerta.
+              {TEXTO_PORTADA.titulo}
             </h1>
-            <EstadoSucursal
-              horarios={sucursal.horarios}
-              variante="sobre-foto"
-              className="mt-3 sm:col-start-1 sm:row-start-2 sm:justify-self-start lg:mt-4"
-            />
+            <p className="mt-2 max-w-[34ch] text-[15px] leading-snug text-[rgba(255,255,255,0.82)] sm:col-start-1 sm:row-start-2 sm:max-w-[46ch] lg:mt-3 lg:text-[16px]">
+              {TEXTO_PORTADA.subtitulo}
+            </p>
             <a
               href="#catalogo"
               className="press mt-4 inline-flex h-12 items-center rounded-xl bg-moe px-6 text-[15px] font-semibold text-white hover:bg-moe-deep sm:col-start-2 sm:row-span-2 sm:row-start-1 sm:mt-0 lg:mt-5"
             >
-              Ver productos
+              {TEXTO_PORTADA.boton}
             </a>
-            {/* Cerrado: lo único que hace falta saber es que igual se puede pedir.
-                En escritorio el texto arranca desde arriba (el padding lo deja
-                centrado cuando está abierto) y la portada tiene alto fijo: el
-                mensaje aparece abajo cuando el navegador averigua la hora y no
-                mueve nada de lo que ya estaba. */}
+            <EstadoSucursal
+              horarios={sucursal.horarios}
+              variante="sobre-foto"
+              className="mt-3 sm:col-span-2 sm:row-start-3 sm:justify-self-start lg:mt-4"
+            />
+            {/* Cerrado: lo único que hace falta saber es que igual se puede pedir. */}
             {cerrado && (
-              <p className="mt-3 max-w-[38ch] text-[15px] leading-relaxed text-[rgba(255,255,255,0.86)] sm:col-span-2 sm:row-start-3 lg:max-w-[36ch]">
-                Armá tu pedido ahora y te lo llevamos apenas abramos.
+              <p className="mt-2 max-w-[40ch] text-[13.5px] leading-snug text-[rgba(255,255,255,0.72)] sm:col-span-2 sm:row-start-4">
+                Podés armar tu pedido ahora y te lo llevamos apenas abramos.
               </p>
             )}
           </div>
         </div>
-
-        {/* Garantías: franja blanca pegada a la foto. Celular y tablet: ícono arriba y
-            el título corto; escritorio: ícono al costado con la aclaración debajo. */}
-        <ul className="grid grid-cols-3 divide-x divide-border border-t border-border bg-bg">
-          {GARANTIAS.map(({ icono: Icono, corto, largo }) => (
-            <li
-              key={corto}
-              className="flex flex-col items-center justify-center gap-1.5 px-2 py-2.5 text-center md:flex-row md:gap-3 md:px-4 md:py-3.5 md:text-left"
-            >
-              <Icono className="h-[22px] w-[22px] shrink-0 text-ink-2" />
-              <span className="text-[12.5px] font-medium leading-tight text-text md:text-[14.5px]">
-                {corto}
-                <span className="mt-0.5 hidden text-[13px] font-normal text-text-2 lg:block">{largo}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

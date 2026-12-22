@@ -213,3 +213,19 @@ html:has(.tienda dialog[open]) {
   -webkit-appearance: none;
   appearance: none;
 }
+
+/* Buscador del encabezado: borde neutro siempre y rojo solo mientras se escribe
+   (el contorno de foco global queda reemplazado por el propio borde). */
+.tienda .campo-busqueda {
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+.tienda .campo-busqueda:focus,
+.tienda .campo-busqueda:focus-visible {
+  outline: none;
+  border-color: var(--moe);
+  background: var(--bg);
+  box-shadow: 0 0 0 3px rgba(200, 32, 26, 0.12);
+}

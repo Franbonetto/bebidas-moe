@@ -140,3 +140,26 @@ export const IconoBotella = (p: P) => (
     <path d="M10 3h4v3.2c0 .9.6 1.6 1.3 2.4.8.9 1.2 1.9 1.2 3.1V19a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-7.3c0-1.2.4-2.2 1.2-3.1C9.4 7.8 10 7.1 10 6.2V3Z" />
   </Base>
 );
+
+export const IconoFiltros = (p: P) => (
+  <Base {...p}>
+    <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+    <circle cx="15" cy="7" r="2" />
+    <circle cx="9" cy="17" r="2" />
+  </Base>
+);
+
+export const IconoInstagram = (p: P) => (
+  <Base {...p}>
+    <rect x="4" y="4" width="16" height="16" rx="4.5" />
+    <circle cx="12" cy="12" r="3.6" />
+    <path d="M16.8 7.2h.01" />
+  </Base>
+);
+
+export const IconoWhatsapp = (p: P) => (
+  <Base {...p}>
+    <path d="M4.5 19.5 5.7 15.6A7.8 7.8 0 1 1 8.6 18.4L4.5 19.5Z" />
+    <path d="M9.4 9c.3 2.2 2.3 4.4 4.9 5.2l1-1.1-1.7-.9-.7.5c-.8-.3-1.6-1.1-2-2l.5-.7-.9-1.7L9.4 9Z" />
+  </Base>
+);

@@ -44,6 +44,8 @@ export type SkuTienda = {
   // se avisa en la categoría (hoy: los vinos). El carrito sigue cobrando
   // precioEfectivo pagando con billete.
   mostrarLista: boolean;
+  // "unidad" suelta o "pack" (pack, cajón o estuche): sirve para filtrar.
+  formato: "unidad" | "pack";
   disponible: boolean;
   // "Quedan pocas unidades": el stock llegó al mínimo que tiene cargado el SKU.
   pocas: boolean;
@@ -60,6 +62,10 @@ export type CategoriaTienda = {
 
 export type CatalogoTienda = {
   skus: SkuTienda[];
+  // Ids de SKU de más a menos vendidos en esta sucursal (últimos 90 días, ventas
+  // reales). Solo el orden: la tienda nunca recibe cantidades. Vacío si todavía
+  // no se creó la función ranking_mas_vendidos() o no hay ventas.
+  rankingVentas: string[];
   categorias: CategoriaTienda[];
   combos: ComboDef[];
   promosCantidad: PromoCantidadDef[];

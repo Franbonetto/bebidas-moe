@@ -1,22 +1,47 @@
 import Link from "next/link";
 import { resumenHorarios } from "@/lib/tienda/horarios";
-import { contactoSucursal } from "@/lib/tienda/contacto";
+import { contactoSucursal, instagramSucursal } from "@/lib/tienda/contacto";
 import type { SucursalTienda } from "@/lib/tienda/tipos";
+import { IconoInstagram, IconoPin, IconoWhatsapp } from "./iconos";
 
+// Pie de la tienda: los datos reales de la sucursal que se está mirando
+// (dirección, horarios, WhatsApp, Instagram si está cargado, cómo se paga y
+// cómo funciona el envío) y los links legales.
 export function FooterTienda({ sucursal }: { sucursal: SucursalTienda }) {
   const contacto = contactoSucursal(sucursal.slug);
+  const instagram = instagramSucursal(sucursal.slug);
+  // Búsqueda de Google Maps con la dirección y la ciudad (sin coordenadas inventadas).
+  const mapa = sucursal.direccion
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${sucursal.direccion}, ${sucursal.nombre}, Buenos Aires, Argentina`)}`
+    : null;
+  const horarios = resumenHorarios(sucursal.horarios);
+
   return (
     <footer className="mt-16 border-t border-border bg-bg-2">
-      <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-10 text-[14px] md:grid-cols-3">
+      <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-10 text-[14px] sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="font-display text-[19px] font-bold tracking-tight">Bebidas Moe {sucursal.nombre}</p>
-          {sucursal.direccion && <p className="mt-1 text-text-2">{sucursal.direccion}</p>}
+          <p className="font-display text-[19px] font-bold leading-tight tracking-tight">
+            Bebidas Moe {sucursal.nombre}
+          </p>
+          <p className="mt-0.5 text-[13px] font-medium text-text-2">Te conviene</p>
+          {sucursal.direccion && <p className="mt-3 text-text-2">{sucursal.direccion}</p>}
+          {mapa && (
+            <a
+              href={mapa}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 inline-flex min-h-11 items-center gap-1.5 font-semibold underline underline-offset-2"
+            >
+              <IconoPin className="h-[18px] w-[18px]" />
+              Cómo llegar
+            </a>
+          )}
         </div>
 
         <div>
           <h2 className="font-semibold">Horarios</h2>
           <dl className="mt-2 space-y-1">
-            {resumenHorarios(sucursal.horarios).map((h) => (
+            {horarios.map((h) => (
               <div key={h.dias} className="flex flex-wrap gap-x-2">
                 <dt className="text-text-2">{h.dias}</dt>
                 <dd className="tabular-nums">{h.horas}</dd>
@@ -26,25 +51,48 @@ export function FooterTienda({ sucursal }: { sucursal: SucursalTienda }) {
         </div>
 
         <div>
-          <h2 className="font-semibold">Cómo pedís</h2>
+          <h2 className="font-semibold">Envíos y pagos</h2>
           <p className="mt-2 leading-relaxed text-text-2">
-            Armás el pedido, lo confirmás y te lo llevamos en el momento, dentro del horario comercial. Pagás en
-            efectivo al recibir o en el local, o por transferencia (te escribimos antes para confirmar el pedido). El
-            envío lo pagás siempre en efectivo al recibir el pedido.
+            Te lo llevamos en el momento, dentro del horario de la sucursal. Pagás en efectivo al recibir o en el
+            local, o por transferencia (te escribimos antes para confirmar el pedido).
           </p>
-          {contacto && (
-            <p className="mt-3">
-              <span className="text-text-2">¿Dudas con tu pedido? </span>
-              <a
-                href={contacto.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold underline underline-offset-2"
-              >
-                WhatsApp {contacto.telefono}
-              </a>
-            </p>
-          )}
+          <p className="mt-2 leading-relaxed text-text-2">
+            {sucursal.costoEnvio == null
+              ? "El envío se paga siempre en efectivo al recibir; te confirmamos el costo antes de despachar."
+              : "El envío se paga siempre en efectivo al recibir."}
+          </p>
+        </div>
+
+        <div>
+          <h2 className="font-semibold">Contacto</h2>
+          <ul className="mt-2 space-y-1">
+            {contacto && (
+              <li>
+                <a
+                  href={contacto.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-2"
+                >
+                  <IconoWhatsapp className="h-[18px] w-[18px]" />
+                  WhatsApp {contacto.telefono}
+                </a>
+              </li>
+            )}
+            {instagram && (
+              <li>
+                <a
+                  href={instagram.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-2"
+                >
+                  <IconoInstagram className="h-[18px] w-[18px]" />@{instagram.usuario}
+                </a>
+              </li>
+            )}
+          </ul>
+          <p className="mt-2 text-text-2">¿Dudas con tu pedido? Escribinos.</p>
         </div>
       </div>
       <nav

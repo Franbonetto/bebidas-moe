@@ -13,6 +13,16 @@ const WHATSAPP_POR_SUCURSAL: Record<string, string> = {
   laprida: "2284718131",
 };
 
+// Instagram de cada sucursal: usuario sin la arroba. Todavía no está cargado en
+// ningún lado del sistema (no se inventa): una sucursal sin usuario acá no
+// muestra el link. Ejemplo: olavarria: "bebidasmoe".
+const INSTAGRAM_POR_SUCURSAL: Record<string, string> = {};
+
+export function instagramSucursal(slug: string): { usuario: string; link: string } | null {
+  const usuario = INSTAGRAM_POR_SUCURSAL[slug];
+  return usuario ? { usuario, link: `https://www.instagram.com/${usuario}/` } : null;
+}
+
 export type ContactoTienda = { telefono: string; link: string };
 
 export function contactoSucursal(

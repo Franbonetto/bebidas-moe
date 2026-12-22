@@ -43,7 +43,7 @@ export function TarjetaProducto({
   return (
     <li className={`flex flex-col ${className}`}>
       <div
-        className={`relative overflow-hidden rounded-xl ${sku.imagenUrl ? "aspect-square bg-bg-2" : `aspect-[5/4] lg:aspect-[3/2] ${tinte}`}`}
+        className={`relative aspect-square overflow-hidden rounded-xl ${sku.imagenUrl ? "bg-bg-2" : tinte}`}
       >
         {sku.imagenUrl ? (
           // La imagen puede ser una foto propia (/productos/<sku>.webp, ya
@@ -69,6 +69,13 @@ export function TarjetaProducto({
               </span>
             )}
           </div>
+        )}
+
+        {/* La promo por cantidad va sobre la foto: así el precio queda en la misma línea en todas las tarjetas. */}
+        {promo && (
+          <span className="absolute left-2.5 top-2.5 rounded-md bg-bg px-2 py-0.5 text-[12.5px] font-semibold text-moe ring-1 ring-inset ring-border">
+            {promo.cantidadRequerida}x {formatoMoneda.format(promo.precioPromocional)}
+          </span>
         )}
 
         {!sku.disponible && (
@@ -107,8 +114,9 @@ export function TarjetaProducto({
       </div>
 
       <div className="flex flex-1 flex-col px-0.5 pt-2.5">
-        <h3 className="line-clamp-2 text-[14.5px] font-medium leading-snug text-text">{nombre}</h3>
-        <p className="mt-0.5 text-[13px] text-text-2">{sku.presentacion}</p>
+        {/* Alto de dos líneas siempre: las tarjetas de una fila quedan alineadas aunque un nombre sea corto. */}
+        <h3 className="line-clamp-2 min-h-[2.75em] text-[14.5px] font-medium leading-snug text-text">{nombre}</h3>
+        <p className="mt-0.5 line-clamp-1 text-[13px] text-text-2">{sku.presentacion}</p>
 
         <div className="mt-auto pt-2">
           <p className="flex items-baseline gap-1.5">
@@ -119,11 +127,6 @@ export function TarjetaProducto({
             {!sku.mostrarLista && <span className="text-[12px] text-text-2">efectivo</span>}
             {/* El precio de lista (otro medio de pago) se avisa una sola vez arriba del catálogo y se detalla en el carrito. */}
           </p>
-          {promo && (
-            <p className="mt-1.5 inline-block rounded-md bg-moe-soft px-2 py-0.5 text-[12.5px] font-semibold text-moe">
-              {promo.cantidadRequerida}x {formatoMoneda.format(promo.precioPromocional)}
-            </p>
-          )}
         </div>
       </div>
     </li>

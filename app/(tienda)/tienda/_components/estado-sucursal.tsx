@@ -49,7 +49,7 @@ export function EstadoSucursal({
   }
 
   const texto = estado.abierto
-    ? `Abierto · cierra a las ${estado.cierraA}`
+    ? `Abierto hasta las ${estado.cierraA}`
     : estado.proxima
       ? `Cerrado · abrimos ${estado.proxima.etiqueta}`
       : "Cerrado";

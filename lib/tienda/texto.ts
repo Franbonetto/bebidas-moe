@@ -12,6 +12,10 @@ const SE_QUEDAN = new Set(["ipa", "apa", "pet", "ml", "lt", "l", "x", "cc", "ba"
 // Solo se toca una palabra que viene TODA en mayúsculas y tiene más de tres
 // letras: lo que ya está en minúsculas, en mixto o es una sigla corta se respeta.
 export function normalizarNombre(texto: string): string {
+  return limpiarMedidas(mayusculasYMinusculas(texto));
+}
+
+function mayusculasYMinusculas(texto: string): string {
   return texto
     .split(/(\s+)/)
     .map((palabra, i, todas) => {
@@ -50,4 +54,49 @@ export function restoDelNombre(nombre: string, marca: string | null): string {
 // "1 producto", "3 productos".
 export function textoProductos(n: number): string {
   return `${n} ${n === 1 ? "producto" : "productos"}`;
+}
+
+// Medidas y formatos escritos de mil maneras en los nombres cargados en el
+// mostrador ("1.5lts", "710cc", "pack x24", "Packx6", "Ipa"): se muestran de una
+// sola forma. Solo toca números pegados a su unidad, así que "Corona 0.0" o
+// "Fernet 1882" quedan igual.
+function limpiarMedidas(texto: string): string {
+  const coma = (n: string) => n.replace(".", ",");
+  return texto
+    .replace(/(\d+(?:[.,]\d+)?)\s?(?:lts?|lt|l)\b/gi, (_, n: string) => `${coma(n.replace(",", "."))} L`)
+    .replace(/(\d+)\s?(?:cc|ml)\b/gi, (_, n: string) => `${n} ml`)
+    .replace(/\bpack\s*x\s*(\d+)/gi, "Pack x$1")
+    .replace(/\bcaja\s*x\s*(\d+)/gi, "Caja x$1")
+    .replace(/\b(ipa|apa)\b/gi, (m) => m.toUpperCase());
+}
+
+// Hay SKUs cargados con la unidad equivocada ("2.25 ml" en vez de "2.25 l"): un
+// envase de bebida no tiene fracciones de mililitro. Se corrige SOLO para
+// mostrar y filtrar; la base queda como está.
+export function corregirVolumen(volumen: number, unidad: string): { volumen: number; unidad_volumen: string } {
+  if (unidad === "ml" && !Number.isInteger(volumen) && volumen < 20) return { volumen, unidad_volumen: "l" };
+  return { volumen, unidad_volumen: unidad };
+}
+
+// "1000 ml" -> "1 L", "1.5 l" -> "1,5 L", "473 ml" se queda, "1 un" -> "Unidad".
+// Funciona sobre la presentación ya armada ("Pack x6 · 1000 ml" -> "Pack x6 · 1 L").
+export function presentacionLegible(presentacion: string): string {
+  if (presentacion === "1 un") return "Unidad";
+  return presentacion.replace(/(\d+(?:\.\d+)?) (ml|l|g)\b/g, (_, n: string, u: string) => {
+    const v = Number(n);
+    if (u === "ml" && v >= 1000) return formatoLitros(v / 1000);
+    if (u === "l") return formatoLitros(v);
+    if (u === "g" && v >= 1000) return `${String(v / 1000).replace(".", ",")} kg`;
+    return `${String(v).replace(".", ",")} ${u}`;
+  });
+}
+
+// 1.5 -> "1,5 L", 3 -> "3 L".
+export function formatoLitros(litros: number): string {
+  return `${String(Math.round(litros * 100) / 100).replace(".", ",")} L`;
+}
+
+// Volumen de un envase en ml, listo para un chip de filtro: 473 -> "473 ml", 1500 -> "1,5 L".
+export function formatoVolumen(ml: number): string {
+  return ml >= 1000 ? formatoLitros(ml / 1000) : `${ml} ml`;
 }

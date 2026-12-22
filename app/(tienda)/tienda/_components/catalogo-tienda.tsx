@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { coincideFragmentos } from "@/lib/promociones";
+import { armarCategoriasNavegacion } from "@/lib/tienda/navegacion";
 import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
+import { AccesosCategorias } from "./accesos-categorias";
 import { CombosRiel } from "./combos-riel";
+import { aplicarFiltros, contarFiltros, FiltrosHoja, SIN_FILTROS, type Filtros } from "./filtros-catalogo";
 import { HeroTienda } from "./hero-tienda";
-import { IconoFlechaDer, IconoFlechaIzq, IconoPin } from "./iconos";
+import { IconoFiltros, IconoFlechaDer, IconoFlechaIzq, IconoPin } from "./iconos";
 import { TarjetaProducto, tinteDe } from "./tarjeta-producto";
 import { useTienda } from "./tienda-provider";
 
@@ -17,6 +20,9 @@ const POR_PAGINA = 48;
 // ven 8 (filas completas de 3 y 4 columnas) y con 5 columnas se ven los 10.
 const POR_SECCION = 10;
 const VISIBLES_SIN_XL = 8;
+// Cuántos "Más vendidos" se muestran: con menos de MIN_MAS_VENDIDOS no es un ranking, es una lista corta, y no se muestra.
+const POR_RIEL_MAS_VENDIDOS = 10;
+const MIN_MAS_VENDIDOS = 4;
 
 // Lista de resultados (categoría elegida o búsqueda): grilla común.
 const GRILLA =
@@ -28,30 +34,36 @@ const RIEL_SECCION =
   "riel riel-visible -mx-3 flex gap-3 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5";
 
 export function CatalogoTienda() {
-  const { sucursal, catalogo, busqueda, setBusqueda, cantidadDe, cambiar } = useTienda();
+  const { sucursal, catalogo, skuPorId, busqueda, setBusqueda, cantidadDe, cambiar } = useTienda();
 
   const [categoria, setCategoria] = useState<string | null>(null);
   const [subcategoria, setSubcategoria] = useState<string | null>(null);
   const [limite, setLimite] = useState(POR_PAGINA);
 
+  const [filtros, setFiltros] = useState<Filtros>(SIN_FILTROS);
+  const [filtrosAbiertos, setFiltrosAbiertos] = useState(false);
+
   const texto = busqueda.trim();
   const buscando = texto !== "";
 
+  // Las categorías tal como se navegan: los cuatro tipos de vino bajo un "Vinos".
+  const categorias = useMemo(() => armarCategoriasNavegacion(catalogo.categorias), [catalogo.categorias]);
+
   // Cada categoría resuelve a su raíz: de ahí salen las secciones y el tinte.
-  const porId = useMemo(() => new Map(catalogo.categorias.map((c) => [c.id, c])), [catalogo.categorias]);
+  const porId = useMemo(() => new Map(categorias.map((c) => [c.id, c])), [categorias]);
   const raizDe = useMemo(() => {
     const memo = new Map<string, string>();
-    for (const c of catalogo.categorias) {
+    for (const c of categorias) {
       let actual = c;
       while (actual.padreId && porId.has(actual.padreId)) actual = porId.get(actual.padreId)!;
       memo.set(c.id, actual.id);
     }
     return memo;
-  }, [catalogo.categorias, porId]);
+  }, [categorias, porId]);
 
   const hayCategoriaConLista = useMemo(
-    () => catalogo.categorias.some((c) => c.descuentoEfectivoPct != null),
-    [catalogo.categorias],
+    () => categorias.some((c) => c.descuentoEfectivoPct != null),
+    [categorias],
   );
   // Aviso de la categoría (o subcategoría) elegida, si muestra precio de lista.
   const avisoCategoria = subcategoria
@@ -60,10 +72,10 @@ export function CatalogoTienda() {
       ? porId.get(categoria)?.descuentoEfectivoPct
       : null;
 
-  const raices = useMemo(() => catalogo.categorias.filter((c) => c.padreId == null), [catalogo.categorias]);
+  const raices = useMemo(() => categorias.filter((c) => c.padreId == null), [categorias]);
   const hijas = useMemo(
-    () => (categoria ? catalogo.categorias.filter((c) => c.padreId === categoria) : []),
-    [catalogo.categorias, categoria],
+    () => (categoria ? categorias.filter((c) => c.padreId === categoria) : []),
+    [categorias, categoria],
   );
 
   const tintePorRaiz = useMemo(
@@ -77,12 +89,13 @@ export function CatalogoTienda() {
     [catalogo.promosCantidad],
   );
 
-  const filtrados = useMemo(() => {
+  // Productos de la categoría o búsqueda actual, sin filtrar: de ahí salen las opciones de los filtros.
+  const sinFiltrar = useMemo(() => {
     const ids = new Set<string>();
     if (subcategoria) ids.add(subcategoria);
     else if (categoria) {
       ids.add(categoria);
-      for (const c of catalogo.categorias) if (c.padreId === categoria) ids.add(c.id);
+      for (const c of categorias) if (c.padreId === categoria) ids.add(c.id);
     }
     return catalogo.skus
       .filter(
@@ -91,7 +104,21 @@ export function CatalogoTienda() {
           coincideFragmentos(`${s.marca ?? ""} ${s.nombre} ${s.presentacion}`, texto),
       )
       .sort(conStockPrimero);
-  }, [catalogo.skus, catalogo.categorias, categoria, subcategoria, texto]);
+  }, [catalogo.skus, categorias, categoria, subcategoria, texto]);
+
+  const filtrados = useMemo(() => aplicarFiltros(sinFiltrar, filtros), [sinFiltrar, filtros]);
+  const cantidadFiltros = contarFiltros(filtros);
+  const mostrarFiltros = (categoria != null || buscando) && sinFiltrar.length > 1;
+
+  // "Más vendidos": ventas reales de la sucursal (ranking de los últimos 90 días), solo lo que se puede pedir.
+  const masVendidos = useMemo(
+    () =>
+      catalogo.rankingVentas
+        .map((id) => skuPorId.get(id))
+        .filter((s): s is SkuTienda => !!s && s.disponible)
+        .slice(0, POR_RIEL_MAS_VENDIDOS),
+    [catalogo.rankingVentas, skuPorId],
+  );
 
   // Vista "Todo": una sección por categoría raíz, con los primeros productos.
   const secciones = useMemo(() => {
@@ -112,9 +139,16 @@ export function CatalogoTienda() {
   function elegirCategoria(id: string | null) {
     setCategoria(id);
     setSubcategoria(null);
+    setFiltros(SIN_FILTROS);
     setLimite(POR_PAGINA);
     // Al cambiar de categoría la lista vuelve a arrancar desde arriba del catálogo.
     document.getElementById("catalogo")?.scrollIntoView({ block: "start" });
+  }
+
+  function elegirSubcategoria(id: string | null) {
+    setSubcategoria(id);
+    setFiltros(SIN_FILTROS);
+    setLimite(POR_PAGINA);
   }
 
   function tarjeta(s: SkuTienda, className = "") {
@@ -142,7 +176,31 @@ export function CatalogoTienda() {
           {hayCategoriaConLista && " Los vinos se muestran a precio de lista, con descuento pagando contado efectivo."}
         </p>
 
+        {!buscando && (
+          <AccesosCategorias
+            categorias={categorias}
+            activa={categoria}
+            onElegir={(id) => elegirCategoria(categoria === id ? null : id)}
+          />
+        )}
+
         {!buscando && !categoria && <CombosRiel />}
+
+        {!buscando && !categoria && masVendidos.length >= MIN_MAS_VENDIDOS && (
+          <section aria-labelledby="titulo-mas-vendidos" className="pt-6 md:pt-8">
+            <h2
+              id="titulo-mas-vendidos"
+              className="font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]"
+            >
+              Más vendidos
+            </h2>
+            <ul className={`${RIEL_SECCION} mt-3`}>
+              {masVendidos.map((s, i) =>
+                tarjeta(s, `w-[160px] shrink-0 sm:w-auto sm:shrink ${i >= VISIBLES_SIN_XL ? "sm:hidden xl:flex" : ""}`),
+              )}
+            </ul>
+          </section>
+        )}
 
         <section id="catalogo" aria-label="Catálogo" className="scroll-mt-14 pt-6 md:scroll-mt-16 md:pt-9">
           {/* Categorías: fijas bajo el encabezado, para cambiar de rubro sin volver arriba. */}
@@ -174,13 +232,13 @@ export function CatalogoTienda() {
               {hijas.length > 0 && (
                 <RielCategorias ariaLabel="Subcategorías" className="mt-2">
                   <li>
-                    <Chip chico activo={subcategoria == null} onClick={() => setSubcategoria(null)}>
+                    <Chip chico activo={subcategoria == null} onClick={() => elegirSubcategoria(null)}>
                       Todas
                     </Chip>
                   </li>
                   {hijas.map((c) => (
                     <li key={c.id}>
-                      <Chip chico activo={subcategoria === c.id} onClick={() => setSubcategoria(c.id)}>
+                      <Chip chico activo={subcategoria === c.id} onClick={() => elegirSubcategoria(c.id)}>
                         {normalizarNombre(c.nombre)}
                       </Chip>
                     </li>
@@ -191,6 +249,36 @@ export function CatalogoTienda() {
           </div>
 
           {avisoCategoria != null && !buscando && <AvisoEfectivo pct={avisoCategoria} className="mt-4" />}
+
+          {mostrarFiltros && (
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-4">
+              <button
+                type="button"
+                onClick={() => setFiltrosAbiertos(true)}
+                className="press inline-flex h-11 items-center gap-2 rounded-full border border-border-strong px-4 text-[14.5px] font-medium text-text hover:bg-bg-2"
+              >
+                <IconoFiltros className="h-5 w-5" />
+                Filtros
+                {cantidadFiltros > 0 && (
+                  <span className="grid h-5 min-w-5 place-items-center rounded-full bg-moe px-1 text-[11.5px] font-bold leading-none text-white">
+                    {cantidadFiltros}
+                  </span>
+                )}
+              </button>
+              <p className="text-[13.5px] text-text-2" aria-live="polite">
+                {filtrados.length} {filtrados.length === 1 ? "producto" : "productos"}
+              </p>
+              {cantidadFiltros > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setFiltros(SIN_FILTROS)}
+                  className="press h-11 rounded-lg px-2 text-[14px] font-semibold text-moe hover:bg-moe-soft"
+                >
+                  Quitar filtros
+                </button>
+              )}
+            </div>
+          )}
 
           {buscando && (
             <h2 className="pt-5 font-display text-[22px] font-bold tracking-tight" aria-live="polite">
@@ -285,11 +373,22 @@ export function CatalogoTienda() {
           )}
         </section>
       </div>
+
+      <FiltrosHoja
+        abierto={filtrosAbiertos}
+        onCerrar={() => setFiltrosAbiertos(false)}
+        opciones={sinFiltrar}
+        filtros={filtros}
+        onCambiar={(f) => {
+          setFiltros(f);
+          setLimite(POR_PAGINA);
+        }}
+        cantidadResultados={filtrados.length}
+      />
     </div>
   );
 }
 
-// Dentro de una lista, lo que hay para pedir va primero y lo agotado al final.
 // Categorías a precio de lista (vinos): el descuento por pagar contado en efectivo se avisa acá.
 function AvisoEfectivo({ pct, className = "" }: { pct: number; className?: string }) {
   return (
@@ -299,6 +398,7 @@ function AvisoEfectivo({ pct, className = "" }: { pct: number; className?: strin
   );
 }
 
+// Dentro de una lista, lo que hay para pedir va primero y lo agotado al final.
 function conStockPrimero(a: SkuTienda, b: SkuTienda) {
   return Number(b.disponible) - Number(a.disponible);
 }
