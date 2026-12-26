@@ -11,6 +11,10 @@ import type { ComboDef, PromoCantidadDef } from "@/lib/promociones";
 // (0 = domingo ... 6 = sábado, igual que Date.getDay()).
 export type HorarioTramo = { dia: number; desde: string; hasta: string };
 
+// Horario de un día puntual (fin de año, feriado) que reemplaza al de la semana: la
+// fecha es la de Argentina, "AAAA-MM-DD". Sin tramos = cerrado todo el día.
+export type HorarioEspecial = { fecha: string; tramos: { desde: string; hasta: string }[] };
+
 export type SucursalTienda = {
   id: string;
   nombre: string;
@@ -22,6 +26,7 @@ export type SucursalTienda = {
   // Ya no se muestra en la tienda (2026-12-22): el envío se abona aparte, al repartidor, y no entra en ningún total.
   costoEnvio: number | null;
   horarios: HorarioTramo[];
+  horariosEspeciales: HorarioEspecial[];
 };
 
 export type SkuTienda = {

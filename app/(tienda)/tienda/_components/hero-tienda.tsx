@@ -41,7 +41,7 @@ function HeroRojo() {
             >
               {TEXTO_PORTADA.boton}
             </a>
-            <EstadoSucursal horarios={sucursal.horarios} variante="sobre-rojo" />
+            <EstadoSucursal horarios={sucursal.horarios} especiales={sucursal.horariosEspeciales} variante="sobre-rojo" />
           </div>
         </div>
       </div>

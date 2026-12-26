@@ -20,6 +20,7 @@ import { fechaOperativa } from "@/lib/fecha";
 import { presentacionLabel } from "@/app/(app)/productos/_lib/presentacion";
 import fotosLimpias from "./fotos-limpias.json";
 import { descuentoEfectivoEtiqueta } from "./navegacion";
+import { HORARIOS_ESPECIALES } from "./horarios";
 import { slugSucursal } from "./slug";
 import { corregirVolumen, presentacionLegible } from "./texto";
 import type { CatalogoTienda, CategoriaTienda, HorarioTramo, SkuTienda, SucursalTienda } from "./tipos";
@@ -66,15 +67,17 @@ export async function cargarSucursalesTienda(): Promise<SucursalTienda[]> {
         .filter((h) => h.sucursal_id === s.id)
         .map((h) => ({ dia: h.dia_semana, desde: hhmm(h.desde), hasta: hhmm(h.hasta) }));
 
+      const slug = slugSucursal(s.nombre);
       return {
         id: s.id,
         nombre: s.nombre,
-        slug: slugSucursal(s.nombre),
+        slug,
         direccion: s.direccion ?? null,
         esCentral: s.es_central,
         aceptaPedidos: c.acepta_pedidos,
         costoEnvio: c.costo_envio == null ? null : Number(c.costo_envio),
         horarios: tramos,
+        horariosEspeciales: HORARIOS_ESPECIALES[slug] ?? [],
       };
     })
     .sort((a, b) => Number(b.esCentral) - Number(a.esCentral));

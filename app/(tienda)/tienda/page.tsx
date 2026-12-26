@@ -3,6 +3,7 @@ import Link from "next/link";
 import { cargarSucursalesTienda } from "@/lib/tienda/catalogo";
 import { resumenHorarios } from "@/lib/tienda/horarios";
 import { EstadoSucursal } from "./_components/estado-sucursal";
+import { HorariosEspeciales } from "./_components/horarios-especiales";
 import { IconoFlechaDer, IconoMoto, IconoPin } from "./_components/iconos";
 
 // Los horarios y las sucursales cambian poco: se recalculan cada minuto.
@@ -36,7 +37,7 @@ export default async function ElegirSucursalPage() {
                 href={`/tienda/${s.slug}`}
                 className="press group flex h-full flex-col rounded-2xl border border-border bg-bg p-5 hover:border-text md:p-6"
               >
-                <EstadoSucursal horarios={s.horarios} className="self-start" />
+                <EstadoSucursal horarios={s.horarios} especiales={s.horariosEspeciales} className="self-start" />
                 <h2 className="mt-4 font-display text-[30px] font-bold leading-none tracking-tight">{s.nombre}</h2>
                 {s.direccion && (
                   <p className="mt-2 flex items-center gap-1.5 text-[14.5px] text-text-2">
@@ -58,10 +59,15 @@ export default async function ElegirSucursalPage() {
                   ))}
                 </dl>
 
-                <span className="mt-6 flex h-12 items-center justify-between rounded-xl bg-moe px-5 text-[15px] font-semibold text-white group-hover:bg-moe-deep">
-                  Pedir desde {s.nombre}
-                  <IconoFlechaDer className="h-5 w-5" />
-                </span>
+                <HorariosEspeciales especiales={s.horariosEspeciales} className="mt-3" />
+
+                {/* mt-auto: el botón queda al pie aunque una sucursal tenga más filas de horarios */}
+                <div className="mt-auto pt-6">
+                  <span className="flex h-12 items-center justify-between rounded-xl bg-moe px-5 text-[15px] font-semibold text-white group-hover:bg-moe-deep">
+                    Pedir desde {s.nombre}
+                    <IconoFlechaDer className="h-5 w-5" />
+                  </span>
+                </div>
               </Link>
             </li>
           ))}

@@ -2,7 +2,9 @@
 
 import { useMemo, useSyncExternalStore } from "react";
 import { estadoHorario, type EstadoHorario } from "@/lib/tienda/horarios";
-import type { HorarioTramo } from "@/lib/tienda/tipos";
+import type { HorarioEspecial, HorarioTramo } from "@/lib/tienda/tipos";
+
+const SIN_ESPECIALES: HorarioEspecial[] = [];
 
 // Reloj del navegador, en minutos. El servidor no sabe qué hora es para el
 // cliente, así que en el servidor el snapshot es null y la pantalla muestra
@@ -16,11 +18,14 @@ const minutoActual = () => Math.floor(Date.now() / 60_000);
 const minutoEnServidor = () => null;
 
 // Devuelve si la sucursal está abierta ahora (null mientras no se sabe).
-export function useEstadoHorario(horarios: HorarioTramo[]): EstadoHorario | null {
+export function useEstadoHorario(
+  horarios: HorarioTramo[],
+  especiales: HorarioEspecial[] = SIN_ESPECIALES,
+): EstadoHorario | null {
   const minuto = useSyncExternalStore<number | null>(suscribirReloj, minutoActual, minutoEnServidor);
   return useMemo(
-    () => (minuto == null ? null : estadoHorario(horarios, new Date(minuto * 60_000))),
-    [minuto, horarios],
+    () => (minuto == null ? null : estadoHorario(horarios, new Date(minuto * 60_000), especiales)),
+    [minuto, horarios, especiales],
   );
 }
 
@@ -29,14 +34,17 @@ export function useEstadoHorario(horarios: HorarioTramo[]): EstadoHorario | null
 // que no depende del color.
 export function EstadoSucursal({
   horarios,
+  especiales = SIN_ESPECIALES,
   variante = "claro",
   className = "",
 }: {
   horarios: HorarioTramo[];
+  // Horarios de días puntuales (fin de año): reemplazan al de la semana ese día.
+  especiales?: HorarioEspecial[];
   variante?: "claro" | "sobre-rojo" | "sobre-foto";
   className?: string;
 }) {
-  const estado = useEstadoHorario(horarios);
+  const estado = useEstadoHorario(horarios, especiales);
   const base = "inline-flex min-h-8 items-center gap-2 rounded-full px-3 text-[13px] font-medium";
 
   if (!estado) {

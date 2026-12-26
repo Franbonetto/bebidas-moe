@@ -22,7 +22,7 @@ const entrada =
 export function CheckoutForm() {
   const router = useRouter();
   const { sucursal, lineas, cotizacion, skuPorId, vaciar, hidratado } = useTienda();
-  const estado = useEstadoHorario(sucursal.horarios);
+  const estado = useEstadoHorario(sucursal.horarios, sucursal.horariosEspeciales);
 
   const [modalidad, setModalidad] = useState<"envio" | "retiro">("envio");
   const [nombre, setNombre] = useState("");

@@ -23,7 +23,7 @@ export function CarritoSheet() {
     setConfirmandoVaciar(false);
     setCarritoAbierto(false);
   };
-  const estado = useEstadoHorario(sucursal.horarios);
+  const estado = useEstadoHorario(sucursal.horarios, sucursal.horariosEspeciales);
   // Fuera de horario se puede armar el pedido igual: queda programado para cuando abrimos.
   const cerrado = estado !== null && !estado.abierto;
 

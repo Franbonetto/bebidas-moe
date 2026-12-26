@@ -140,7 +140,7 @@ export async function crearPedidoWeb(entrada: EntradaPedido): Promise<ResultadoP
   }
 
   // Dentro del horario sale ahora; fuera, queda programado para la próxima apertura.
-  const horario = estadoHorario(sucursal.horarios);
+  const horario = estadoHorario(sucursal.horarios, new Date(), sucursal.horariosEspeciales);
   const programadoPara = horario.abierto ? null : (horario.proxima?.iso ?? null);
 
   const sb = createAdminClient();

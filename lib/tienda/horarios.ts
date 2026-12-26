@@ -5,7 +5,27 @@
 // El día del negocio es el de Argentina, nunca el del servidor (CLAUDE.md).
 // Argentina es UTC-3 todo el año, mismo supuesto que lib/fecha.ts.
 
-import type { HorarioTramo } from "./tipos";
+import type { HorarioEspecial, HorarioTramo } from "./tipos";
+
+// Horarios de días puntuales por sucursal (la clave es el slug). Están en el código y
+// no en la base porque son cosa de un día: pasada la fecha, dejan de mostrarse y de
+// valer solos. Pedido del usuario (2026-12-26): fin de año.
+export const HORARIOS_ESPECIALES: Record<string, HorarioEspecial[]> = {
+  olavarria: [
+    { fecha: "2026-12-31", tramos: [{ desde: "10:00", hasta: "19:00" }] },
+    { fecha: "2027-01-01", tramos: [{ desde: "18:00", hasta: "21:00" }] },
+  ],
+  laprida: [
+    {
+      fecha: "2026-12-31",
+      tramos: [
+        { desde: "10:00", hasta: "13:00" },
+        { desde: "17:00", hasta: "21:00" },
+      ],
+    },
+    { fecha: "2027-01-01", tramos: [{ desde: "18:00", hasta: "21:00" }] },
+  ],
+};
 
 const OFFSET_MS = 3 * 60 * 60 * 1000;
 
@@ -44,11 +64,28 @@ export type EstadoHorario = {
   proxima: ProximaApertura | null;
 };
 
-export function estadoHorario(horarios: HorarioTramo[], fecha: Date = new Date()): EstadoHorario {
+// "AAAA-MM-DD" del día pedido; Date.UTC acepta días de más y pasa solo al mes siguiente.
+function fechaISO(anio: number, mes: number, diaMes: number): string {
+  return new Date(Date.UTC(anio, mes, diaMes)).toISOString().slice(0, 10);
+}
+
+// `especiales` son los horarios de días puntuales: si hoy (o el día que se mira) tiene
+// uno, reemplaza al de la semana.
+export function estadoHorario(
+  horarios: HorarioTramo[],
+  fecha: Date = new Date(),
+  especiales: HorarioEspecial[] = [],
+): EstadoHorario {
   const p = partesArgentina(fecha);
 
-  const tramoActual = horarios.find(
-    (h) => h.dia === p.dia && aMinutos(h.desde) <= p.minutos && p.minutos < aMinutos(h.hasta),
+  // Los tramos de atención del día que está `offset` días adelante de hoy.
+  const tramosDelDia = (offset: number): { desde: string; hasta: string }[] => {
+    const especial = especiales.find((e) => e.fecha === fechaISO(p.anio, p.mes, p.diaMes + offset));
+    return especial ? especial.tramos : horarios.filter((h) => h.dia === (p.dia + offset) % 7);
+  };
+
+  const tramoActual = tramosDelDia(0).find(
+    (t) => aMinutos(t.desde) <= p.minutos && p.minutos < aMinutos(t.hasta),
   );
   if (tramoActual) {
     return { abierto: true, cierraA: tramoActual.hasta, proxima: null };
@@ -56,8 +93,8 @@ export function estadoHorario(horarios: HorarioTramo[], fecha: Date = new Date()
 
   for (let offset = 0; offset <= 7; offset++) {
     const dia = (p.dia + offset) % 7;
-    const candidatos = horarios
-      .filter((h) => h.dia === dia && (offset > 0 || aMinutos(h.desde) > p.minutos))
+    const candidatos = tramosDelDia(offset)
+      .filter((t) => offset > 0 || aMinutos(t.desde) > p.minutos)
       .sort((a, b) => aMinutos(a.desde) - aMinutos(b.desde));
     if (candidatos.length === 0) continue;
 
@@ -119,3 +156,41 @@ export function resumenHorarios(horarios: HorarioTramo[]): { dias: string; horas
     };
   });
 }
+
+// Los horarios especiales que todavía no pasaron (hoy incluido), para mostrar en pantalla.
+// `hoy` es la fecha de Argentina "AAAA-MM-DD" (fechaOperativa()).
+export function horariosEspecialesProximos(
+  especiales: HorarioEspecial[],
+  hoy: string,
+): { fecha: string; dia: string; horas: string }[] {
+  return especiales
+    .filter((e) => e.fecha >= hoy)
+    .sort((a, b) => a.fecha.localeCompare(b.fecha))
+    .map((e) => {
+      const [anio, mes, diaMes] = e.fecha.split("-").map(Number);
+      const diaSemana = new Date(Date.UTC(anio, mes - 1, diaMes)).getUTCDay();
+      return {
+        fecha: e.fecha,
+        dia: `${DIAS_CAPITAL[diaSemana]} ${diaMes} de ${MESES[mes - 1]}`,
+        horas:
+          e.tramos.length === 0
+            ? "Cerrado"
+            : `${e.tramos.map((t) => `${horaCorta(t.desde)} a ${horaCorta(t.hasta)}`).join(" y ")} hs`,
+      };
+    });
+}
+
+const MESES = [
+  "enero",
+  "febrero",
+  "marzo",
+  "abril",
+  "mayo",
+  "junio",
+  "julio",
+  "agosto",
+  "septiembre",
+  "octubre",
+  "noviembre",
+  "diciembre",
+];

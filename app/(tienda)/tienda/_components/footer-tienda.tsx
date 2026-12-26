@@ -2,6 +2,7 @@ import Link from "next/link";
 import { resumenHorarios } from "@/lib/tienda/horarios";
 import { contactoSucursal, instagramSucursal } from "@/lib/tienda/contacto";
 import type { SucursalTienda } from "@/lib/tienda/tipos";
+import { HorariosEspeciales } from "./horarios-especiales";
 import { IconoInstagram, IconoPin, IconoWhatsapp } from "./iconos";
 import { ENVIO_AL_REPARTIDOR } from "./textos-pedido";
 
@@ -49,6 +50,7 @@ export function FooterTienda({ sucursal }: { sucursal: SucursalTienda }) {
               </div>
             ))}
           </dl>
+          <HorariosEspeciales especiales={sucursal.horariosEspeciales} variante="pie" className="mt-3" />
         </div>
 
         <div>

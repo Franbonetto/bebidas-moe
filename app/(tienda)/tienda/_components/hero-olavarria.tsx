@@ -84,7 +84,7 @@ export function HeroOlavarria() {
               >
                 {TEXTO_PORTADA.boton}
               </a>
-              <EstadoSucursal horarios={sucursal.horarios} variante="sobre-foto" />
+              <EstadoSucursal horarios={sucursal.horarios} especiales={sucursal.horariosEspeciales} variante="sobre-foto" />
             </div>
           </div>
         </div>
