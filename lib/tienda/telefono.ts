@@ -32,3 +32,25 @@ export function mismoTelefono(a: string, b: string): boolean {
   const claves = clavesTelefono(b);
   return clavesTelefono(a).some((c) => claves.includes(c));
 }
+
+// El cliente escribe en un solo campo su número de pedido o su teléfono (pedido del
+// usuario, 2026-12-26). Se distinguen por el largo: un número de pedido es corto
+// (hoy van por las decenas y nunca llegan a 8 cifras) y un teléfono argentino tiene
+// 8 dígitos o más. Con "#" delante es siempre un número de pedido; con "+" delante,
+// siempre un teléfono.
+export type DatoConsulta =
+  | { tipo: "numero"; numero: number }
+  | { tipo: "telefono"; telefono: string }
+  | null;
+
+export function interpretarDatoConsulta(crudo: string): DatoConsulta {
+  const texto = crudo.trim().slice(0, 30);
+  const digitos = soloDigitos(texto);
+  if (!digitos) return null;
+  const esNumero = texto.startsWith("#") || (!texto.startsWith("+") && digitos.length <= 7);
+  if (esNumero) {
+    const numero = Number(digitos);
+    return digitos.length <= 9 && Number.isSafeInteger(numero) && numero >= 1 ? { tipo: "numero", numero } : null;
+  }
+  return clavesTelefono(texto).length > 0 ? { tipo: "telefono", telefono: texto } : null;
+}

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { buscarRaiz, ID_GRUPO_VINOS } from "@/lib/tienda/navegacion";
+import { buscarRaiz, ID_GRUPO_PROMOS, ID_GRUPO_VINOS, NOMBRE_GRUPO_PROMOS } from "@/lib/tienda/navegacion";
 import type { ComboDef } from "@/lib/promociones";
 import type { CategoriaTienda, SkuTienda } from "@/lib/tienda/tipos";
 import { IconoBotella } from "./iconos";
@@ -13,7 +13,7 @@ import { useTienda } from "./tienda-provider";
 // solo envase entero (sin carteles al costado). El primero es "Todas las
 // categorías", que abre el listado completo. Cada acceso abre la categoría que
 // ya existe en el catálogo: no hay filtros ni datos aparte. "Vinos" abre el
-// grupo de los cuatro tipos; "Promociones" baja a los combos.
+// grupo de los cuatro tipos; "Promociones y combos" abre la categoría de los combos.
 const ACCESOS = [
   { etiqueta: "Cervezas", categoria: "Cerveza" },
   { etiqueta: "Vinos", categoria: "Vinos" },
@@ -71,7 +71,9 @@ export function AccesosCategorias({
 
   // Fotos del primer combo que se puede pedir: para el acceso a Promociones.
   const fotosPromo = fotosDelPrimerCombo(catalogo.combos, skuPorId);
-  const hayPromos = fotosPromo.length > 0;
+  // Es la misma categoría "Promociones y combos" del listado completo (existe si hay combos para pedir).
+  const hayPromos = fotosPromo.length > 0 && categorias.some((c) => c.id === ID_GRUPO_PROMOS);
+  const promosActivo = categoria === ID_GRUPO_PROMOS;
 
   if (tiles.length === 0 && !hayPromos) return null;
 
@@ -128,8 +130,13 @@ export function AccesosCategorias({
         })}
         {hayPromos && (
           <li className={item}>
-            <a href="#promos" className={`${base} xl:border-border`}>
-              <span className={`${caja} border-border`}>
+            <button
+              type="button"
+              onClick={() => onElegir(promosActivo && subcategoria == null ? null : ID_GRUPO_PROMOS, null)}
+              aria-pressed={promosActivo}
+              className={`${base} ${promosActivo ? "xl:border-text" : "xl:border-border"}`}
+            >
+              <span className={`${caja} ${promosActivo ? "border-text" : "border-border"}`}>
                 <span className="flex w-full items-center justify-center">
                   {fotosPromo.map((f, i) => (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -146,8 +153,8 @@ export function AccesosCategorias({
                   ))}
                 </span>
               </span>
-              <span className={`${etiqueta} text-moe`}>Promociones</span>
-            </a>
+              <span className={`${etiqueta} text-moe`}>{NOMBRE_GRUPO_PROMOS}</span>
+            </button>
           </li>
         )}
       </ul>

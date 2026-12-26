@@ -52,7 +52,7 @@ export default async function TerminosPage() {
         </p>
         <p>
           Tu pedido es una solicitud: queda confirmado cuando la sucursal lo acepta. Podés ver cómo va con el link de
-          seguimiento que aparece al terminar, o volver a verlo en &ldquo;Mis pedidos&rdquo; con el número de pedido y tu
+          seguimiento que aparece al terminar, o volver a verlo en &ldquo;Mis pedidos&rdquo; con el número de pedido o tu
           teléfono. Lo que figura sin stock no se puede pedir, y la disponibilidad puede
           cambiar mientras armás el pedido; si algo se agotó, te avisamos.
         </p>

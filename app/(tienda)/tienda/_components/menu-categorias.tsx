@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { normalizarNombre } from "@/lib/tienda/texto";
 import type { CategoriaTienda } from "@/lib/tienda/tipos";
+import { useCombosTienda } from "./combos-datos";
 import { IconoCategorias, IconoCerrar, IconoTilde } from "./iconos";
 import { useTienda } from "./tienda-provider";
 
@@ -45,6 +46,7 @@ export function MenuCategorias({
   className?: string;
 }) {
   const { catalogo } = useTienda();
+  const { grupos: gruposDeCombos } = useCombosTienda();
   const escritorio = useSyncExternalStore(suscribirPantalla, esEscritorio, enServidor);
   const [abierto, setAbierto] = useState(false);
   const raiz = useRef<HTMLDivElement>(null);
@@ -56,6 +58,8 @@ export function MenuCategorias({
   const grupos = useMemo(() => {
     const propios = new Map<string, number>();
     for (const s of catalogo.skus) propios.set(s.categoriaId, (propios.get(s.categoriaId) ?? 0) + 1);
+    // "Promociones y combos" no tiene productos propios: cuenta combos.
+    for (const g of gruposDeCombos) propios.set(g.id, g.combos.length);
     return categorias
       .filter((c) => c.padreId == null)
       .map((r) => {
@@ -64,7 +68,7 @@ export function MenuCategorias({
         return { ...r, cantidad, hijas };
       })
       .filter((g) => g.cantidad > 0);
-  }, [categorias, catalogo.skus]);
+  }, [categorias, catalogo.skus, gruposDeCombos]);
 
   // La hoja es un <dialog> modal: el navegador atrapa el foco, cierra con Escape y
   // deja la página de atrás inerte.

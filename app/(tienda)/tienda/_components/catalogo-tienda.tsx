@@ -5,17 +5,20 @@ import { coincideFragmentos } from "@/lib/promociones";
 import {
   armarCategoriasNavegacion,
   esCategoriaPrioritaria,
+  ID_GRUPO_PROMOS,
   ID_GRUPO_VINOS,
   ordenTipoVino,
 } from "@/lib/tienda/navegacion";
 import { hashTexto, normalizarNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
 import { AccesosCategorias } from "./accesos-categorias";
+import { useCombosTienda } from "./combos-datos";
 import { CombosRiel } from "./combos-riel";
 import { aplicarFiltros, contarFiltros, FiltrosHoja, SIN_FILTROS, type Filtros } from "./filtros-catalogo";
 import { HeroTienda } from "./hero-tienda";
 import { IconoFiltros, IconoFlechaDer, IconoFlechaIzq } from "./iconos";
 import { MenuCategorias } from "./menu-categorias";
+import { PromosCategoria } from "./promos-categoria";
 import { TarjetaProducto, tinteDe } from "./tarjeta-producto";
 import { useTienda } from "./tienda-provider";
 
@@ -62,8 +65,15 @@ export function CatalogoTienda() {
   const texto = busqueda.trim();
   const buscando = texto !== "";
 
-  // Las categorías tal como se navegan: los cuatro tipos de vino bajo un "Vinos".
-  const categorias = useMemo(() => armarCategoriasNavegacion(catalogo.categorias), [catalogo.categorias]);
+  // Las categorías tal como se navegan: "Promociones y combos" primero (si hay combos para
+  // pedir) y los cuatro tipos de vino bajo un "Vinos".
+  const { grupos: gruposDeCombos } = useCombosTienda();
+  const categorias = useMemo(
+    () => armarCategoriasNavegacion(catalogo.categorias, gruposDeCombos.map((g) => g.clave)),
+    [catalogo.categorias, gruposDeCombos],
+  );
+  // "Promociones y combos" muestra combos, no productos: con una búsqueda en curso se busca en todo el catálogo.
+  const esPromos = categoria === ID_GRUPO_PROMOS && !buscando;
 
   // Cada categoría resuelve a su raíz: de ahí salen las secciones y el tinte.
   const porId = useMemo(() => new Map(categorias.map((c) => [c.id, c])), [categorias]);
@@ -121,7 +131,9 @@ export function CatalogoTienda() {
   // Productos de la categoría o búsqueda actual, sin filtrar: de ahí salen las opciones de los filtros.
   const sinFiltrar = useMemo(() => {
     const ids = new Set<string>();
-    if (subcategoria) ids.add(subcategoria);
+    if (categoria === ID_GRUPO_PROMOS) {
+      // Sin restricción: los combos no son productos de una categoría.
+    } else if (subcategoria) ids.add(subcategoria);
     else if (categoria) {
       ids.add(categoria);
       for (const c of categorias) if (c.padreId === categoria) ids.add(c.id);
@@ -138,7 +150,7 @@ export function CatalogoTienda() {
   const filtrados = useMemo(() => aplicarFiltros(sinFiltrar, filtros), [sinFiltrar, filtros]);
   const cantidadFiltros = contarFiltros(filtros);
   const reservaListado = hayInsignia(filtrados.slice(0, limite));
-  const mostrarFiltros = (categoria != null || buscando) && sinFiltrar.length > 1;
+  const mostrarFiltros = !esPromos && (categoria != null || buscando) && sinFiltrar.length > 1;
 
   // "Más vendidos": ventas reales de la sucursal (ranking de los últimos 90 días), solo lo que se puede pedir.
   const masVendidos = useMemo(
@@ -261,7 +273,7 @@ export function CatalogoTienda() {
                     </Chip>
                   </li>
                   {raices
-                    .filter((c) => esCategoriaPrioritaria(c.nombre) || c.id === categoria)
+                    .filter((c) => c.id === ID_GRUPO_PROMOS || esCategoriaPrioritaria(c.nombre) || c.id === categoria)
                     .map((c) => (
                       <li key={c.id}>
                         <Chip activo={categoria === c.id} onClick={() => elegirCategoria(c.id)}>
@@ -332,7 +344,9 @@ export function CatalogoTienda() {
             </h2>
           )}
 
-          {filtrados.length === 0 ? (
+          {esPromos ? (
+            <PromosCategoria subcategoria={subcategoria} />
+          ) : filtrados.length === 0 ? (
             <div className="mx-auto max-w-[420px] py-14 text-center">
               <p className="font-display text-[22px] font-bold tracking-tight">No encontramos eso</p>
               <p className="mt-2 text-[15px] text-text-2">

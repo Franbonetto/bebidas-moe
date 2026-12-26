@@ -22,7 +22,7 @@ import { estadoHorario } from "./horarios";
 import type { EstadoPedidoWeb, ModalidadPedido } from "./estados-pedido";
 import { permitirEnMemoria } from "./limite-consultas";
 import { slugSucursal } from "./slug";
-import { clavesTelefono, mismoTelefono } from "./telefono";
+import { clavesTelefono, interpretarDatoConsulta, mismoTelefono } from "./telefono";
 import type { MedioPagoWeb, PagoEstadoWeb } from "./transferencia";
 
 export type EntradaPedido = {
@@ -275,19 +275,20 @@ export async function cargarPedidoPorCodigo(codigo: string): Promise<PedidoWebVi
 // ---------------------------------------------------------------------------
 // "Mis pedidos": recuperar un pedido sin cuenta (2026-12-22)
 // ---------------------------------------------------------------------------
-// Dos formas de volver a un pedido, ninguna deja ver datos de otro cliente:
-//  - Por número y teléfono: el número es correlativo (se puede adivinar), así
-//    que solo vale junto con el teléfono del pedido. Un número que no existe y
-//    un teléfono que no coincide dan la MISMA respuesta, para que nadie pueda
-//    averiguar qué números existen. Y cada intento pasa por un freno (por IP,
-//    por número de pedido y por teléfono).
-//  - Por código: el que quedó guardado en el dispositivo o viene en el link de
-//    seguimiento. Son 16 caracteres al azar, no se adivinan.
-// No hay consulta solo por teléfono: no existe hoy un mecanismo para verificar
-// que el teléfono es de quien consulta (un código por WhatsApp o SMS), y sin eso
-// cualquiera podría ver pedidos ajenos con solo conocer un número.
+// Tres formas de volver a un pedido, ninguna deja ver datos personales de otro cliente:
+//  - Por número de pedido O por teléfono, en un solo campo (2026-12-26: pedido del
+//    usuario, para que sea fácil). Como no hay forma de verificar que quien consulta
+//    es el dueño, esta consulta devuelve SOLO el estado (número, sucursal, envío o
+//    retiro, fecha y en qué paso está): nunca dirección, productos, montos, nombre
+//    ni el código del pedido. El detalle completo queda para quien tiene el link de
+//    seguimiento (el código son 16 caracteres al azar, no se adivinan).
+//  - Cada intento pasa por un freno (por IP, por número y por teléfono), y un número
+//    que no existe da la misma respuesta que un teléfono sin pedidos.
+//  - Desde el dispositivo: los códigos guardados abren el detalle completo.
+// El número de pedido es correlativo, así que cualquiera puede probar #1, #2, #3…:
+// por eso lo que devuelve es tan poco.
 
-const ERROR_NO_ENCONTRADO = "No encontramos un pedido con esos datos. Revisá el número y el teléfono.";
+const ERROR_NO_ENCONTRADO = "No encontramos un pedido con ese dato. Revisá el número o el teléfono.";
 const ERROR_MUCHOS_INTENTOS = "Hiciste muchos intentos seguidos. Probá de nuevo en unos minutos.";
 
 const hashear = (ip: string) =>
@@ -315,46 +316,82 @@ async function permitirConsulta(
   return permitirEnMemoria(clave, max, ventanaSegundos * 1000);
 }
 
-export type ResultadoConsulta = { ok: true; ruta: string } | { ok: false; error: string };
+// Lo único que se muestra de un pedido encontrado por número o teléfono.
+export type EstadoPublicoPedido = {
+  numero: number;
+  estado: EstadoPedidoWeb;
+  modalidad: ModalidadPedido;
+  programadoPara: string | null;
+  creadoEn: string;
+  sucursalNombre: string;
+};
 
-export async function consultarPedidoPorNumeroYTelefono(entrada: {
-  numero: string;
-  telefono: string;
+export type ResultadoConsulta = { ok: true; pedidos: EstadoPublicoPedido[] } | { ok: false; error: string };
+
+// Cuántos pedidos de un mismo teléfono se muestran, y hasta cuántos días atrás se busca.
+const MAX_PEDIDOS_POR_TELEFONO = 5;
+const DIAS_BUSQUEDA_TELEFONO = 45;
+
+type FilaEstado = {
+  numero: number | string;
+  estado: EstadoPedidoWeb;
+  modalidad: ModalidadPedido;
+  programado_para: string | null;
+  creado_en: string;
+  sucursal: unknown;
+};
+
+const aEstadoPublico = (f: FilaEstado): EstadoPublicoPedido => ({
+  numero: Number(f.numero),
+  estado: f.estado,
+  modalidad: f.modalidad,
+  programadoPara: f.programado_para,
+  creadoEn: f.creado_en,
+  sucursalNombre: (f.sucursal as { nombre: string } | null)?.nombre ?? "",
+});
+
+const COLUMNAS_ESTADO = "numero, estado, modalidad, programado_para, creado_en, sucursal:sucursales ( nombre )";
+
+export async function consultarPedidoPorDato(entrada: {
+  dato: string;
   trampa?: string;
   ip: string;
 }): Promise<ResultadoConsulta> {
   // Campo trampa completado: es un bot. Misma respuesta que un pedido inexistente.
   if (entrada.trampa) return { ok: false, error: ERROR_NO_ENCONTRADO };
 
-  const numeroTexto = limpiar(entrada.numero, 14).replace(/\D/g, "");
-  const telefono = limpiar(entrada.telefono, 30);
-  const numero = Number(numeroTexto);
-  if (!numeroTexto || numeroTexto.length > 9 || !Number.isSafeInteger(numero) || numero < 1) {
-    return { ok: false, error: "Escribí el número de pedido, por ejemplo #0123." };
-  }
-  const claves = clavesTelefono(telefono);
-  if (claves.length === 0) {
-    return { ok: false, error: "Revisá el teléfono: tiene que tener al menos 8 números." };
-  }
+  const dato = interpretarDatoConsulta(limpiar(entrada.dato, 30));
+  if (!dato) return { ok: false, error: "Escribí tu número de pedido (por ejemplo #0123) o tu teléfono." };
 
   const sb = createAdminClient();
+  const clavesLimite =
+    dato.tipo === "numero"
+      ? [`consulta:pedido:${dato.numero}`]
+      : clavesTelefono(dato.telefono).map((c) => `consulta:tel:${c}`);
   const permitidos = await Promise.all([
     permitirConsulta(sb, `consulta:ip:${hashear(entrada.ip)}`, 10, 15 * 60),
-    permitirConsulta(sb, `consulta:pedido:${numero}`, 10, 60 * 60),
-    ...claves.map((c) => permitirConsulta(sb, `consulta:tel:${c}`, 10, 60 * 60)),
+    ...clavesLimite.map((clave) => permitirConsulta(sb, clave, 10, 60 * 60)),
   ]);
   if (permitidos.includes(false)) return { ok: false, error: ERROR_MUCHOS_INTENTOS };
 
+  if (dato.tipo === "numero") {
+    const { data } = await sb.from("pedidos_web").select(COLUMNAS_ESTADO).eq("numero", dato.numero).maybeSingle();
+    return data ? { ok: true, pedidos: [aEstadoPublico(data as unknown as FilaEstado)] } : { ok: false, error: ERROR_NO_ENCONTRADO };
+  }
+
+  // El teléfono se guarda tal como lo escribió el cliente: se compara con tolerancia
+  // de formato, sobre los pedidos recientes.
+  const desde = new Date(Date.now() - DIAS_BUSQUEDA_TELEFONO * 24 * 60 * 60 * 1000).toISOString();
   const { data } = await sb
     .from("pedidos_web")
-    .select("codigo, telefono, sucursal:sucursales ( nombre )")
-    .eq("numero", numero)
-    .maybeSingle();
-
-  if (!data || !mismoTelefono(data.telefono, telefono)) return { ok: false, error: ERROR_NO_ENCONTRADO };
-
-  const sucursal = data.sucursal as unknown as { nombre: string } | null;
-  return { ok: true, ruta: `/tienda/${slugSucursal(sucursal?.nombre ?? "")}/pedido/${data.codigo}` };
+    .select(`telefono, ${COLUMNAS_ESTADO}`)
+    .gte("creado_en", desde)
+    .order("creado_en", { ascending: false })
+    .limit(1000);
+  const propios = ((data ?? []) as unknown as (FilaEstado & { telefono: string })[])
+    .filter((f) => mismoTelefono(f.telefono, dato.telefono))
+    .slice(0, MAX_PEDIDOS_POR_TELEFONO);
+  return propios.length > 0 ? { ok: true, pedidos: propios.map(aEstadoPublico) } : { ok: false, error: ERROR_NO_ENCONTRADO };
 }
 
 // Lo mínimo para listar un pedido en "Mis pedidos": sin nombre, teléfono ni dirección.

@@ -8,6 +8,43 @@ import type { CategoriaTienda, SkuTienda } from "./tipos";
 
 export const ID_GRUPO_VINOS = "grupo:vinos";
 
+// "Promociones y combos": una categoría que existe solo en la pantalla (pedido del
+// usuario, 2026-12-26), la primera de "Todas las categorías". No hay categoría
+// en la base: son los combos armados por Moe, agrupados acá por tema o por
+// producto. El orden es el que pidió: primero los de Felices Fiestas, después los
+// de fernet y después los de vodka; el resto va al final.
+export const ID_GRUPO_PROMOS = "grupo:promos";
+export const NOMBRE_GRUPO_PROMOS = "Promociones y combos";
+
+export const GRUPOS_PROMOS = [
+  { clave: "felices-fiestas", nombre: "Felices Fiestas" },
+  { clave: "fernet", nombre: "Fernet" },
+  { clave: "vodka", nombre: "Vodka" },
+  { clave: "otras", nombre: "Otras promos" },
+] as const;
+
+export type ClaveGrupoPromo = (typeof GRUPOS_PROMOS)[number]["clave"];
+
+export const idSubgrupoPromo = (clave: ClaveGrupoPromo) => `promos:${clave}`;
+
+const sinTildes = (t: string) =>
+  t
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+
+// A qué grupo pertenece un combo: los de Felices Fiestas se reconocen por el nombre
+// (es un tema, no un producto); los demás, por la categoría de sus productos. Si un
+// combo mezcla fernet y vodka, gana el que va primero en el orden.
+export function claveGrupoCombo(nombreCombo: string, categoriasDeSusProductos: string[]): ClaveGrupoPromo {
+  if (/felices\s+fiestas/.test(sinTildes(nombreCombo))) return "felices-fiestas";
+  const categorias = categoriasDeSusProductos.map(sinTildes);
+  if (categorias.some((c) => c.startsWith("fernet"))) return "fernet";
+  if (categorias.some((c) => c.startsWith("vodka"))) return "vodka";
+  return "otras";
+}
+
 export const esCategoriaDeVino = (nombre: string) => /^vinos\b/i.test(nombre.trim());
 
 // Orden de los chips: lo que más se busca primero, el resto alfabético.
@@ -32,7 +69,11 @@ export function ordenTipoVino(nombre: string): number {
 // Las que se muestran siempre como chip en la barra fija; el resto se elige desde "Todas las categorías".
 export const esCategoriaPrioritaria = (nombre: string) => prioridad(nombre) < ORDEN_PRIORITARIO.length;
 
-export function armarCategoriasNavegacion(categorias: CategoriaTienda[]): CategoriaTienda[] {
+export function armarCategoriasNavegacion(
+  categorias: CategoriaTienda[],
+  // Los grupos de combos que tienen algo para pedir hoy (vacío = no se arma "Promociones y combos").
+  gruposDePromos: ClaveGrupoPromo[] = [],
+): CategoriaTienda[] {
   const vinos = categorias.filter((c) => c.padreId == null && esCategoriaDeVino(c.nombre));
   let todas = categorias;
   if (vinos.length > 0) {
@@ -49,10 +90,26 @@ export function armarCategoriasNavegacion(categorias: CategoriaTienda[]): Catego
   }
   // El grupo "Vinos" queda antes que sus hijos y estos, en el orden fijo de los tipos.
   const tipo = (c: CategoriaTienda) => (c.padreId === ID_GRUPO_VINOS ? ordenTipoVino(c.nombre) : -1);
-  return [...todas].sort(
+  const ordenadas = [...todas].sort(
     (a, b) =>
       prioridad(a.nombre) - prioridad(b.nombre) || tipo(a) - tipo(b) || a.nombre.localeCompare(b.nombre, "es"),
   );
+  if (gruposDePromos.length === 0) return ordenadas;
+
+  // "Promociones y combos" va antes que todo, con sus grupos en el orden fijo.
+  const raizPromos: CategoriaTienda = {
+    id: ID_GRUPO_PROMOS,
+    nombre: NOMBRE_GRUPO_PROMOS,
+    padreId: null,
+    descuentoEfectivoPct: null,
+  };
+  const hijasPromos: CategoriaTienda[] = GRUPOS_PROMOS.filter((g) => gruposDePromos.includes(g.clave)).map((g) => ({
+    id: idSubgrupoPromo(g.clave),
+    nombre: g.nombre,
+    padreId: ID_GRUPO_PROMOS,
+    descuentoEfectivoPct: null,
+  }));
+  return [raizPromos, ...hijasPromos, ...ordenadas];
 }
 
 // Etiqueta "N% OFF en efectivo" de las tarjetas (pedido del usuario, 2026-12-22):

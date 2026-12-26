@@ -1,13 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore, useTransition } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { ZONA_ARGENTINA } from "@/lib/fecha";
 import { contactoSucursal } from "@/lib/tienda/contacto";
-import { etiquetaEstado, type EstadoPedidoWeb } from "@/lib/tienda/estados-pedido";
-import type { ResumenPedidoWeb } from "@/lib/tienda/pedidos";
+import {
+  etiquetaEstado,
+  PASOS_PEDIDO,
+  type EstadoPedidoWeb,
+  type ModalidadPedido,
+} from "@/lib/tienda/estados-pedido";
+import type { EstadoPublicoPedido, ResumenPedidoWeb } from "@/lib/tienda/pedidos";
 import {
   interpretarPedidosLocales,
   leerPedidosLocalesCrudo,
@@ -16,12 +20,8 @@ import {
 } from "@/lib/tienda/pedidos-locales";
 import { numeroPedido } from "@/lib/tienda/transferencia";
 import { buscarPedidoWeb, pedidosDeEsteDispositivo } from "../actions";
-import { IconoFlechaIzq, IconoPaquete } from "./iconos";
+import { IconoBuscar, IconoFlechaIzq, IconoPaquete } from "./iconos";
 import { useTienda } from "./tienda-provider";
-
-// 16px en los campos: con menos, el iPhone hace zoom al tocar el input.
-const entrada =
-  "h-12 w-full rounded-xl border border-borde-campo bg-bg px-3.5 text-[16px] text-text placeholder:text-text-2";
 
 const colorEstado: Record<EstadoPedidoWeb, string> = {
   nuevo: "bg-bg-2 text-text",
@@ -43,11 +43,12 @@ function fechaCorta(iso: string): string {
   }).format(new Date(iso));
 }
 
-// Pantalla "Mis pedidos": sin cuenta, sin contraseña. Muestra los pedidos hechos
-// desde este dispositivo (con su estado al día) y deja encontrar cualquier otro
-// con el número de pedido y el teléfono de la compra.
+const nombreCorto = (m: ModalidadPedido) => (m === "envio" ? "Envío" : "Retiro");
+
+// Pantalla "Mis pedidos": sin cuenta, sin contraseña. Un solo campo para buscar por
+// número de pedido O por teléfono (cualquiera de los dos), que muestra el estado, y
+// debajo los pedidos hechos desde este dispositivo, que abren el detalle completo.
 export function MisPedidos() {
-  const router = useRouter();
   const { sucursal } = useTienda();
 
   // Los pedidos que este dispositivo guardó. El snapshot es el texto crudo de
@@ -81,30 +82,30 @@ export function MisPedidos() {
   // Si la consulta falló, se muestran todas tal como están guardadas.
   const visibles = lista.filter((p) => cargando || consulta?.error || resumenes.has(p.codigo));
 
-  // Formulario de búsqueda por número y teléfono.
-  const [numero, setNumero] = useState("");
-  const [telefono, setTelefono] = useState("");
+  // Búsqueda: un solo campo, número de pedido o teléfono.
+  const [dato, setDato] = useState("");
   const [trampa, setTrampa] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [encontrados, setEncontrados] = useState<EstadoPublicoPedido[] | null>(null);
   const [buscando, iniciar] = useTransition();
 
   function buscar(ev: React.FormEvent) {
     ev.preventDefault();
     setError(null);
-    if (!numero.replace(/\D/g, "")) {
-      setError("Escribí el número de pedido, por ejemplo #0123.");
-      document.getElementById("campo-numero")?.focus();
-      return;
-    }
-    if (telefono.replace(/\D/g, "").length < 8) {
-      setError("Revisá el teléfono: tiene que tener al menos 8 números.");
-      document.getElementById("campo-telefono-consulta")?.focus();
+    if (!dato.replace(/\D/g, "")) {
+      setEncontrados(null);
+      setError("Escribí tu número de pedido o tu teléfono.");
+      document.getElementById("campo-dato")?.focus();
       return;
     }
     iniciar(async () => {
-      const r = await buscarPedidoWeb({ numero, telefono, trampa });
-      if (r.ok) router.push(r.ruta);
-      else setError(r.error);
+      const r = await buscarPedidoWeb({ dato, trampa });
+      if (r.ok) {
+        setEncontrados(r.pedidos);
+      } else {
+        setEncontrados(null);
+        setError(r.error);
+      }
     });
   }
 
@@ -124,134 +125,144 @@ export function MisPedidos() {
         Mis pedidos
       </h1>
 
-      {/* Pedidos de este dispositivo */}
-      <section aria-label="Pedidos de este dispositivo" className="mt-4">
-        {visibles.length === 0 ? (
-          <div className="flex items-center gap-3 rounded-2xl bg-bg-2 px-4 py-4">
-            <IconoPaquete className="h-6 w-6 shrink-0 text-text-2" />
-            <p className="text-[15px] leading-snug text-text-2">
-              Todavía no hay pedidos en este dispositivo. Si pediste desde otro, buscalo abajo.
-            </p>
-          </div>
-        ) : (
-          <>
-            <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border">
-              {visibles.map((p) => {
-                const r = resumenes.get(p.codigo);
-                const numeroMostrado = r?.numero ?? p.numero;
-                return (
-                  <li key={p.codigo}>
-                    <Link
-                      href={`/tienda/${r?.sucursalSlug || p.sucursal}/pedido/${p.codigo}`}
-                      className="press flex min-h-[72px] items-center justify-between gap-3 px-4 py-3 hover:bg-bg-2"
-                    >
-                      <span className="min-w-0">
-                        <span className="block text-[16px] font-semibold tabular-nums">
-                          {numeroMostrado ? `Pedido ${numeroPedido(numeroMostrado)}` : "Pedido"}
-                        </span>
-                        <span className="mt-0.5 block truncate text-[13.5px] text-text-2">
-                          {r
-                            ? `${r.sucursalSlug === sucursal.slug ? "" : `${r.sucursalNombre} · `}${r.modalidad === "envio" ? "Envío" : "Retiro"} · ${fechaCorta(r.creadoEn)}`
-                            : fechaCorta(p.creadoEn)}
-                        </span>
-                      </span>
-                      <span className="flex shrink-0 flex-col items-end gap-1">
-                        {r ? (
-                          <>
-                            <span className={`rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${colorEstado[r.estado]}`}>
-                              {etiquetaEstado(r.estado, r.modalidad)}
-                            </span>
-                            <span className="text-[13px] tabular-nums text-text-2">{formatoMoneda.format(r.subtotal)}</span>
-                          </>
-                        ) : (
-                          <span className="text-[13px] text-text-2">{cargando ? "Cargando…" : "Ver"}</span>
-                        )}
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-            {consulta?.error && (
-              <p role="alert" className="mt-2 text-[13.5px] text-text-2">
-                {consulta.error}
-              </p>
-            )}
-            <button
-              type="button"
-              onClick={() => lista.forEach((p) => olvidarPedidoLocal(p.codigo))}
-              className="press -ml-2 mt-1 inline-flex h-11 items-center rounded-lg px-2 text-[13.5px] font-medium text-text-2 underline underline-offset-4 hover:text-text"
-            >
-              Borrar de este dispositivo
-            </button>
-          </>
-        )}
-      </section>
-
-      {/* Buscar por número de pedido y teléfono */}
-      <section aria-labelledby="buscar-pedido" className="mt-6 rounded-2xl border border-border p-4">
-        <h2 id="buscar-pedido" className="font-display text-[20px] font-bold tracking-tight">
-          Buscar un pedido
-        </h2>
-        <p className="mt-0.5 text-[14px] text-text-2">Con el número de pedido y el teléfono de la compra.</p>
-
-        <form onSubmit={buscar} noValidate className="mt-3 space-y-3">
-          <div>
-            <label htmlFor="campo-numero" className="mb-1.5 block text-[14.5px] font-medium">
-              Número de pedido
-            </label>
+      {/* Un solo renglón: número de pedido o teléfono, cualquiera de los dos. */}
+      <form onSubmit={buscar} noValidate role="search" className="mt-3">
+        <label htmlFor="campo-dato" className="sr-only">
+          Número de pedido o teléfono
+        </label>
+        <div className="flex gap-2">
+          <div className="relative min-w-0 flex-1">
+            <IconoBuscar className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-text-2" />
+            {/* 16px: con menos, el iPhone hace zoom al tocar el campo. */}
             <input
-              id="campo-numero"
-              value={numero}
-              onChange={(e) => setNumero(e.target.value.replace(/[^\d#]/g, "").slice(0, 12))}
-              inputMode="numeric"
-              autoComplete="off"
-              placeholder="Ej: #0123"
-              className={entrada}
-            />
-          </div>
-          <div>
-            <label htmlFor="campo-telefono-consulta" className="mb-1.5 block text-[14.5px] font-medium">
-              Teléfono
-            </label>
-            <input
-              id="campo-telefono-consulta"
-              value={telefono}
-              onChange={(e) => setTelefono(e.target.value.slice(0, 30))}
+              id="campo-dato"
+              value={dato}
+              onChange={(e) => setDato(e.target.value.replace(/[^\d#+()\-\s]/g, "").slice(0, 30))}
               inputMode="tel"
-              autoComplete="tel"
-              placeholder="Con código de área"
-              className={entrada}
+              autoComplete="off"
+              enterKeyHint="search"
+              placeholder="N° de pedido o teléfono"
+              className="h-12 w-full rounded-xl border border-borde-campo bg-bg pl-11 pr-3 text-[16px] text-text placeholder:text-text-2"
             />
           </div>
-
-          {/* Campo trampa para bots: fuera de pantalla, un humano no lo completa. */}
-          <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
-            <label>
-              No completar
-              <input tabIndex={-1} autoComplete="off" value={trampa} onChange={(e) => setTrampa(e.target.value)} />
-            </label>
-          </div>
-
-          {error && (
-            <p role="alert" className="rounded-xl bg-err-bg px-4 py-3 text-[14.5px] text-err">
-              {error}
-            </p>
-          )}
-
           <button
             type="submit"
             disabled={buscando}
-            className="press h-12 w-full rounded-xl bg-moe text-[16px] font-semibold text-white hover:bg-moe-deep disabled:opacity-60"
+            className="press h-12 shrink-0 rounded-xl bg-moe px-5 text-[16px] font-semibold text-white hover:bg-moe-deep disabled:opacity-60"
           >
-            {buscando ? "Buscando…" : "Ver pedido"}
+            {buscando ? "Buscando…" : "Buscar"}
           </button>
-        </form>
-      </section>
+        </div>
+
+        {/* Campo trampa para bots: fuera de pantalla, un humano no lo completa. */}
+        <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+          <label>
+            No completar
+            <input tabIndex={-1} autoComplete="off" value={trampa} onChange={(e) => setTrampa(e.target.value)} />
+          </label>
+        </div>
+      </form>
+
+      {error && (
+        <p role="alert" className="mt-3 rounded-xl bg-err-bg px-4 py-3 text-[14.5px] text-err">
+          {error}
+        </p>
+      )}
+
+      {encontrados && (
+        <ul aria-label="Pedidos encontrados" className="mt-3 space-y-2.5">
+          {encontrados.map((p) => (
+            <li key={p.numero} className="rounded-2xl border border-border p-4">
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="text-[17px] font-semibold tabular-nums">Pedido {numeroPedido(p.numero)}</p>
+                  <p className="mt-0.5 text-[13.5px] text-text-2">
+                    {p.sucursalNombre} · {nombreCorto(p.modalidad)} · {fechaCorta(p.creadoEn)}
+                  </p>
+                  {p.programadoPara && p.estado === "nuevo" && (
+                    <p className="mt-0.5 text-[13.5px] text-text-2">Programado para {fechaCorta(p.programadoPara)}</p>
+                  )}
+                </div>
+                <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${colorEstado[p.estado]}`}>
+                  {etiquetaEstado(p.estado, p.modalidad)}
+                </span>
+              </div>
+              <Progreso estado={p.estado} modalidad={p.modalidad} />
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {/* Pedidos de este dispositivo: abren el detalle completo. */}
+      {visibles.length > 0 && (
+        <section aria-labelledby="en-este-dispositivo" className="mt-6">
+          <h2 id="en-este-dispositivo" className="mb-2 text-[15px] font-semibold">
+            En este dispositivo
+          </h2>
+          <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border">
+            {visibles.map((p) => {
+              const r = resumenes.get(p.codigo);
+              const numeroMostrado = r?.numero ?? p.numero;
+              return (
+                <li key={p.codigo}>
+                  <Link
+                    href={`/tienda/${r?.sucursalSlug || p.sucursal}/pedido/${p.codigo}`}
+                    className="press flex min-h-[72px] items-center justify-between gap-3 px-4 py-3 hover:bg-bg-2"
+                  >
+                    <span className="min-w-0">
+                      <span className="block text-[16px] font-semibold tabular-nums">
+                        {numeroMostrado ? `Pedido ${numeroPedido(numeroMostrado)}` : "Pedido"}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[13.5px] text-text-2">
+                        {r
+                          ? `${r.sucursalSlug === sucursal.slug ? "" : `${r.sucursalNombre} · `}${nombreCorto(r.modalidad)} · ${fechaCorta(r.creadoEn)}`
+                          : fechaCorta(p.creadoEn)}
+                      </span>
+                    </span>
+                    <span className="flex shrink-0 flex-col items-end gap-1">
+                      {r ? (
+                        <>
+                          <span className={`rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${colorEstado[r.estado]}`}>
+                            {etiquetaEstado(r.estado, r.modalidad)}
+                          </span>
+                          <span className="text-[13px] tabular-nums text-text-2">{formatoMoneda.format(r.subtotal)}</span>
+                        </>
+                      ) : (
+                        <span className="text-[13px] text-text-2">{cargando ? "Cargando…" : "Ver"}</span>
+                      )}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          {consulta?.error && (
+            <p role="alert" className="mt-2 text-[13.5px] text-text-2">
+              {consulta.error}
+            </p>
+          )}
+          <button
+            type="button"
+            onClick={() => lista.forEach((p) => olvidarPedidoLocal(p.codigo))}
+            className="press -ml-2 mt-1 inline-flex h-11 items-center rounded-lg px-2 text-[13.5px] font-medium text-text-2 underline underline-offset-4 hover:text-text"
+          >
+            Borrar de este dispositivo
+          </button>
+        </section>
+      )}
+
+      {visibles.length === 0 && !encontrados && !error && (
+        <div className="mt-4 flex items-center gap-3 rounded-2xl bg-bg-2 px-4 py-4">
+          <IconoPaquete className="h-6 w-6 shrink-0 text-text-2" />
+          <p className="text-[15px] leading-snug text-text-2">
+            Buscá tu pedido con el número o con el teléfono con el que lo hiciste.
+          </p>
+        </div>
+      )}
 
       {whatsapp && (
-        <p className="mt-4 text-[14px] leading-snug text-text-2">
-          ¿No tenés el número?{" "}
+        <p className="mt-5 text-[14px] leading-snug text-text-2">
+          ¿No lo encontrás?{" "}
           <a
             href={whatsapp.link}
             target="_blank"
@@ -259,10 +270,31 @@ export function MisPedidos() {
             className="font-medium text-text underline underline-offset-4"
           >
             Escribinos por WhatsApp
-          </a>{" "}
-          y lo buscamos.
+          </a>
+          .
         </p>
       )}
+    </div>
+  );
+}
+
+// Barra de avance del pedido: un tramo por paso real del sistema (4 pasos).
+function Progreso({ estado, modalidad }: { estado: EstadoPedidoWeb; modalidad: ModalidadPedido }) {
+  if (estado === "cancelado") return null;
+  const pasos = PASOS_PEDIDO[modalidad];
+  const indice = Math.max(0, pasos.findIndex(([e]) => e === estado));
+  return (
+    <div
+      role="img"
+      aria-label={`Paso ${indice + 1} de ${pasos.length}: ${pasos[indice][1]}`}
+      className="mt-3 flex gap-1.5"
+    >
+      {pasos.map(([e], i) => (
+        <span
+          key={e}
+          className={`h-1.5 flex-1 rounded-full ${i <= indice ? (estado === "entregado" ? "bg-text" : "bg-moe") : "bg-border"}`}
+        />
+      ))}
     </div>
   );
 }

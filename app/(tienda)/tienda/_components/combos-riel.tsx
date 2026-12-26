@@ -1,8 +1,9 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { normalizarNombre } from "@/lib/tienda/texto";
+import { useCombosTienda, type ComboTienda, type FotoCombo } from "./combos-datos";
 import { IconoTilde } from "./iconos";
 import { useTienda } from "./tienda-provider";
 
@@ -18,40 +19,8 @@ const VISIBLES_EN_RIEL = 6;
 // sus productos al pedido; el motor de precios reconoce el combo solo (igual
 // que el POS) y aplica el total cargado.
 export function CombosRiel() {
-  const { catalogo, skuPorId, cambiar } = useTienda();
-
-  // Solo los combos con todos sus productos disponibles en esta sucursal.
-  const combos = useMemo(
-    () =>
-      catalogo.combos
-        .filter((c) => c.items.length > 0 && c.items.every((i) => skuPorId.get(i.skuId)?.disponible))
-        .map((c) => {
-          const total = c.items.reduce((acc, i) => acc + i.precioPromocional, 0);
-          // El combo vale pagando en efectivo, así que el ahorro real se mide contra lo que
-          // saldrían los mismos productos sueltos EN EFECTIVO (no contra el precio de lista).
-          const lista = c.items.reduce(
-            (acc, i) => acc + (skuPorId.get(i.skuId)?.precioEfectivo ?? 0) * i.cantidadRequerida,
-            0,
-          );
-          const ahorro = Math.max(0, lista - total);
-          // Una foto por unidad que trae el combo (2 × Tonel = dos Tonel), hasta 4.
-          const fotos = c.items
-            .flatMap((i) => {
-              const s = skuPorId.get(i.skuId);
-              if (!s?.imagenUrl) return [];
-              return Array.from({ length: i.cantidadRequerida }, () => ({ src: s.imagenUrl!, ml: s.volumenMl }));
-            })
-            .slice(0, MAX_FOTOS);
-          // Un ahorro de unos pesos no es un argumento: solo se muestra si pesa (2% o más).
-          return { ...c, total, fotos, ahorro: lista > 0 && ahorro / lista >= 0.02 ? ahorro : 0 };
-        })
-        // Los que más ahorran primero (los que no ahorran nada, al final, en su orden original):
-        // el riel muestra una selección y "Ver todas" abre el resto.
-        .map((c, i) => ({ c, i }))
-        .sort((a, b) => b.c.ahorro - a.c.ahorro || a.i - b.i)
-        .map(({ c }) => c),
-    [catalogo.combos, skuPorId],
-  );
+  // Ya vienen en el orden de la categoría: Felices Fiestas, fernet, vodka y el resto.
+  const { combos } = useCombosTienda();
 
   const [verTodas, setVerTodas] = useState(false);
 
@@ -64,7 +33,7 @@ export function CombosRiel() {
     <section id="promos" aria-labelledby="titulo-combos" className="scroll-mt-16 pt-4 md:scroll-mt-20 md:pt-8">
       <div className="flex items-center justify-between gap-3">
         <h2 id="titulo-combos" className="min-w-0 font-display text-[22px] font-bold leading-tight tracking-tight md:text-[28px]">
-          Combos y promos
+          Promociones y combos
         </h2>
         {hayMas && (
           <button
@@ -78,14 +47,11 @@ export function CombosRiel() {
         )}
       </div>
 
-      {/* Las promos valen solo pagando contado efectivo (pedido del usuario, 2026-12-22). */}
-      <p className="mt-2 inline-block rounded-md bg-moe-soft px-2.5 py-1.5 text-[13px] font-semibold leading-snug text-moe-deep">
-        Promos válidas pagando contado efectivo. Con transferencia, los productos se cobran por separado.
-      </p>
+      <AvisoPromos className="mt-2" />
 
       <ul
         tabIndex={verTodas ? undefined : 0}
-        aria-label={verTodas ? "Combos y promos" : "Combos y promos, lista que se desplaza horizontalmente"}
+        aria-label={verTodas ? "Promociones y combos" : "Promociones y combos, lista que se desplaza horizontalmente"}
         className={
           verTodas
             ? "mt-3 grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-3 xl:grid-cols-4"
@@ -93,31 +59,46 @@ export function CombosRiel() {
         }
       >
         {lista.map((c) => (
-          <ComboTarjeta
-            key={c.id}
-            nombre={normalizarNombre(c.nombre)}
-            total={c.total}
-            fotos={c.fotos}
-            ahorro={c.ahorro}
-            contenido={c.items
-              .map((i) => {
-                const s = skuPorId.get(i.skuId);
-                const nombreSku = s ? `${normalizarNombre(s.nombre)} ${s.presentacion}` : "Producto";
-                return i.cantidadRequerida > 1 ? `${i.cantidadRequerida} × ${nombreSku}` : nombreSku;
-              })
-              .join(" + ")}
-            ancho={verTodas ? "" : "sm:w-[244px] sm:shrink-0 md:w-[280px]"}
-            onAgregar={() => c.items.forEach((i) => cambiar(i.skuId, i.cantidadRequerida))}
-          />
+          <ComboTarjetaDe key={c.id} combo={c} ancho={verTodas ? "" : "sm:w-[244px] sm:shrink-0 md:w-[280px]"} />
         ))}
       </ul>
     </section>
   );
 }
 
-type FotoCombo = { src: string; ml: number | null };
+// Las promos valen solo pagando contado efectivo (pedido del usuario, 2026-12-22).
+export function AvisoPromos({ className = "" }: { className?: string }) {
+  return (
+    <p
+      className={`inline-block rounded-md bg-moe-soft px-2.5 py-1.5 text-[13px] font-semibold leading-snug text-moe-deep ${className}`}
+    >
+      Promos válidas pagando contado efectivo. Con transferencia, los productos se cobran por separado.
+    </p>
+  );
+}
 
-const MAX_FOTOS = 4;
+// Un combo como tarjeta, listo para agregar: suma sus productos al pedido y el motor de
+// precios reconoce el combo solo.
+export function ComboTarjetaDe({ combo, ancho = "" }: { combo: ComboTienda; ancho?: string }) {
+  const { skuPorId, cambiar } = useTienda();
+  return (
+    <ComboTarjeta
+      nombre={normalizarNombre(combo.nombre)}
+      total={combo.total}
+      fotos={combo.fotos}
+      ahorro={combo.ahorro}
+      contenido={combo.items
+        .map((i) => {
+          const s = skuPorId.get(i.skuId);
+          const nombreSku = s ? `${normalizarNombre(s.nombre)} ${s.presentacion}` : "Producto";
+          return i.cantidadRequerida > 1 ? `${i.cantidadRequerida} × ${nombreSku}` : nombreSku;
+        })
+        .join(" + ")}
+      ancho={ancho}
+      onAgregar={() => combo.items.forEach((i) => cambiar(i.skuId, i.cantidadRequerida))}
+    />
+  );
+}
 
 // Ancho de cada foto (en % del recuadro) y cuánto se pisa con la anterior, según
 // cuántas hay. Las fotos son cuadradas con aire alrededor, así que pisarlas no

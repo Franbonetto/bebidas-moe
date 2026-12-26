@@ -2,7 +2,7 @@
 
 import { headers } from "next/headers";
 import {
-  consultarPedidoPorNumeroYTelefono,
+  consultarPedidoPorDato,
   crearPedidoWeb,
   resumenPedidosPorCodigos,
 } from "@/lib/tienda/pedidos";
@@ -22,11 +22,11 @@ async function ipDelCliente(): Promise<string> {
   return (h.get("x-forwarded-for")?.split(",")[0] ?? h.get("x-real-ip") ?? "desconocida").trim();
 }
 
-// "Mis pedidos": volver a un pedido con su número y el teléfono de la compra.
-export async function buscarPedidoWeb(entrada: { numero: string; telefono: string; trampa?: string }) {
-  return consultarPedidoPorNumeroYTelefono({
-    numero: String(entrada?.numero ?? ""),
-    telefono: String(entrada?.telefono ?? ""),
+// "Mis pedidos": buscar un pedido por su número O por el teléfono de la compra (un solo
+// campo). Devuelve solo el estado, nunca datos personales.
+export async function buscarPedidoWeb(entrada: { dato: string; trampa?: string }) {
+  return consultarPedidoPorDato({
+    dato: String(entrada?.dato ?? ""),
     trampa: typeof entrada?.trampa === "string" ? entrada.trampa : "",
     ip: await ipDelCliente(),
   });
