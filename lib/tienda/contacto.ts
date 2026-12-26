@@ -9,7 +9,7 @@
 import { linkWhatsapp, telefonoWhatsapp } from "@/lib/whatsapp";
 
 const WHATSAPP_POR_SUCURSAL: Record<string, string> = {
-  olavarria: "2284276773",
+  olavarria: "2284236773",
   laprida: "2284718131",
 };
 
@@ -35,7 +35,7 @@ export function contactoSucursal(
   const internacional = telefonoWhatsapp(crudo);
   if (!crudo || !internacional) return null;
   return {
-    // Se muestra como se marca acá: "2284 27-6773".
+    // Se muestra como se marca acá: "2284 23-6773".
     telefono: crudo.replace(/^(\d{4})(\d{2})(\d{4})$/, "$1 $2-$3"),
     link: linkWhatsapp(internacional, mensaje),
   };

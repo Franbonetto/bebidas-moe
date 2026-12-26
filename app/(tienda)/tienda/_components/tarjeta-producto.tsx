@@ -1,19 +1,21 @@
 "use client";
 
+import { useState } from "react";
 import { formatoMoneda } from "@/app/(app)/vender/_lib/formato";
 import { normalizarNombre, restoDelNombre } from "@/lib/tienda/texto";
 import type { SkuTienda } from "@/lib/tienda/tipos";
 import { IconoMas } from "./iconos";
 import { Stepper } from "./stepper";
+import { VisorFoto } from "./visor-foto";
 
 // Tinte suave por categoría para los mosaicos sin foto. Clases escritas
 // completas para que Tailwind las encuentre.
 const TINTES = ["bg-tint-1", "bg-tint-2", "bg-tint-3", "bg-tint-4", "bg-tint-5", "bg-tint-6"] as const;
 export const tinteDe = (n: number) => TINTES[n % TINTES.length];
 
-// Tarjeta de producto. No hay fotos cargadas todavía: en su lugar va un
-// mosaico con la marca en grande sobre el tinte de la categoría (y debajo,
-// lo que distingue a este producto de otro de la misma marca), que se ve
+// Tarjeta de producto. Con foto, un toque en la foto la abre en grande (VisorFoto).
+// Sin foto va un mosaico con la marca en grande sobre el tinte de la categoría (y
+// debajo, lo que distingue a este producto de otro de la misma marca), que se ve
 // intencional y se reemplaza solo cuando el producto tenga imagen_url.
 //
 // No se avisa "quedan pocas": el mínimo que tiene cargado cada producto es
@@ -42,6 +44,7 @@ export function TarjetaProducto({
   const variante = restoDelNombre(nombre, marca);
   // "Pack x6", "Cajón x12": lo que distingue a un pack de la unidad suelta se ve en el mosaico, no solo en el texto gris.
   const pack = /^(pack|cajón|estuche)\s+x\s*(\d+)/i.exec(sku.presentacion);
+  const [ampliada, setAmpliada] = useState(false);
 
   return (
     <li className={`flex flex-col ${className}`}>
@@ -52,15 +55,25 @@ export function TarjetaProducto({
           // La imagen puede ser una foto propia (/productos/<sku>.webp, ya
           // achicada) o una URL cargada a mano de cualquier dominio: next/image
           // pide declararlos, así que va un <img> común.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={sku.imagenUrl}
-            alt={`${nombre}, ${sku.presentacion}`}
-            loading="lazy"
-            decoding="async"
-            // Las fotos vienen con fondo blanco: el multiply lo funde con el gris de la tarjeta.
-            className={`h-full w-full object-contain p-3 mix-blend-multiply ${sku.disponible ? "" : "opacity-50"}`}
-          />
+          // Un botón que cubre toda la foto: las etiquetas de arriba dejan pasar el toque
+          // (pointer-events-none) y el + / stepper, que va después, queda por encima.
+          <button
+            type="button"
+            onClick={() => setAmpliada(true)}
+            aria-label={`Ver foto ampliada de ${nombre}, ${sku.presentacion}`}
+            aria-haspopup="dialog"
+            className="absolute inset-0 cursor-zoom-in rounded-xl"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={sku.imagenUrl}
+              alt={`${nombre}, ${sku.presentacion}`}
+              loading="lazy"
+              decoding="async"
+              // Las fotos vienen con fondo blanco: el multiply lo funde con el gris de la tarjeta.
+              className={`h-full w-full object-contain p-3 mix-blend-multiply ${sku.disponible ? "" : "opacity-50"}`}
+            />
+          </button>
         ) : (
           <div aria-hidden className={`p-3.5 ${sku.disponible ? "" : "opacity-50"}`}>
             <span className="line-clamp-2 break-words font-display text-[clamp(1.15rem,5vw,1.65rem)] font-extrabold leading-[0.96] tracking-[-0.025em] text-text hyphens-auto">
@@ -76,19 +89,19 @@ export function TarjetaProducto({
 
         {/* La promo por cantidad va sobre la foto: así el precio queda en la misma línea en todas las tarjetas. */}
         {promo && (
-          <span className="absolute left-2.5 top-2.5 rounded-md bg-bg px-2 py-0.5 text-[12.5px] font-semibold text-moe ring-1 ring-inset ring-border">
+          <span className="pointer-events-none absolute left-2.5 top-2.5 rounded-md bg-bg px-2 py-0.5 text-[12.5px] font-semibold text-moe ring-1 ring-inset ring-border">
             {promo.cantidadRequerida}x {formatoMoneda.format(promo.precioPromocional)}
           </span>
         )}
 
         {!sku.disponible && (
-          <span className="absolute bottom-2.5 left-2.5 rounded-full bg-bg px-2.5 py-1 text-[12px] font-semibold text-err">
+          <span className="pointer-events-none absolute bottom-2.5 left-2.5 rounded-full bg-bg px-2.5 py-1 text-[12px] font-semibold text-err">
             Sin stock
           </span>
         )}
 
         {pack && sku.disponible && cantidad === 0 && (
-          <span className="absolute bottom-2.5 left-2.5 rounded-full bg-text px-2.5 py-1 text-[12px] font-semibold text-white">
+          <span className="pointer-events-none absolute bottom-2.5 left-2.5 rounded-full bg-text px-2.5 py-1 text-[12px] font-semibold text-white">
             {pack[1].charAt(0).toUpperCase() + pack[1].slice(1).toLowerCase()} x{pack[2]}
           </span>
         )}
@@ -115,6 +128,18 @@ export function TarjetaProducto({
           </div>
         )}
       </div>
+
+      {ampliada && sku.imagenUrl && (
+        <VisorFoto
+          src={sku.imagenUrl}
+          alt={`${nombre}, ${sku.presentacion}`}
+          titulo={nombre}
+          detalle={sku.presentacion}
+          precio={formatoMoneda.format(sku.precioLista)}
+          sinStock={!sku.disponible}
+          onCerrar={() => setAmpliada(false)}
+        />
+      )}
 
       <div className="flex flex-1 flex-col px-0.5 pt-2.5">
         {/* Alto de dos líneas siempre: las tarjetas de una fila quedan alineadas aunque un nombre sea corto. */}
