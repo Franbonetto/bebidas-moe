@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { facturarVentaAutomatica } from "./facturar/actions";
 import { verificarPinOperaciones } from "@/lib/pin";
 import { errorDeCuit, soloDigitos } from "@/lib/cuit";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export type LineaVenta = {
   // null en un producto particular, que va con descripcion en su lugar
@@ -149,6 +150,10 @@ export async function confirmarVenta(
 
   const ventaId = (data as { id: string }).id;
 
+  // El stock ya se descontó: la tienda online se refresca acá, antes de
+  // hablar con ARCA, para que nada de lo que sigue pueda dejarla vieja.
+  refrescarTienda();
+
   // Vincular el pedido web va DESPUÉS de grabar la venta y ANTES de hablar
   // con ARCA (que puede tardar). Si falla, la venta queda igual -- nunca se
   // voltea -- y se avisa fuerte para que nadie vuelva a cargar el pedido: si
@@ -217,16 +222,23 @@ export async function desarmarParaVenta(
 ): Promise<{ error: string } | { ok: true }> {
   const supabase = await createClient();
 
+  let pasosHechos = 0;
   for (const paso of cadena) {
     const { error } = await supabase.rpc("desarmar_sku", {
       p_sku_id: paso.skuId,
       p_sucursal_id: sucursalId,
       p_cantidad: paso.cantidad,
     });
-    if (error) return { error: error.message };
+    if (error) {
+      // Los niveles que ya se desarmaron movieron stock aunque este falle.
+      if (pasosHechos > 0) refrescarTienda();
+      return { error: error.message };
+    }
+    pasosHechos += 1;
   }
 
   revalidatePath("/vender");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -280,6 +292,7 @@ export async function confirmarDevolucion(input: {
   revalidatePath("/vender/caja");
   revalidatePath("/vender/devoluciones");
   revalidatePath("/reportes/caja");
+  refrescarTienda();
   return { id: (data as { id: string }).id };
 }
 

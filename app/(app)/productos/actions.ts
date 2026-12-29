@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { traerTodo } from "@/lib/supabase/traer-todo";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export type NuevoProductoInput = {
   producto: { id: string } | { nombreNuevo: string };
@@ -305,6 +306,7 @@ export async function crearProductoYSku(
   }
 
   revalidatePath("/productos");
+  refrescarTienda();
   return { id: sku.id };
 }
 
@@ -420,6 +422,7 @@ export async function eliminarSku(
     if (error) return { error: error.message };
     revalidatePath("/productos");
     revalidatePath("/vender");
+    refrescarTienda();
     return { desactivado: true };
   }
 
@@ -441,6 +444,7 @@ export async function eliminarSku(
 
   revalidatePath("/productos");
   revalidatePath("/vender");
+  refrescarTienda();
   return { eliminado: true };
 }
 
@@ -657,6 +661,10 @@ export async function editarSkuCompleto(
     return { error: "No se pudo guardar la presentación: " + errorSku.message };
   }
 
+  // Nombre, presentación, categoría o mínimo de stock ya quedaron grabados:
+  // la tienda se refresca aunque después falle lo de proveedores.
+  refrescarTienda();
+
   // --- proveedores ---------------------------------------------------
   // Se reemplaza la lista entera: proveedor_skus es configuración, no
   // historia (el costo de cada compra vive en historial_costos).
@@ -727,6 +735,7 @@ export async function ajustarStockSku(
 
   const movimiento = data as { stock_anterior: number; stock_posterior: number };
 
+  refrescarTienda();
   revalidatePath("/productos");
   revalidatePath(`/productos/${skuId}/editar`);
   revalidatePath("/vender");

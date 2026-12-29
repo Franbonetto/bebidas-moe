@@ -6,6 +6,7 @@ import { verificarPinOperaciones } from "@/lib/pin";
 import { esDueno, operaCentral, operaSucursal } from "@/lib/permisos";
 import { traerTodo } from "@/lib/supabase/traer-todo";
 import { fechaOperativa } from "@/lib/fecha";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 import { enviadoPorSku, limitesDeRango, vendidoPorSku } from "./_lib/vendido";
 
 export type LineaPedido = {
@@ -289,6 +290,9 @@ export async function despacharDirecto(
   });
   if (error) return { error: error.message };
 
+  // Olavarría ya descontó lo despachado, aunque abajo no se encuentre el pedido.
+  refrescarTienda();
+
   const pedidoId = (data as { pedido_id?: string } | null)?.pedido_id;
   if (!pedidoId) return { error: "Se despachó, pero no pudimos abrir el pedido. Buscalo en Pedidos." };
 
@@ -368,6 +372,7 @@ export async function despacharPedido(
   revalidatePath(`/pedidos/${pedidoId}`);
   revalidatePath("/pedidos");
   revalidatePath("/productos");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -393,6 +398,7 @@ export async function confirmarRecepcionTransferencia(
   revalidatePath(`/pedidos/${pedidoId}`);
   revalidatePath("/pedidos");
   revalidatePath("/productos");
+  refrescarTienda();
   return { ok: true };
 }
 

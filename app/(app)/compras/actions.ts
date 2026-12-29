@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import type { TipoComprobante } from "./_lib/comprobante";
 import type { MedioPago } from "./_lib/pagos";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export type LineaCompra = {
   sku_id: string;
@@ -137,6 +138,7 @@ export async function cargarCompraDirecta(datos: {
   revalidatePath("/compras");
   revalidatePath("/productos");
   revalidatePath("/reportes/iva");
+  refrescarTienda();
   return { id: data as string };
 }
 

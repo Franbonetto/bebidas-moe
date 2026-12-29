@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 import {
   guardarPrecioBase,
   guardarOverride,
@@ -483,6 +484,10 @@ export async function guardarCargaInicial(datos: {
 
   if (error) return { error: error.message };
 
+  // El stock ya quedó fijado (los precios se refrescan solos en sus propias
+  // acciones de /precios).
+  refrescarTienda();
+
   // Los umbrales viven en el catálogo (skus), no en el stock: van aparte, con
   // el update directo que ya usa el resto del catálogo (RLS ve_costos()).
   if (datos.stock_minimo !== null || datos.stock_objetivo !== null) {
@@ -555,5 +560,6 @@ export async function guardarCargaInicialSimple(
 
   revalidatePath("/productos");
   revalidatePath("/carga-inicial");
+  refrescarTienda();
   return { stock: (data as number) ?? cantidad };
 }

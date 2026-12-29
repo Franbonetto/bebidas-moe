@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { traerTodo } from "@/lib/supabase/traer-todo";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 type Resultado = { error: string } | { ok: true };
 
@@ -69,6 +70,7 @@ export async function guardarPrecioBase(skuId: string, precioBase: number, pin: 
   await avisarPrecioLaprida(supabase, skuId, "Precio base");
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -100,6 +102,7 @@ export async function guardarOverride(
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -122,6 +125,7 @@ export async function eliminarOverride(sucursalId: string, skuId: string, pin: s
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -157,6 +161,7 @@ export async function guardarPrecioEfectivo(
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   revalidatePath("/vender");
   return { ok: true };
 }
@@ -186,6 +191,7 @@ export async function eliminarPrecioEfectivo(
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   revalidatePath("/vender");
   return { ok: true };
 }
@@ -214,6 +220,7 @@ export async function guardarRecargoCategoria(
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -236,6 +243,7 @@ export async function eliminarRecargoCategoria(
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -263,6 +271,7 @@ export async function guardarRecargoSku(
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -281,6 +290,7 @@ export async function eliminarRecargoSku(sucursalId: string, skuId: string, pin:
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -309,6 +319,7 @@ export async function guardarDescuentoEfectivo(
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -331,6 +342,7 @@ export async function eliminarDescuentoEfectivo(
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -392,6 +404,7 @@ export async function guardarPromocion(input: GuardarPromocionInput, pin: string
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -424,6 +437,7 @@ export async function activarPromocion(id: string, activo: boolean, pin: string)
   }
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -437,6 +451,7 @@ export async function eliminarPromocion(id: string, pin: string): Promise<Result
   if (error) return { error: error.message };
 
   revalidatePath("/precios");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -584,6 +599,7 @@ export async function guardarPromoCantidadSku(input: {
     }
 
     revalidatePath("/precios");
+    refrescarTienda();
     revalidatePath("/vender");
     return { ok: true };
   }

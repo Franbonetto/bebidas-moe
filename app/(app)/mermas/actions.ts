@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 import { MOTIVOS_MERMA, type MotivoMerma } from "./_lib/motivos";
 
 // Stock y vencimiento del último lote: a diferencia de la carga inicial, acá
@@ -119,6 +120,8 @@ export async function registrarMermas(datos: {
     if (error) {
       revalidatePath("/mermas");
       revalidatePath("/productos");
+      // Las que entraron antes de la que falló ya movieron stock.
+      if (registradas > 0) refrescarTienda();
       return {
         error:
           registradas === 0
@@ -134,5 +137,6 @@ export async function registrarMermas(datos: {
 
   revalidatePath("/mermas");
   revalidatePath("/productos");
+  refrescarTienda();
   return { ok: true, registradas };
 }

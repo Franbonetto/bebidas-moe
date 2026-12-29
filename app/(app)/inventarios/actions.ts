@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export async function iniciarInventario(
   sucursalId: string,
@@ -54,5 +55,6 @@ export async function confirmarInventario(
   revalidatePath(`/inventarios/${inventarioId}`);
   revalidatePath("/inventarios");
   revalidatePath("/productos");
+  refrescarTienda();
   return { ok: true };
 }

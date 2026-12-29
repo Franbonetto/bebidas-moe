@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export type ItemPrestamo = { skuId: string; cantidad: number };
 
@@ -51,6 +52,7 @@ export async function registrarPrestamo(
   revalidatePath("/vender/prestamos");
   revalidatePath("/vender");
   revalidatePath("/reportes/alertas");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -80,5 +82,6 @@ export async function reintegrarPrestamo(
   revalidatePath("/vender/prestamos");
   revalidatePath("/vender");
   revalidatePath("/reportes/alertas");
+  refrescarTienda();
   return { ok: true };
 }

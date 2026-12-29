@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { verificarPinOperaciones } from "@/lib/pin";
+import { refrescarTienda } from "@/lib/tienda/refrescar";
 
 export type ItemConsignacion = { skuId: string; cantidad: number };
 
@@ -53,6 +54,7 @@ export async function registrarConsignacion(
   revalidatePath("/vender/consignaciones");
   revalidatePath("/vender");
   revalidatePath("/reportes/alertas");
+  refrescarTienda();
   return { ok: true };
 }
 
@@ -77,5 +79,6 @@ export async function liquidarConsignacionSinVenta(
   revalidatePath("/vender/consignaciones");
   revalidatePath("/vender");
   revalidatePath("/reportes/alertas");
+  refrescarTienda();
   return { ok: true };
 }

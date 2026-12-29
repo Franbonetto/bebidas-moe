@@ -9,10 +9,13 @@ import { FooterTienda } from "../_components/footer-tienda";
 import { HeaderTienda } from "../_components/header-tienda";
 import { TiendaProvider } from "../_components/tienda-provider";
 
-// El catálogo se recalcula como mucho una vez por minuto: miles de visitas
-// no son miles de consultas a la base. Un precio puede tardar hasta un minuto
-// en verse, pero el pedido se recotiza siempre con datos frescos antes de
-// grabarse (lib/tienda/pedidos.ts), así que nunca se cobra de más ni de menos.
+// El catálogo queda en caché: miles de visitas no son miles de consultas a la
+// base. Cada cambio de precio, promo, stock o producto que se hace desde el
+// sistema lo invalida en el acto (refrescarTienda(), lib/tienda/refrescar.ts),
+// así que la próxima visita ya lo ve. Los 60 s son la red para lo que se cambia
+// por fuera de la app (SQL Editor). Igual, el pedido se recotiza siempre con
+// datos frescos antes de grabarse (lib/tienda/pedidos.ts), así que nunca se
+// cobra de más ni de menos.
 export const revalidate = 60;
 
 // Sin esto, Next trata la ruta como dinámica pura y ignora el `revalidate`:
