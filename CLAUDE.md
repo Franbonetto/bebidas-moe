@@ -154,6 +154,12 @@ Las promociones aplican solo pagando en efectivo.
   es como se cobra la mayoría de las ventas, con una línea al pie aclarando cuánto
   sería con otro medio. Al elegir un medio que no es efectivo, el número grande pasa
   a ser el de ese medio y se avisa que perdió el descuento.
+- **Pagó con / Vuelto (2026-12-31).** Debajo del total en efectivo, dos cajas
+  opcionales: la cajera escribe con cuánto pagó el cliente y el POS calcula el
+  vuelto. Es solo una cuenta en pantalla: no se guarda, no cambia lo que se
+  cobra ni lo que espera la caja. Se muestra solo mientras el total es el de
+  efectivo (sin medio elegido o efectivo puro) y no en `/envios`. El vuelto
+  queda en el cartel de "Venta registrada" hasta la venta siguiente.
 - Sin stock: **permitir vender**, advertir, y marcar el SKU para revisión de inventario.
 - Caja diaria por sucursal.
 - **Envíos (`/envios`)** son el mismo POS en modo envío, con tres datos

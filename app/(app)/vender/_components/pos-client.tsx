@@ -171,6 +171,11 @@ type Ticket = {
   facturaACuit: string;
   facturaARazonSocial: string;
   facturaACondicionIvaId: string;
+  // "Pagó con" (2026-12-31): lo que dio el cliente en billetes, para que el
+  // POS calcule el vuelto. Es solo una cuenta en pantalla: no se guarda ni
+  // toca la caja, que sigue registrando el total de la venta. Opcional, y
+  // por ticket para que dos tickets en espera no se pisen.
+  pagaCon: string;
 };
 
 function ticketVacio(id: string): Ticket {
@@ -188,7 +193,17 @@ function ticketVacio(id: string): Ticket {
     facturaACuit: "",
     facturaARazonSocial: "",
     facturaACondicionIvaId: "",
+    pagaCon: "",
   };
+}
+
+// Lo tipeado en "Pagó con", como lo escribiría cualquiera en el mostrador:
+// "20000", "20.000" o "$20.000". El punto es de miles, la coma de decimales.
+function leerMontoPagaCon(texto: string): number | null {
+  const limpio = texto.replace(/[$\s.]/g, "").replace(",", ".");
+  if (limpio === "") return null;
+  const monto = Number(limpio);
+  return Number.isFinite(monto) && monto > 0 ? monto : null;
 }
 
 // Orden pensado para los atajos F1-F5 (pedido del usuario 2026-09-21:
@@ -383,7 +398,10 @@ function PosClientInner({
   // Confirmación visible de que la venta se registró: el ticket se limpia
   // solo (para arrancar el siguiente), así que sin esto no queda ningún
   // rastro en pantalla de que la venta anterior se guardó.
-  const [ventaConfirmada, setVentaConfirmada] = useState<number | null>(null);
+  // El vuelto viaja con la confirmación porque el ticket (y con él el
+  // "Pagó con") se limpia al cobrar: si la cajera cobró antes de dar el
+  // vuelto, el número le sigue a la vista hasta la venta siguiente.
+  const [ventaConfirmada, setVentaConfirmada] = useState<{ total: number; vuelto: number | null } | null>(null);
   const [ultimaVenta, setUltimaVenta] = useState<{
     id: string;
     comprobante: ComprobanteResumen | null;
@@ -513,6 +531,7 @@ function PosClientInner({
     facturaACuit,
     facturaARazonSocial,
     facturaACondicionIvaId,
+    pagaCon,
   } = ticketActivo;
 
   // Un pedido web pagado por transferencia (2026-12-05) se cobra con ese medio
@@ -722,6 +741,15 @@ function PosClientInner({
 
   const sumaPagos = pagos.reduce((acc, p) => acc + p.monto, 0);
   const restante = Math.round((totalACobrar - sumaPagos) * 100) / 100;
+
+  // Vuelto (2026-12-31): solo mientras el total grande es el de efectivo
+  // -- sin medio elegido todavía, o efectivo puro. Con tarjeta, QR o un
+  // pago dividido no hay vuelto que dar. En /envios no va: la plata la
+  // cobra el motomandado en la puerta, no la cajera.
+  const muestraVuelto = !modoEnvio && hayItems && (pagos.length === 0 || esEfectivoPuro);
+  const montoPagaCon = leerMontoPagaCon(pagaCon);
+  // Negativo = el billete no alcanza; se muestra como "Faltan".
+  const vuelto = muestraVuelto && montoPagaCon != null ? Math.round(montoPagaCon - totalEfectivo) : null;
 
   function agregarSku(sku: SkuPos, cantidad = 1) {
     // El cartel de la venta anterior se va cuando la cajera arranca la
@@ -1339,6 +1367,9 @@ function PosClientInner({
       ? pedidoWebActivo.id
       : (clavesCobroRef.current[ticketCobrado] ??= crypto.randomUUID());
     const totalCobrado = totalACobrar;
+    // Solo un vuelto que se da: si el billete no alcanzaba, no hay nada que
+    // recordarle a la cajera después de cobrar.
+    const vueltoCobrado = esEfectivoPuro && vuelto != null && vuelto >= 0 ? vuelto : null;
     const pagosVenta: PagoVenta[] = pagos.map((p) => ({ medio_pago: p.medioPago, monto: p.monto }));
     const facturaAParaCobrar = pideFacturaA
       ? {
@@ -1405,7 +1436,7 @@ function PosClientInner({
           aviso: resultado.avisoFacturacion,
         });
 
-        setVentaConfirmada(totalCobrado);
+        setVentaConfirmada({ total: totalCobrado, vuelto: vueltoCobrado });
 
         // Cobrando desde el panel no se cierra ningún modal, así que el
         // efecto de arriba no se entera: el foco se devuelve a mano para que
@@ -2058,7 +2089,12 @@ function PosClientInner({
                   >
                     <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
                   </svg>
-                  Venta registrada · {formatoMoneda.format(ventaConfirmada)}
+                  Venta registrada · {formatoMoneda.format(ventaConfirmada.total)}
+                  {ventaConfirmada.vuelto != null && ventaConfirmada.vuelto > 0 && (
+                    <span className="ml-auto tabular-nums">
+                      Vuelto {formatoMoneda.format(ventaConfirmada.vuelto)}
+                    </span>
+                  )}
                 </div>
               )}
 
@@ -2416,6 +2452,56 @@ function PosClientInner({
                 {formatoMoneda.format(pagos.length === 0 ? totalEfectivo : totalACobrar)}
               </span>
             </div>
+
+            {/* Pagó con / Vuelto (pedido del usuario 2026-12-31): opcional y
+                discreto. Si se deja vacío no pasa nada; si se completa, el
+                vuelto sale solo. No cambia lo que se cobra ni lo que espera
+                la caja. */}
+            {muestraVuelto && (
+              <div className="mb-[9px] grid grid-cols-2 gap-2">
+                <label className="block">
+                  <span className="mb-[3px] block text-[12.5px] text-text-3">Pagó con</span>
+                  <input
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="off"
+                    value={pagaCon}
+                    onChange={(e) => {
+                      const valor = e.target.value;
+                      actualizarTicketActivo((t) => ({ ...t, pagaCon: valor }));
+                    }}
+                    onKeyDown={(e) => {
+                      // Enter o Esc devuelven el foco al buscador, para que el
+                      // próximo escaneo no caiga en esta caja.
+                      if (e.key === "Enter" || e.key === "Escape") {
+                        e.preventDefault();
+                        searchInputRef.current?.focus();
+                      }
+                    }}
+                    placeholder="$"
+                    className={`${inputClass} h-[34px] text-right tabular-nums`}
+                  />
+                </label>
+                <div>
+                  <span className="mb-[3px] block text-[12.5px] text-text-3">Vuelto</span>
+                  <div
+                    className={`flex h-[34px] items-center justify-end rounded-[6px] border border-border bg-bg-2 px-[10px] text-[14.5px] tabular-nums ${
+                      vuelto == null
+                        ? "text-text-3"
+                        : vuelto < 0
+                          ? "text-warn"
+                          : "font-semibold text-text"
+                    }`}
+                  >
+                    {vuelto == null
+                      ? "—"
+                      : vuelto < 0
+                        ? `Faltan ${formatoMoneda.format(-vuelto)}`
+                        : formatoMoneda.format(vuelto)}
+                  </div>
+                </div>
+              </div>
+            )}
 
             {hayDescuento && promosNoAplican && (
               <p className="mb-[9px] text-[13px] text-warn">
